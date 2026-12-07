@@ -4,23 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Root Canal Treatment in Nallakunta, Hyderabad | Gnathos Dental - Save Your Tooth</title>
-    <meta name="description"
-        content="Expert root canal treatment in Nallakunta, Hyderabad at Gnathos Dental. Painless procedures, experienced endodontists, and advanced technology to save your natural teeth.">
+    <title>Root Canal Treatment in Nallakunta | Gnathos Dental</title>
+    <meta name="description" content="Root Canal Treatment for patients from Nallakunta, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
     <meta name="keywords"
-        content="root canal treatment Nallakunta, root canal treatment Nallakunta, Hyderabad, endodontist, painless root canal, tooth pain relief, dental infection treatment">
+        content="root canal treatment Nallakunta, root canal treatment Nallakunta, Hyderabad, endodontist, comfortable root canal, tooth pain relief, dental infection treatment">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://gnathosdental.in/root-canal-treatment-in-nallakunta.php">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
+    <link rel="canonical" href="https://gnathosdental.in/root-canal.php">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -51,18 +40,19 @@
     <meta name="geo.placename" content="Nallakunta, Hyderabad" />
 
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Root Canal Treatment in Nallakunta, Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Expert root canal treatment near Nallakunta, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
+    <meta property="og:title" content="Root Canal Treatment in Nallakunta | Gnathos Dental" />
+    <meta property="og:description" content="Root Canal Treatment for patients from Nallakunta, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885." />
     <meta property="og:url" content="https://gnathosdental.in/root-canal-treatment-in-nallakunta.php" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalProcedure","name":"Root Canal Treatment in Nallakunta, Hyderabad","description":"Root Canal Treatment at Gnathos Dental, serving patients from Nallakunta, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Nallakunta, Hyderabad"}}}
+{"@context":"https://schema.org","@type":"MedicalProcedure","name":"Root Canal Treatment in Nallakunta, Hyderabad","description":"Root Canal Treatment at Gnathos Dental, serving patients from Nallakunta, Hyderabad. Comfortable, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Nallakunta, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Root Canal Treatment","item":"https://gnathosdental.in/root-canal.php"},{"@type":"ListItem","position":3,"name":"Root Canal Treatment in Nallakunta","item":"https://gnathosdental.in/root-canal-treatment-in-nallakunta.php"}]}
     </script>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -74,7 +64,7 @@
         <div class="container mx-auto px-4 lg:px-8">
             <!-- Breadcrumbs -->
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a>
+                <a href="/" class="hover:text-gnathos">Home</a>
                 <span>/</span>
                 <a href="#" class="hover:text-gnathos">Services</a>
                 <span>/</span>
@@ -85,10 +75,10 @@
                     <div class="space-y-4">
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">
-                            🛠️ Best Root Canal Treatment in Nallakunta
+                            🛠️ Root Canal Treatment in Nallakunta
                         </span>
                         <h1 class="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">
-                            Pain-Free
+                            Comfortable
                             <span class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Root
                                 Canal </span>
                             Treatment in Nallakunta
@@ -98,14 +88,14 @@
                             save your natural tooth while eliminating pain and infection. Our expert endodontists use
                             cutting-edge rotary technology, digital imaging, and precise techniques to ensure a
                             comfortable, quick, and highly successful treatment experience. If you're suffering from
-                            severe toothache or sensitivity, trust us for reliable and pain-free root canal treatment in
+                            severe toothache or sensitivity, trust us for reliable and comfortable root canal treatment in
                             Hyderabad, designed to restore your oral health with care and precision.
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
                             class="bg-gradient-to-r from-gnathos to-teal-500 hover:from-gnathos/90 hover:to-teal-600 text-white px-8 py-4 rounded-full font-bold text-lg transition">
-                            Book Free Consultation
+                            Book a Consultation
                         </a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 hover:border-gnathos text-gray-700 hover:text-gnathos px-8 py-4 rounded-full font-bold text-lg transition">
@@ -116,7 +106,7 @@
                 <div class="relative">
                     <div
                         class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl flex items-center justify-center">
-                        <img src="assets/images/GNA Dental/Save-Your-Natural-Tooth.png"
+                        <img src="assets/images/GNA Dental/Save-Your-Natural-Tooth.webp"
                             alt="Advanced Root Canal Treatment - Expert Care"
                             class="w-full h-full object-cover rounded-2xl">
                     </div>
@@ -415,7 +405,7 @@
                     </svg>
                     <div>
                         <h3 class="font-semibold text-gray-800 mb-2">Long-lasting Results</h3>
-                        <p class="text-gray-600 text-sm">Root canal treated teeth can last a lifetime with proper care.
+                        <p class="text-gray-600 text-sm">Root canal treated teeth can last for many years with proper care.
                         </p>
                     </div>
                 </div>
@@ -457,7 +447,7 @@
                         </div>
                         <h3 class="font-semibold text-gray-800">Local Anesthesia</h3>
                     </div>
-                    <p class="text-gray-600 text-sm">Complete numbing of the area to ensure a painless procedure.</p>
+                    <p class="text-gray-600 text-sm">Complete numbing of the area to ensure a comfortable procedure.</p>
                 </div>
 
                 <div
@@ -529,7 +519,7 @@
                         <span class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Modern root canal procedures are virtually painless. We use
+                        <p class="pb-6 text-gray-600">Modern root canal procedures are comfortable. We use
                             advanced local anesthesia techniques to ensure your comfort throughout the treatment. Most
                             patients experience relief from pain after the procedure.</p>
                     </div>
@@ -548,12 +538,11 @@
                 <div class="faq-item border-b">
                     <button class="faq-question w-full py-6 flex justify-between items-center text-left"
                         onclick="this.parentElement.classList.toggle('active')">
-                        <h3 class="font-semibold text-lg">What is the success rate of root canal treatment?</h3>
+                        <h3 class="font-semibold text-lg">How long does a root canal treated tooth last?</h3>
                         <span class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Root canal treatment has a very high success rate of over 95%.
-                            With proper care, a root canal treated tooth can last a lifetime.</p>
+                        <p class="pb-6 text-gray-600">Root canal treatment usually works well when the canals are cleaned and sealed properly and the tooth is protected afterwards. With good care, a root-treated tooth can last for many years.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b">
@@ -597,7 +586,7 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Root Canal Treatment at Gnathos Dental serving Nallakunta, Hyderabad"
                 class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
@@ -610,7 +599,7 @@
                 <br><span class="text-gnathos">Save Your Natural Tooth</span>
             </h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get expert endodontic treatment from our
-                experienced specialists. Save your natural tooth with modern, painless procedures.</p>
+                experienced specialists. Save your natural tooth with modern, comfortable procedures.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book
@@ -628,11 +617,13 @@
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Root Canal Treatment Near Nallakunta &#8211; <span class="text-gnathos">Why Patients Choose Gnathos Dental</span></h2>
                 <div class="text-gray-700 text-base sm:text-lg leading-relaxed">
-                    <p>Patients from Nallakunta seeking expert root canal treatment choose Gnathos Dental in Hitech City for our combination of advanced technology, experienced MDS specialists, and painless treatment protocols. Our hospital-based clinic inside Care Hospital offers microscope-enhanced root canal procedures, advanced rotary instruments, and single-sitting treatments, ensuring the highest standards of care and safety. With 15+ years of experience, 10,000+ happy patients, and a 4.9/5 Google rating, we are the most trusted destination for root canal treatment near Nallakunta, Hyderabad. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
+                    <p>Patients from Nallakunta seeking expert root canal treatment choose Gnathos Dental in Hitech City for our combination of advanced technology, experienced MDS specialists, and comfortable treatment protocols. Our hospital-based clinic inside Care Hospital offers microscope-enhanced root canal procedures, advanced rotary instruments, and single-sitting treatments, ensuring the highest standards of care and safety. With 15+ years of experience and a hospital-based clinic inside Care Hospital, Hitech City, we offer root canal treatment for patients from Nallakunta, Hyderabad. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
                 </div>
             </div>
         </div>
     </section>
+
+    <?php $guides_page = 'root-canal.php'; include __DIR__ . '/includes/related-guides.php'; ?>
 
     <?php include_once './includes/footer.php'; ?>
 

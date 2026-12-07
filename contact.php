@@ -4,23 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Best Dental Clinic in Hyderabad | Gnathos Dental - Book Appointment</title>
-    <meta name="description"
-        content="Contact Gnathos Dental, the best dental clinic in Hyderabad. Book your appointment for dental implants, root canal, cosmetic dentistry. Call +91 9955 708 885">
+    <title>Contact Gnathos Dental | Book a Visit in Hitech City</title>
+    <meta name="description" content="Book at Gnathos Dental, Care Hospital, Hitech City, Hyderabad. Call or WhatsApp +91 9955 708 885. Open Monday to Saturday, 10 AM to 8 PM.">
     <meta name="keywords"
         content="contact dental clinic Hyderabad, book dental appointment, dental clinic phone number, Gnathos Dental contact, dental emergency Hyderabad">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <link rel="canonical" href="https://gnathosdental.in/contact.php" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -30,8 +19,8 @@
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
-    <meta property="og:title" content="Contact Gnathos Dental | Best Dental Clinic in Hyderabad" />
-    <meta property="og:description" content="Book your dental appointment at Gnathos Dental, Hyderabad's best dental clinic. Call +91 9955 708 885 or fill the form. Open Mon–Sat 10 AM–8 PM." />
+    <meta property="og:title" content="Contact Gnathos Dental | Book a Visit in Hitech City" />
+    <meta property="og:description" content="Book at Gnathos Dental, Care Hospital, Hitech City, Hyderabad. Call or WhatsApp +91 9955 708 885. Open Monday to Saturday, 10 AM to 8 PM." />
     <meta property="og:url" content="https://gnathosdental.in/contact.php" />
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Contact Us","item":"https://gnathosdental.in/contact.php"}]}
@@ -42,7 +31,7 @@
       "@type": "ContactPage",
       "name": "Contact Gnathos Dental",
       "url": "https://gnathosdental.in/contact.php",
-      "description": "Contact page for Gnathos Dental, the best dental clinic in Hyderabad. Book appointments, get directions, and reach us via phone, WhatsApp, or email.",
+      "description": "Contact page for Gnathos Dental, a hospital-based dental clinic in Hyderabad. Book appointments, get directions, and reach us via phone, WhatsApp, or email.",
       "mainEntity": {
         "@type": "Dentist",
         "name": "Gnathos Dental",
@@ -72,6 +61,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -85,7 +75,7 @@
                 Contact Gnathos Dental – Book Your Appointment Today
             </h1>
             <p class="text-xl text-white/90 max-w-3xl mx-auto mb-8">
-                Get in touch with the best dental clinic in Hyderabad for expert dental care, advanced treatments, and
+                Get in touch with our dental clinic in Hyderabad for expert dental care, advanced treatments, and
                 personalized service
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
@@ -277,10 +267,10 @@
     <section class="py-16 bg-gray-50">
         <div class="container mx-auto px-4 lg:px-8">
             <div class="max-w-4xl mx-auto">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Visit the Best Dental Clinic <span class="text-gnathos">in Hyderabad</span></h2>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Visit our dental clinic <span class="text-gnathos">in Hyderabad</span></h2>
                 <div class="space-y-6 text-gray-700 text-base sm:text-lg leading-relaxed">
                     <p>We welcome you to visit Gnathos Dental at our Hitech City clinic inside Care Hospital, one of Hyderabad's most accessible healthcare facilities. Our clinic offers valet parking, wheelchair accessibility, and a secure, hospital-grade environment for every patient. Whether you prefer to book an appointment online, call us, or simply walk in during our operating hours (Monday–Saturday, 10 AM–8 PM), our front desk team is ready to assist you with scheduling and insurance queries.</p>
-                    <p>At Gnathos Dental, we offer a complete range of dental services including dental implants, root canal treatment, dental crowns and bridges, oral surgery, wisdom tooth removal, clear aligners, laser dentistry, and cosmetic dentistry. With over 15 years of experience, 10,000+ happy patients, and a 4.9/5 Google rating, we are Hyderabad's most trusted dental clinic. Call us at <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> or <a href="https://wa.me/919955708885" class="text-gnathos font-semibold hover:underline">WhatsApp us</a> to book your appointment today.</p>
+                    <p>At Gnathos Dental, we offer a complete range of dental services including dental implants, root canal treatment, dental crowns and bridges, oral surgery, wisdom tooth removal, clear aligners, laser dentistry, and cosmetic dentistry. With over 15 years of experience, Gnathos Dental offers specialist dental care inside Care Hospital, Hitech City. Call us at <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> or <a href="https://wa.me/919955708885" class="text-gnathos font-semibold hover:underline">WhatsApp us</a> to book your appointment today.</p>
                 </div>
             </div>
         </div>

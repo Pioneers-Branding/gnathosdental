@@ -8,8 +8,6 @@
     <meta name="description" content="Thank you for submitting your details. We will contact you soon.">
     <meta name="robots" content="noindex, follow">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -18,6 +16,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-gradient-to-br from-emerald-50 to-white min-h-screen overflow-x-hidden">

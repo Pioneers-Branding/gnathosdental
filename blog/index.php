@@ -74,10 +74,6 @@ $schema = [
     <meta property="og:image" content="<?php echo gnathos_e(gnathos_asset_abs(GNATHOS_DEFAULT_IMAGE)); ?>">
     <script type="application/ld+json"><?php echo json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG); ?></script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', 'gnathos-dark': '#009a91', dark: '#001817' } } } }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<?php echo $path; ?>assets/css/styles.css">
     <style>
@@ -85,6 +81,7 @@ $schema = [
         .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
         .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
@@ -127,7 +124,7 @@ $schema = [
         <div class="container mx-auto px-4 lg:px-8">
             <article class="bg-white rounded-3xl shadow-lg hover:shadow-xl transition border border-gray-100 overflow-hidden group grid lg:grid-cols-12">
                 <a href="<?php echo gnathos_blog_url($spotlight['slug'], $path); ?>" class="lg:col-span-7 block aspect-video lg:aspect-auto bg-gray-100 overflow-hidden">
-                    <img src="<?php echo gnathos_asset_url($spotlight['image'], $path); ?>" alt="<?php echo gnathos_e($spotlight['image_alt'] ?: $spotlight['title']); ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" fetchpriority="high">
+                    <img src="<?php echo gnathos_img_url($spotlight['image'], $path); ?>" alt="<?php echo gnathos_e($spotlight['image_alt'] ?: $spotlight['title']); ?>" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" fetchpriority="high">
                 </a>
                 <div class="lg:col-span-5 p-8 lg:p-10 flex flex-col justify-center">
                     <div class="flex items-center gap-3 text-xs mb-4">
@@ -183,7 +180,7 @@ $schema = [
                     data-category="<?php echo gnathos_e($post['category']); ?>"
                     data-date="<?php echo gnathos_e($post['date']); ?>">
                     <a href="<?php echo $url; ?>" class="block aspect-[16/10] bg-gray-100 relative overflow-hidden">
-                        <img src="<?php echo gnathos_asset_url($post['image'], $path); ?>" alt="<?php echo gnathos_e($post['image_alt'] ?: $post['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <img src="<?php echo gnathos_img_url($post['image'], $path); ?>" alt="<?php echo gnathos_e($post['image_alt'] ?: $post['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <span class="absolute top-3 left-3 bg-white/95 text-gnathos-dark text-xs font-bold px-3 py-1 rounded-full shadow-sm"><?php echo gnathos_e($post['category']); ?></span>
                     </a>
                     <div class="p-6 flex-1 flex flex-col">

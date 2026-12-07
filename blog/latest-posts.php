@@ -44,7 +44,7 @@ function render_latest_posts_html($limit = 3, $path = './')
         <?php foreach (get_gnathos_latest_posts($limit) as $post): $url = gnathos_blog_url($post['slug'], $path); ?>
         <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 overflow-hidden flex flex-col group">
             <a href="<?php echo $url; ?>" class="block aspect-video bg-gray-100 relative overflow-hidden">
-                <img src="<?php echo gnathos_asset_url($post['image'], $path); ?>" alt="<?php echo gnathos_e($post['image_alt'] ?: $post['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <img src="<?php echo gnathos_img_url($post['image'], $path); ?>" alt="<?php echo gnathos_e($post['image_alt'] ?: $post['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <span class="absolute top-3 left-3 bg-white/95 text-gnathos text-xs font-bold px-3 py-1 rounded-full shadow-sm"><?php echo gnathos_e($post['category']); ?></span>
             </a>
             <div class="p-6 flex-1 flex flex-col justify-between">

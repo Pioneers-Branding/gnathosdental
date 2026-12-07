@@ -4,13 +4,13 @@
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
             <!-- Company Info -->
             <div class="space-y-6">
-                <a href="<?php echo $path; ?>index.php" class="flex items-center space-x-3">
-                    <img src="<?php echo $path; ?>assets/images/GNA Dental/Icons/logo.png"
+                <a href="/" class="flex items-center space-x-3">
+                    <img src="<?php echo $path; ?>assets/images/GNA Dental/Icons/logo.webp"
                         class="h-12 w-auto object-contain brightness-0 invert" alt="Gnathos Dental">
                 </a>
                 <p class="text-gray-400 leading-relaxed">
-                    The best dental clinic in Hyderabad, providing
-                    advanced, painless, and affordable dental care with
+                    A hospital-based dental clinic inside Care Hospital,
+                    Hitech City, providing specialist dental care with
                     a focus on precision, hygiene, and patient comfort.
                 </p>
                 <div class="flex space-x-4">
@@ -39,7 +39,7 @@
             <div>
                 <h4 class="font-semibold mb-6 text-lg">Quick Links</h4>
                 <div class="space-y-3">
-                    <div><a href="<?php echo $path; ?>index.php" class="text-gray-400 hover:text-white transition-colors">Home</a></div>
+                    <div><a href="/" class="text-gray-400 hover:text-white transition-colors">Home</a></div>
                     <div><a href="<?php echo $path; ?>about.php" class="text-gray-400 hover:text-white transition-colors">About Us</a></div>
                     <div><a href="<?php echo $path; ?>dental-implant.php" class="text-gray-400 hover:text-white transition-colors">Our Services</a></div>
                     <div><a href="<?php echo $path; ?>blog/" class="text-gray-400 hover:text-white transition-colors">Blog</a></div>
@@ -109,10 +109,11 @@
                         &copy; <?php echo date("Y"); ?> Gnathos Dental. All rights reserved.
                     </p>
                     <p class="text-sm text-gray-500 mt-1">
-                        Best dental clinic in Hyderabad - Advanced, Painless, Affordable
+                        Gnathos Dental, Care Hospital, Hitech City, Hyderabad
                     </p>
                 </div>
                  <div class="flex space-x-6 text-sm text-gray-400">
+                    <a href="<?php echo $path; ?>privacy-policy.php" class="hover:text-white transition-colors">Privacy Policy</a>
                     <a href="<?php echo $path; ?>sitemap.xml" class="hover:text-white transition-colors">Sitemap</a>
                 </div>
                 <div class="flex space-x-6 text-sm text-gray-400">

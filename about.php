@@ -4,20 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Gnathos Dental | Best Dental Clinic in Hyderabad – Our Story &amp; Team</title>
-    <meta name="description" content="Discover Gnathos Dental – Hyderabad's best dental clinic for 15+ years. Meet our expert team of MDS specialists, learn our story, and see why 10,000+ patients trust us.">
+    <title>About Gnathos Dental | Our Dentists, Hitech City</title>
+    <meta name="description" content="Meet the dentists at Gnathos Dental, a hospital-based clinic inside Care Hospital, Hitech City, caring for patients in Hyderabad for over 15 years.">
     <meta name="keywords" content="about gnathos dental, dental clinic hyderabad, expert dentists, dental care mission">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -26,8 +16,8 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
-    <meta property="og:title" content="About Gnathos Dental | Best Dental Clinic in Hyderabad" />
-    <meta property="og:description" content="15+ years of expert dental care in Hyderabad. Meet our MDS specialist team and learn why 10,000+ patients choose Gnathos Dental." />
+    <meta property="og:title" content="About Gnathos Dental | Our Dentists, Hitech City" />
+    <meta property="og:description" content="Meet the dentists at Gnathos Dental, a hospital-based clinic inside Care Hospital, Hitech City, caring for patients in Hyderabad for over 15 years." />
     <meta property="og:url" content="https://gnathosdental.in/about.php" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
@@ -40,7 +30,7 @@
       "@type": "Dentist",
       "name": "Gnathos Dental",
       "url": "https://gnathosdental.in/",
-      "description": "Gnathos Dental is the best dental clinic in Hyderabad, providing advanced, painless dental care for 15+ years with a team of MDS specialists.",
+      "description": "Gnathos Dental is a hospital-based dental clinic in Hyderabad, providing advanced, comfortable dental care for 15+ years with a team of MDS specialists.",
       "telephone": "+919955708885",
       "email": "gnathosdentalcare@gmail.com",
       "address": {
@@ -55,8 +45,7 @@
         { "@type": "Person", "name": "Dr. Navatha Mortha", "jobTitle": "MDS Oral and Maxillofacial Surgeon" },
         { "@type": "Person", "name": "Dr. Pratyusha", "jobTitle": "BDS Consultant Dental Surgeon" },
         { "@type": "Person", "name": "Dr. Suresh PL", "jobTitle": "MDS Senior Consultant Oral and Maxillofacial Surgeon" }
-      ],
-      "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "500", "bestRating": "5" }
+      ]
     }
     </script>
     <script type="application/ld+json">
@@ -65,7 +54,7 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "How many years has Gnathos Dental been operating in Hyderabad?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Gnathos Dental has been providing expert dental care in Hyderabad for over 15 years, serving more than 10,000 happy patients across the city." }},
+          "acceptedAnswer": { "@type": "Answer", "text": "Gnathos Dental has been providing expert dental care in Hyderabad for over 15 years, caring for patients from across the city." }},
         { "@type": "Question", "name": "How many dentists are at Gnathos Dental?",
           "acceptedAnswer": { "@type": "Answer", "text": "Our team includes Dr. Navatha Mortha (MDS Oral Surgeon), Dr. Pratyusha (BDS Consultant), and Dr. Suresh PL (MDS, MOMS RCPS UK Senior Consultant)." }},
         { "@type": "Question", "name": "Where is Gnathos Dental located?",
@@ -80,6 +69,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -91,7 +81,7 @@
         <div class="container mx-auto px-4 lg:px-8">
             <!-- Breadcrumbs -->
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a>
+                <a href="/" class="hover:text-gnathos">Home</a>
                 <span>/</span>
                 <span class="text-gray-900 font-medium">About</span>
             </nav>
@@ -105,7 +95,7 @@
                         <h1 class="text-4xl lg:text-6xl font-bold text-gray-800 leading-tight">
                             About Gnathos Dental –
                             <span class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent">
-                                Best Dental Clinic in Hyderabad</span>
+                                Dental Clinic in Hyderabad</span>
                         </h1>
                         <h2 class="text-2xl lg:text-3xl font-bold text-gray-800 leading-tight mt-2">
                             Transforming Smiles,
@@ -122,18 +112,15 @@
                 <div class="relative">
                     <div
                         class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl flex items-center justify-center">
-                        <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=500&h=500&fit=crop&crop=center"
-                            alt="Gnathos Dental Team" class="w-full h-full object-cover rounded-2xl">
+                        <img src="assets/images/GNA Dental/homepage2/doc.webp" width="680" height="453"
+                            alt="Dentist in a treatment room at Gnathos Dental, Care Hospital, Hitech City" class="w-full h-full object-cover rounded-2xl">
                     </div>
                     <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-xl shadow-lg">
                         <div class="flex items-center space-x-2">
-                            <svg class="w-5 h-5 text-yellow-400 fill-current" viewBox="0 0 24 24">
-                                <path
-                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                            </svg>
-                            <span class="font-semibold">5.0 Rating</span>
+                            <span aria-hidden="true">🏥</span>
+                            <span class="font-semibold">Inside Care Hospital</span>
                         </div>
-                        <div class="text-sm text-gray-600">1000+ Reviews</div>
+                        <div class="text-sm text-gray-600">Hitech City, Hyderabad</div>
                     </div>
                 </div>
             </div>
@@ -145,9 +132,9 @@
         <div class="container mx-auto px-4 lg:px-8">
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
                 <div class="text-center">
-                    <div class="text-4xl mb-2">👥</div>
-                    <div class="text-3xl lg:text-4xl font-bold text-gnathos mb-2">10,000+</div>
-                    <div class="text-gray-600 font-medium">Happy Patients</div>
+                    <div class="text-4xl mb-2">🩺</div>
+                    <div class="text-3xl lg:text-4xl font-bold text-gnathos mb-2">MDS</div>
+                    <div class="text-gray-600 font-medium">Specialist Surgeons</div>
                 </div>
                 <div class="text-center">
                     <div class="text-4xl mb-2">⏰</div>
@@ -155,14 +142,14 @@
                     <div class="text-gray-600 font-medium">Years Experience</div>
                 </div>
                 <div class="text-center">
-                    <div class="text-4xl mb-2">⭐</div>
-                    <div class="text-3xl lg:text-4xl font-bold text-gnathos mb-2">5</div>
-                    <div class="text-gray-600 font-medium">Star Rating</div>
+                    <div class="text-4xl mb-2">🏥</div>
+                    <div class="text-3xl lg:text-4xl font-bold text-gnathos mb-2">Inside</div>
+                    <div class="text-gray-600 font-medium">Care Hospital, Hitech City</div>
                 </div>
                 <div class="text-center">
-                    <div class="text-4xl mb-2">📍</div>
-                    <div class="text-3xl lg:text-4xl font-bold text-gnathos mb-2">4</div>
-                    <div class="text-gray-600 font-medium">Clinic Locations</div>
+                    <div class="text-4xl mb-2">📅</div>
+                    <div class="text-3xl lg:text-4xl font-bold text-gnathos mb-2">6 Days</div>
+                    <div class="text-gray-600 font-medium">Mon–Sat, 10 AM–8 PM</div>
                 </div>
             </div>
         </div>
@@ -177,7 +164,7 @@
                         Our Story
                     </h2>
                     <p class="text-gray-600 max-w-2xl mx-auto">
-                        From humble beginnings to becoming Hyderabad's trusted dental care provider
+                        How a small clinic in Hitech City became a hospital-based dental practice
                     </p>
                 </div>
 
@@ -187,19 +174,19 @@
                             <div>
                                 <h3 class="text-2xl font-bold text-gray-800 mb-4">Founded on Care</h3>
                                 <p class="text-gray-600 leading-relaxed mb-4">
-                                    Gnathos Dental was founded with a simple yet powerful vision: to provide world-class
+                                    Gnathos Dental was founded with a simple yet powerful vision: to provide modern
                                     dental care that's accessible, comfortable, and transformative. Our journey began
                                     with Dr. Venkat's passion for creating beautiful, healthy smiles.
                                 </p>
                                 <p class="text-gray-600 leading-relaxed">
-                                    What started as a small clinic in Hitech City has grown into a network of dental
-                                    excellence, serving thousands of patients across Hyderabad with the same commitment
-                                    to quality and care.
+                                    What started as a small clinic in Hitech City has grown into a hospital-based
+                                    practice inside Care Hospital, caring for patients from across Hyderabad with the
+                                    same commitment to quality and care.
                                 </p>
                             </div>
                             <div>
-                                <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=400&h=300&fit=crop&crop=center"
-                                    alt="Dental clinic founding" class="w-full h-64 object-cover rounded-lg">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
+                                    alt="Gnathos Dental reception at Care Hospital, Hitech City" class="w-full h-64 object-cover rounded-lg">
                             </div>
                         </div>
                     </div>
@@ -288,10 +275,10 @@
 <section class="py-16 bg-white">
     <div class="container mx-auto px-4 lg:px-8">
         <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Why Gnathos Dental is Hyderabad's <span class="text-gnathos">Most Trusted Dental Clinic</span></h2>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Why Patients Choose <span class="text-gnathos">Gnathos Dental</span></h2>
             <div class="space-y-6 text-gray-700 text-base sm:text-lg leading-relaxed">
-                <p>Founded over 15 years ago, Gnathos Dental began with a simple mission: to bring world-class dental care to Hyderabad. Operating from within Care Hospital in Hitech City, our clinic combines the security and infrastructure of a hospital-based setting with the warmth of a boutique dental practice. Over the years, we have grown to serve more than 10,000 patients, earning a 4.9/5 Google rating and 500+ five-star reviews — a testament to our commitment to excellence and patient satisfaction.</p>
-                <p>What sets us apart is our investment in the latest dental technology imported from Germany and the USA. Our clinic features 3D Digital Smile Design for treatment visualization, Microscope-enhanced Root Canals for unmatched precision, Guided Implant Surgery for computer-assisted placement, Class B Autoclave sterilization for hospital-grade safety, and Same Day Implant protocols. This technology, combined with our team of MDS specialists, makes Gnathos Dental the <strong>best dental clinic in Hyderabad</strong> for advanced and painless treatments.</p>
+                <p>Founded over 15 years ago, Gnathos Dental began with a simple mission: to bring specialist, hospital-based dental care to Hyderabad. Operating from within Care Hospital in Hitech City, our clinic combines the security and infrastructure of a hospital-based setting with the warmth of a boutique dental practice. Over the years, we have grown into a hospital-based practice offering general, cosmetic and surgical dentistry under one roof.</p>
+                <p>What sets us apart is our investment in the latest dental technology imported from Germany and the USA. Our clinic features 3D Digital Smile Design for treatment visualization, Microscope-enhanced Root Canals for precise cleaning of the canals, Guided Implant Surgery for computer-assisted placement, Class B Autoclave sterilization for hospital-grade safety, and Same Day Implant protocols for suitable cases. Together with our team of MDS specialists, this lets our <strong>dental clinic in Hyderabad</strong> plan advanced treatment carefully and carry it out comfortably.</p>
             </div>
         </div>
     </div>
@@ -327,7 +314,7 @@
                     class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 text-center border border-gray-100">
                     <div
                         class="w-24 h-24 bg-gradient-to-r from-gnathos/10 to-teal-100 rounded-full mx-auto mb-4 overflow-hidden">
-                        <img src="assets/images/GNA Dental/Icons/Dr-Naveetha.jpg"
+                        <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Icons/Dr-Naveetha.webp"
                             alt="Dr. Navatha Mortha - Oral and Maxillofacial Surgeon"
                             class="w-full h-full object-cover">
                     </div>
@@ -342,7 +329,7 @@
                     class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 text-center border border-gray-100">
                     <div
                         class="w-24 h-24 bg-gradient-to-r from-blue-100 to-cyan-100 rounded-full mx-auto mb-4 overflow-hidden">
-                        <img src="assets/images/GNA Dental/homepage2/Dr-Pratyusha_.jpg"
+                        <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Dr-Pratyusha_.webp"
                             alt="Dr. Pratyusha - Consultant Dental Surgeon" class="w-full h-full object-cover">
                     </div>
                     <h3 class="text-xl font-bold text-gray-800 mb-1">Dr. Pratyusha</h3>
@@ -356,7 +343,7 @@
                     class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 text-center border border-gray-100">
                     <div
                         class="w-24 h-24 bg-gradient-to-r from-blue-100 to-cyan-100 rounded-full mx-auto mb-4 overflow-hidden">
-                        <img src="assets/images/GNA Dental/Icons/Dr-Suresh.jpg"
+                        <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Icons/Dr-Suresh.webp"
                             alt="Dr. Suresh PL - Senior Dental Surgeon" class="w-full h-full object-cover">
                     </div>
                     <h3 class="text-xl font-bold text-gray-800 mb-1">Dr. Suresh PL</h3>
@@ -373,7 +360,7 @@
     <div class="container mx-auto px-4 lg:px-8">
         <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-12">Frequently Asked Questions <span class="text-gnathos">About Gnathos Dental</span></h2>
         <div class="max-w-3xl mx-auto">
-            <div class="faq-item border-b"><button class="faq-question w-full py-6 flex justify-between items-center text-left" onclick="this.parentElement.classList.toggle('active')"><h3 class="font-semibold text-lg">How many years has Gnathos Dental been operating in Hyderabad?</h3><span class="faq-icon text-gnathos transition-transform">&#9660;</span></button><div class="faq-answer"><p class="pb-6 text-gray-600">Gnathos Dental has been providing expert dental care in Hyderabad for over 15 years, serving more than 10,000 happy patients across the city.</p></div></div>
+            <div class="faq-item border-b"><button class="faq-question w-full py-6 flex justify-between items-center text-left" onclick="this.parentElement.classList.toggle('active')"><h3 class="font-semibold text-lg">How many years has Gnathos Dental been operating in Hyderabad?</h3><span class="faq-icon text-gnathos transition-transform">&#9660;</span></button><div class="faq-answer"><p class="pb-6 text-gray-600">Gnathos Dental has been providing expert dental care in Hyderabad for over 15 years, caring for patients from across the city.</p></div></div>
             <div class="faq-item border-b"><button class="faq-question w-full py-6 flex justify-between items-center text-left" onclick="this.parentElement.classList.toggle('active')"><h3 class="font-semibold text-lg">How many dentists are at Gnathos Dental?</h3><span class="faq-icon text-gnathos transition-transform">&#9660;</span></button><div class="faq-answer"><p class="pb-6 text-gray-600">Our team includes Dr. Navatha Mortha (MDS Oral Surgeon), Dr. Pratyusha (BDS Consultant), and Dr. Suresh PL (MDS, MOMS RCPS UK Senior Consultant).</p></div></div>
             <div class="faq-item border-b"><button class="faq-question w-full py-6 flex justify-between items-center text-left" onclick="this.parentElement.classList.toggle('active')"><h3 class="font-semibold text-lg">Where is Gnathos Dental located?</h3><span class="faq-icon text-gnathos transition-transform">&#9660;</span></button><div class="faq-answer"><p class="pb-6 text-gray-600">We are located at Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City, Hyderabad – 500032.</p></div></div>
             <div class="faq-item border-b"><button class="faq-question w-full py-6 flex justify-between items-center text-left" onclick="this.parentElement.classList.toggle('active')"><h3 class="font-semibold text-lg">Is Gnathos Dental accredited?</h3><span class="faq-icon text-gnathos transition-transform">&#9660;</span></button><div class="faq-answer"><p class="pb-6 text-gray-600">Yes. We are ISO 9001 Certified and NABH Accredited, and have received multiple national and international healthcare awards.</p></div></div>
@@ -383,7 +370,7 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Gnathos Dental clinic in Hitech City Hyderabad" class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
         <div class="absolute top-0 right-0 w-96 h-96 bg-gnathos/10 rounded-full blur-[120px] animate-pulse"></div>
@@ -394,8 +381,7 @@
             <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Ready for the
                 <br><span class="text-gnathos">Perfect Smile?</span>
             </h2>
-            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Join <strong class="text-white">10,000+</strong>
-                happy patients who trust our specialists.</p>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Talk to our specialists about the treatment that suits you.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book
@@ -406,6 +392,8 @@
             </div>
         </div>
     </section>
+
+    <?php $guides_page = ''; include __DIR__ . '/includes/related-guides.php'; ?>
 
     <?php include_once './includes/footer.php'; ?>
 

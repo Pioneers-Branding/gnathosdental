@@ -4,32 +4,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Dental Clinic in HITEC City | Gnathos Dental</title>
-    <meta name="description" content="Looking for the best dental clinic in Hitech City? Gnathos Dental offers painless implants, root canals, aligners &amp; cosmetic dentistry near Hitech City, Hyderabad. Book: +91 9955 708 885">
+    <title>Dental Clinic in Hitech City | Gnathos Dental</title>
+    <meta name="description" content="Gnathos Dental is a hospital-based dental clinic inside Care Hospital, Hitech City, serving patients from Hitech City. Implants, root canals, aligners and more.">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="canonical" href="https://gnathosdental.in/dental-clinic-in-hitech-city.php" />
+    <link rel="canonical" href="https://gnathosdental.in/" />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Best Dental Clinic in Hitech City | Gnathos Dental Hyderabad" />
-    <meta property="og:description" content="Expert dental care near Hitech City: implants, root canals, aligners, cosmetic dentistry. Rated 4.9/5. Book at Gnathos Dental today." />
+    <meta property="og:title" content="Dental Clinic in Hitech City | Gnathos Dental" />
+    <meta property="og:description" content="Gnathos Dental is a hospital-based dental clinic inside Care Hospital, Hitech City, serving patients from Hitech City. Implants, root canals, aligners and more." />
     <meta property="og:url" content="https://gnathosdental.in/dental-clinic-in-hitech-city.php" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Dentist","name":"Gnathos Dental – Hitech City","description":"Gnathos Dental is the best dental clinic serving Hitech City, Hyderabad. Expert dentists, advanced technology, painless procedures.","url":"https://gnathosdental.in/dental-clinic-in-hitech-city.php","telephone":"+919955708885","email":"gnathosdentalcare@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Hitech City, Hyderabad"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"500","bestRating":"5"}}
+{"@context":"https://schema.org","@type":"Dentist","name":"Gnathos Dental – Hitech City","description":"Gnathos Dental is a hospital-based dental clinic serving Hitech City, Hyderabad. Expert dentists, advanced technology, comfortable procedures.","url":"https://gnathosdental.in/dental-clinic-in-hitech-city.php","telephone":"+919955708885","email":"gnathosdentalcare@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Hitech City, Hyderabad"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}]}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Best Dental Clinic in Hitech City","item":"https://gnathosdental.in/dental-clinic-in-hitech-city.php"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Clinic in Hitech City","item":"https://gnathosdental.in/dental-clinic-in-hitech-city.php"}]}
     </script>
     <style>
         body {
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -46,14 +45,14 @@
                             <svg class="w-3 sm:w-3.5 h-3 sm:h-3.5 fill-gnathos" viewBox="0 0 24 24">
                                 <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                             </svg>
-                            Best Dental Clinic in HITEC City
+                            Dental Clinic in HITEC City
                         </span>
                         <h1 class="text-[2rem] font-bold text-black leading-[1.1] tracking-tight mb-4 sm:mb-6">
-                            Best Dental Clinic in <br>
+                            Dental Clinic in <br>
                             <span class="text-gnathos">Hitech City</span>
                         </h1>
                         <p class="text-base sm:text-lg lg:text-xl text-gray-700 leading-relaxed font-medium">
-                            Experience the future of dentistry in HITEC City. Painless, precise, and premium care tailored exclusively for you.
+                            Experience the future of dentistry in HITEC City. Comfortable, precise, and premium care tailored exclusively for you.
                         </p>
                     </div>
 
@@ -69,34 +68,10 @@
                         </a>
                     </div>
 
-                    <!-- Review Badge -->
-                    <div class="flex items-center gap-3 sm:gap-4 pt-2 sm:pt-4">
-                        <div class="flex -space-x-3 sm:-space-x-4">
-                            <div class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=11" alt="Patient" class="w-full h-full object-cover">
-                            </div>
-                            <div class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=12" alt="Patient" class="w-full h-full object-cover">
-                            </div>
-                            <div class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=13" alt="Patient" class="w-full h-full object-cover">
-                            </div>
-                            <div class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=14" alt="Patient" class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex text-gnathos">
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
-                            </div>
-                            <p class="text-xs sm:text-sm text-gray-700 font-medium">
-                                <span class="font-bold text-gray-900">500+</span> 5-Star Reviews
-                            </p>
-                        </div>
+                    <!-- Visit info -->
+                    <div class="flex items-center gap-3 pt-2 sm:pt-4 text-sm sm:text-base text-gray-700 font-medium">
+                        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-gnathos/10 text-gnathos">🏥</span>
+                        <span>Inside Care Hospital, Hitech City · Mon–Sat, 10 AM–8 PM</span>
                     </div>
                 </div>
 
@@ -107,77 +82,77 @@
                             <!-- Row 1 -->
                             <div></div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/4.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/4.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div></div>
 
                             <!-- Row 2 -->
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/5.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/5.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/sm1.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/sm1.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/5.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/5.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/4.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/4.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
 
                             <!-- Row 3 -->
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after2.png" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after2.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after3.png" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after3.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/sm1.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/sm1.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
 
                             <!-- Row 4 -->
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/4.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/4.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/5.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/5.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/sm1.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/sm1.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after2.png" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after2.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
 
                             <!-- Row 5 -->
                             <div></div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after3.png" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after3.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Smile" class="w-full h-full object-cover">
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile" class="w-full h-full object-cover">
                             </div>
                             <div></div>
                         </div>
@@ -191,7 +166,7 @@
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Gnathos Dental \u2013 Serving Patients from <span class="text-gnathos">Hitech City, Hyderabad</span></h2>
                 <div class="text-gray-700 text-base sm:text-lg leading-relaxed">
-                    <p>Located right inside Care Hospital in Hitech City, Gnathos Dental is the most conveniently located premium dental clinic for IT professionals and residents of the area. Our hospital-based setup provides emergency medical support, Class B Autoclave sterilization, and the latest German-imported dental equipment including 3D scanners and surgical microscopes. As the best dental clinic in Hitech City with 15+ years of service, we specialize in painless implants, root canals, aligners, cosmetic dentistry, and laser treatments. Walk in or call +91 9955 708 885 to book.</p>
+                    <p>Located right inside Care Hospital in Hitech City, Gnathos Dental is the most conveniently located premium dental clinic for IT professionals and residents of the area. Our hospital-based setup provides emergency medical support, Class B Autoclave sterilization, and the latest German-imported dental equipment including 3D scanners and surgical microscopes. As a hospital-based dental clinic in Hitech City with 15+ years of service, we specialize in comfortable implants, root canals, aligners, cosmetic dentistry, and laser treatments. Walk in or call +91 9955 708 885 to book.</p>
                 </div>
             </div>
         </div>
@@ -201,20 +176,16 @@
     <div class="bg-gnathos py-2 overflow-hidden">
         <div class="flex whitespace-nowrap animate-marquee">
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
         </div>
     </div>
@@ -261,7 +232,7 @@
                             <div>
                                 <h4
                                     class="text-lg font-bold text-gray-900 group-hover:text-gnathos transition-colors leading-tight mb-1">
-                                    Painless Laser Dentistry</h4>
+                                    Comfortable Laser Dentistry</h4>
                                 <p class="text-gray-500 text-xs leading-relaxed">Advanced laser technology for
                                     comfortable treatments</p>
                             </div>
@@ -308,7 +279,7 @@
                         Technology →</a>
                 </div>
                 <div class="relative rounded-3xl overflow-hidden shadow-2xl min-h-[500px] fade-in">
-                    <img src="assets/images/GNA Dental/homepage2/oral_surgery.jpg"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/oral_surgery.webp"
                         alt="Advanced oral surgery technology at Gnathos Dental near Hitech City" class="absolute inset-0 w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                     <div
@@ -328,47 +299,28 @@
     <!-- Awards -->
     <section class="py-16 bg-white">
         <div class="container mx-auto px-4 lg:px-8 text-center">
-            <h3 class="text-xl font-bold text-gray-900">Awarded as the</h3>
+            <h3 class="text-xl font-bold text-gray-900">Recognition</h3>
             <h2
-                class="text-3xl md:text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-gnathos to-teal-600 bg-clip-text text-transparent mb-4">
-                Best Dental Clinic in Hyderabad</h2>
+                class="text-3xl md:text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-gnathos to-teal-600 bg-clip-text text-transparent mb-4">Awards &amp; Recognition</h2>
             <p class="font-bold text-gray-900 flex items-center justify-center gap-2 mb-8">🏆 We won! The Prestigious
                 Patient Service Award</p>
-            <div class="flex flex-wrap justify-center gap-4 mb-10">
-                <div
-                    class="flex items-center gap-3 bg-gradient-to-r from-gnathos/10 to-white px-6 py-3 rounded-full border border-gnathos/20 hover:scale-105 transition">
-                    <div class="w-12 h-12 bg-gnathos rounded-full flex items-center justify-center text-white">🏆</div>
-                    <div class="text-left">
-                        <p class="font-bold">Lifetime Warranty</p>
-                        <p class="text-xs text-gray-600">On All Treatments</p>
-                    </div>
-                </div>
-                <div
-                    class="flex items-center gap-3 bg-gradient-to-r from-gnathos/10 to-white px-6 py-3 rounded-full border border-gnathos/20 hover:scale-105 transition">
-                    <div class="w-12 h-12 bg-gnathos rounded-full flex items-center justify-center text-white">💰</div>
-                    <div class="text-left">
-                        <p class="font-bold">Lowest Price</p>
-                        <p class="text-xs text-gray-600">Guaranteed</p>
-                    </div>
-                </div>
-            </div>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2021.png"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2021.webp"
                         alt="Gnathos Dental award 2021" class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">Excellence Summit</h4>
                     <p class="text-xs text-gray-600">Forbes India</p>
                 </div>
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2022.png"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2022.webp"
                         alt="Gnathos Dental award 2022" class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">Asia Healthcare</h4>
                     <p class="text-xs text-gray-600">Award</p>
                 </div>
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2023.png"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2023.webp"
                         alt="Gnathos Dental award 2023" class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">International</h4>
                     <p class="text-xs text-gray-600">Business Award</p>
                 </div>
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2024.png"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2024.webp"
                         alt="Gnathos Dental award 2024" class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">International</h4>
                     <p class="text-xs text-gray-600">Excellence Award</p>
@@ -395,7 +347,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/homepage2/Dental Implant.jpg"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Dental Implant.webp"
                                 alt="Dental implant treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -420,18 +372,18 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Save-Your-Natural-Tooth.png"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Save-Your-Natural-Tooth.webp"
                                 alt="Root canal treatment to save natural teeth at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
-                                <h3 class="text-xl sm:text-2xl font-bold mb-2">Painless Root Canal</h3>
+                                <h3 class="text-xl sm:text-2xl font-bold mb-2">Comfortable Root Canal</h3>
                                 <div class="w-12 h-1 bg-gnathos mx-auto rounded-full mb-3"></div>
                             </div>
                         </div>
                         <div
                             class="flip-card-back absolute inset-0 bg-gnathos rounded-2xl shadow-xl p-6 sm:p-8 flex flex-col items-center justify-center text-center text-white">
-                            <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Painless Root Canal</h3>
+                            <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Comfortable Root Canal</h3>
                             <p class="text-xs sm:text-sm leading-relaxed mb-4 sm:mb-6 text-white/90">Save Your Natural
                                 Tooth. Relieves pain and eliminates infection using advanced rotary instruments.</p>
                             <a href="root-canal.php"
@@ -445,7 +397,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Restore-Your-Smile-With-Dental-Crowns.png"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Restore-Your-Smile-With-Dental-Crowns.webp"
                                 alt="Dental crowns and smile restoration at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -470,7 +422,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Oral- Surgery.png" alt="Oral surgery services at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Oral- Surgery.webp" alt="Oral surgery services at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
@@ -494,8 +446,8 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Safe & Painless-Wisdom-Tooth-Removal.png"
-                                alt="Safe and painless wisdom tooth removal at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Safe &amp; Painless-Wisdom-Tooth-Removal.webp"
+                                alt="Safe and comfortable wisdom tooth removal at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
@@ -519,7 +471,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/homepage2/general.jpg"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/general.webp"
                                 alt="Dental care at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -544,7 +496,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/laser-technology.png" alt="Laser dentistry technology at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/laser-technology.webp" alt="Laser dentistry technology at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
@@ -569,7 +521,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/homepage2/Aligners.jpg"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Aligners.webp"
                                 alt="Clear aligners treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -744,7 +696,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div
                     class="relative h-[450px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition hover:-translate-y-2 border-2 border-gnathos/20 group">
-                    <img src="assets/images/GNA Dental/Icons/Dr-Naveetha.jpg"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Icons/Dr-Naveetha.webp"
                         alt="Dr. Navatha Mortha - MDS Oral Surgeon at Gnathos Dental near Hitech City" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -757,7 +709,7 @@
                 </div>
                 <div
                     class="relative h-[450px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition hover:-translate-y-2 border-2 border-gnathos/20 group">
-                    <img src="assets/images/GNA Dental/homepage2/Dr-Pratyusha_.jpg"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Dr-Pratyusha_.webp"
                         alt="Dr. Pratyusha - BDS Consultant at Gnathos Dental near Hitech City" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -770,7 +722,7 @@
                 </div>
                 <div
                     class="relative h-[450px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition hover:-translate-y-2 border-2 border-gnathos/20 group">
-                    <img src="assets/images/GNA Dental/Icons/Dr-Suresh.jpg"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Icons/Dr-Suresh.webp"
                         alt="Dr. Suresh - Dental Specialist at Gnathos Dental near Hitech City" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -782,62 +734,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Transformations -->
-    <section class="py-16 bg-white">
-        <div class="container mx-auto px-4 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span
-                    class="inline-block bg-gnathos/10 text-gnathos px-4 py-1 rounded-full text-sm font-semibold mb-4">Our
-                    Work</span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900">Smile <span
-                        class="text-gnathos">Transformations</span></h2>
-            </div>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white/80 rounded-3xl p-4 shadow-lg border hover:-translate-y-2 transition">
-                    <div class="relative rounded-2xl overflow-hidden h-48 mb-3"><img
-                            src="assets/images/GNA Dental/homepage2/before1.png"
-                            alt="Before dental treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover"><span
-                            class="absolute top-3 right-3 bg-white/95 text-gnathos px-3 py-1 rounded-full text-xs font-bold uppercase">Dental
-                            Implant</span><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">Before</span>
-                    </div>
-                    <div class="relative rounded-2xl overflow-hidden h-48"><img
-                            src="assets/images/GNA Dental/homepage2/after1.png" alt="After dental treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover"><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">After</span>
-                    </div>
-                </div>
-                <div class="bg-white/80 rounded-3xl p-4 shadow-lg border hover:-translate-y-2 transition">
-                    <div class="relative rounded-2xl overflow-hidden h-48 mb-3"><img
-                            src="assets/images/GNA Dental/homepage2/before2.png"
-                            alt="Before dental treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover"><span
-                            class="absolute top-3 right-3 bg-white/95 text-gnathos px-3 py-1 rounded-full text-xs font-bold uppercase">Smile
-                            Design</span><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">Before</span>
-                    </div>
-                    <div class="relative rounded-2xl overflow-hidden h-48"><img
-                            src="assets/images/GNA Dental/homepage2/after2.png" alt="After dental treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover"><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">After</span>
-                    </div>
-                </div>
-                <div class="bg-white/80 rounded-3xl p-4 shadow-lg border hover:-translate-y-2 transition">
-                    <div class="relative rounded-2xl overflow-hidden h-48 mb-3"><img
-                            src="assets/images/GNA Dental/homepage2/before3_.png"
-                            alt="Before dental treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover"><span
-                            class="absolute top-3 right-3 bg-white/95 text-gnathos px-3 py-1 rounded-full text-xs font-bold uppercase">Aligners</span><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">Before</span>
-                    </div>
-                    <div class="relative rounded-2xl overflow-hidden h-48"><img
-                            src="assets/images/GNA Dental/homepage2/after3.png" alt="After dental treatment at Gnathos Dental near Hitech City" class="w-full h-full object-cover"><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">After</span>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center mt-12"><a href="contact.php"
-                    class="inline-flex items-center gap-3 bg-gradient-to-r from-gnathos to-emerald-500 text-white px-10 py-5 rounded-full font-bold text-lg shadow-2xl hover:scale-105 transition">📞
-                    Book An Appointment</a></div>
         </div>
     </section>
 
@@ -878,7 +774,7 @@
                         </div>
                         <div>
                             <h3 class="text-xl font-bold mb-2">Longer Lasting</h3>
-                            <p class="text-gray-600 text-sm">Premium materials with lifetime warranties.</p>
+                            <p class="text-gray-600 text-sm">Premium materials from established manufacturers.</p>
                         </div>
                     </div>
                     <div
@@ -889,12 +785,12 @@
                         </div>
                         <div>
                             <h3 class="text-xl font-bold mb-2">More Comfortable</h3>
-                            <p class="text-gray-600 text-sm">Painless dentistry with advanced techniques.</p>
+                            <p class="text-gray-600 text-sm">Comfortable dentistry with advanced techniques.</p>
                         </div>
                     </div>
                 </div>
-                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-gnathos/20"><img
-                        src="assets/images/GNA Dental/homepage2/why.png"
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-gnathos/20"><img loading="lazy" decoding="async"
+                        src="assets/images/GNA Dental/homepage2/why.webp"
                         alt="Dental care at Gnathos Dental near Hitech City" class="w-full h-[500px] object-cover hover:scale-105 transition duration-700">
                     <div
                         class="absolute -bottom-6 -left-6 bg-dark/90 backdrop-blur-xl rounded-2xl p-6 border border-gnathos/20 hidden sm:flex items-center gap-3">
@@ -902,8 +798,8 @@
                             class="w-12 h-12 bg-gnathos rounded-full flex items-center justify-center text-white text-xl">
                             ✓</div>
                         <div>
-                            <p class="text-2xl font-bold text-white">1000+</p>
-                            <p class="text-sm text-gray-300">Happy Patients</p>
+                            <p class="text-2xl font-bold text-white">15+</p>
+                            <p class="text-sm text-gray-300">Years of Care</p>
                         </div>
                     </div>
                 </div>
@@ -913,7 +809,7 @@
 
     <!-- CTA -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Dental care at Gnathos Dental near Hitech City" class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
         <div class="absolute top-0 right-0 w-96 h-96 bg-gnathos/10 rounded-full blur-[120px] animate-pulse"></div>
@@ -927,8 +823,7 @@
                         <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Ready for the
                             <br><span class="text-gnathos">Perfect Smile?</span>
                         </h2>
-                        <p class="text-xl text-gray-300 mb-10">Join <strong class="text-white">10,000+</strong> happy
-                            patients who trust our specialists.</p>
+                        <p class="text-xl text-gray-300 mb-10">Talk to our specialists about the treatment that suits you.</p>
                         <div class="flex flex-col sm:flex-row gap-5 mb-12">
                             <a href="contact.php"
                                 class="flex-1 bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition">Book
@@ -937,15 +832,9 @@
                                 class="flex-1 border-2 border-white/20 bg-white/5 hover:bg-white/10 text-white rounded-2xl h-16 text-lg font-bold flex items-center justify-center gap-3 transition">📞
                                 Call Today</a>
                         </div>
-                        <div class="flex items-center gap-8 pt-8 border-t border-white/10">
-                            <div class="flex -space-x-3"><img src="https://i.pravatar.cc/100?img=21"
-                                    alt="Dental care at Gnathos Dental near Hitech City" class="w-10 h-10 rounded-full border-2 border-dark"><img
-                                    src="https://i.pravatar.cc/100?img=22"
-                                    alt="Dental care at Gnathos Dental near Hitech City" class="w-10 h-10 rounded-full border-2 border-dark"><img
-                                    src="https://i.pravatar.cc/100?img=23"
-                                    alt="Dental care at Gnathos Dental near Hitech City" class="w-10 h-10 rounded-full border-2 border-dark"></div>
-                            <p class="text-sm text-gray-400"><strong class="block text-white">4.9/5 Rating</strong>by
-                                Google Reviews</p>
+                        <div class="flex items-center gap-4 pt-8 border-t border-white/10">
+                            <span class="text-2xl">🏥</span>
+                            <p class="text-sm text-gray-400"><strong class="block text-white">Inside Care Hospital</strong>Hitech City, Hyderabad</p>
                         </div>
                     </div>
                     <div class="p-12 lg:p-16 bg-white/[0.02]">
@@ -999,23 +888,21 @@
                 <div class="faq-item border-b"><button
                         class="faq-question w-full py-6 flex justify-between items-center text-left"
                         onclick="this.parentElement.classList.toggle('active')">
-                        <h3 class="font-semibold text-lg">Why is Gnathos Dental considered the best?</h3><span
+                        <h3 class="font-semibold text-lg">What makes Gnathos Dental different?</h3><span
                             class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">We combine 15+ years of expertise with world-class technology like
-                            3D scanning and Laser dentistry.</p>
+                        <p class="pb-6 text-gray-600">We are a hospital-based clinic inside Care Hospital, Hitech City, with 15+ years of experience and technology such as 3D scanning and laser dentistry.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b"><button
                         class="faq-question w-full py-6 flex justify-between items-center text-left"
                         onclick="this.parentElement.classList.toggle('active')">
-                        <h3 class="font-semibold text-lg">Do you offer Lifetime Warranty?</h3><span
+                        <h3 class="font-semibold text-lg">Do you give an estimate before treatment?</h3><span
                             class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Yes, we offer warranties on premium dental implants and ceramic
-                            crowns.</p>
+                        <p class="pb-6 text-gray-600">Yes. After the examination and any X-rays, we explain your options and give you a detailed estimate before treatment starts.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b"><button
@@ -1025,8 +912,7 @@
                             class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Absolutely not. We specialize in 'Painless Dentistry' using
-                            advanced anesthesia.</p>
+                        <p class="pb-6 text-gray-600">Most treatment is done under local anaesthesia, so you feel pressure rather than pain. We explain each step and check that you are comfortable throughout.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b"><button
@@ -1044,6 +930,8 @@
     </section>
 
 
+
+    <?php $guides_page = ''; include __DIR__ . '/includes/related-guides.php'; ?>
 
     <?php include_once './includes/footer.php'; ?>
     <script src="assets/js/main.js"></script>

@@ -4,20 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Dental Implants in Nizampet, Hyderabad | Gnathos Dental - Advanced Implant Center</title>
-    <meta name="description" content="Best dental implants in Nizampet, Hyderabad at Gnathos Dental. Same-day implants, 3D guided surgery, expert surgeons. Affordable & painless. Book: +91 9955 708 885">
-   best dental implants Nizampet, dental implant center, single tooth implant, all on 4 implants, same day implants, dental implant cost Nizampet, implant dentist, dental implants Nizampet, dental implants Nizampet Hyderabad implant cost Hyderabad, implant dentist">
+    <title>Dental Implants in Nizampet | Gnathos Dental</title>
+    <meta name="description" content="Dental Implants for patients from Nizampet, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
+   dental implants Nizampet, dental implant center, single tooth implant, all on 4 implants, same day implants, dental implant cost Nizampet, implant dentist, dental implants Nizampet, dental implants Nizampet Hyderabad implant cost Hyderabad, implant dentist">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -26,7 +16,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://gnathosdental.in/dental-implant-in-nizampet.php">
+    <link rel="canonical" href="https://gnathosdental.in/dental-implant.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
@@ -49,18 +39,19 @@
     <meta name="geo.placename" content="Nizampet, Hyderabad" />
 
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Dental Implants in Nizampet, Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Expert dental implants near Nizampet, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
+    <meta property="og:title" content="Dental Implants in Nizampet | Gnathos Dental" />
+    <meta property="og:description" content="Dental Implants for patients from Nizampet, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885." />
     <meta property="og:url" content="https://gnathosdental.in/dental-implant-in-nizampet.php" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalProcedure","name":"Dental Implants in Nizampet, Hyderabad","description":"Dental Implants at Gnathos Dental, serving patients from Nizampet, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Nizampet, Hyderabad"}}}
+{"@context":"https://schema.org","@type":"MedicalProcedure","name":"Dental Implants in Nizampet, Hyderabad","description":"Dental Implants at Gnathos Dental, serving patients from Nizampet, Hyderabad. Comfortable, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Nizampet, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Implants","item":"https://gnathosdental.in/dental-implant.php"},{"@type":"ListItem","position":3,"name":"Dental Implants in Nizampet","item":"https://gnathosdental.in/dental-implant-in-nizampet.php"}]}
     </script>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -72,7 +63,7 @@
         <div class="container mx-auto px-4 lg:px-8">
             <!-- Breadcrumbs -->
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a>
+                <a href="/" class="hover:text-gnathos">Home</a>
                 <span>/</span>
                 <a href="#" class="hover:text-gnathos">Services</a>
                 <span>/</span>
@@ -83,27 +74,26 @@
                     <div class="space-y-4">
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">
-                            🦷 Best Dental Implants in Nizampet
+                            🦷 Dental Implants in Nizampet
                         </span>
                         <h1 class="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">
                             Regain Your
                             <span class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Smile
                             </span>
-                            <br>with the Best Dental Implant Treatment in Nizampet
+                            <br>with Dental Implant Treatment in Nizampet
                         </h1>
                         <p class="text-lg text-gray-600 leading-relaxed">
-                            At Gnathos Dental Clinic, we specialise in providing world-class dental implant solutions
+                            At Gnathos Dental Clinic, we specialise in providing modern dental implant solutions
                             tailored to restore both function and confidence. Whether you're missing a single tooth or
                             need a full-arch replacement, our experienced implant team utilises the latest techniques
-                            and premium materials to deliver long-lasting, natural-looking results. Choose us for the
-                            best dental implant treatment in Nizampet — where precision meets compassion and your smile
+                            and premium materials to deliver long-lasting, natural-looking results. Choose us for dental implant treatment in Nizampet — where precision meets compassion and your smile
                             is our top priority.
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
                             class="bg-gradient-to-r from-gnathos to-teal-500 hover:from-gnathos/90 hover:to-teal-600 text-white px-8 py-4 rounded-full font-bold text-lg transition">
-                            Book Free Consultation
+                            Book a Consultation
                         </a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 hover:border-gnathos text-gray-700 hover:text-gnathos px-8 py-4 rounded-full font-bold text-lg transition">
@@ -114,7 +104,7 @@
                 <div class="relative">
                     <div
                         class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl flex items-center justify-center">
-                        <img src="assets/images/GNA Dental/Bridge-The-Gap In-Your-Smile.png"
+                        <img src="assets/images/GNA Dental/Bridge-The-Gap In-Your-Smile.webp"
                             alt="Advanced Dental Implant Procedure - Expert Treatment"
                             class="w-full h-full object-cover rounded-2xl">
                     </div>
@@ -394,7 +384,7 @@
                     </svg>
                     <div>
                         <h3 class="font-semibold text-gray-800 mb-2">Permanent Solution</h3>
-                        <p class="text-gray-600 text-sm">Last a lifetime with proper care and maintenance.</p>
+                        <p class="text-gray-600 text-sm">Last for many years with proper care and maintenance.</p>
                     </div>
                 </div>
 
@@ -458,7 +448,7 @@
                     Facilities and Technology
                 </h2>
                 <p class="text-gray-600 max-w-3xl mx-auto">
-                    State-of-the-art equipment and world-class facilities for the most advanced implant treatments.
+                    State-of-the-art equipment and modern facilities for the most advanced implant treatments.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -633,8 +623,7 @@
                         <h3 class="text-xl font-semibold text-gray-800">Quality Assurance</h3>
                     </div>
                     <div>
-                        <p class="text-gray-600 text-sm">Use of premium implant systems with long-term clinical data and
-                            proven success rates.</p>
+                        <p class="text-gray-600 text-sm">Use of established implant systems backed by long-term clinical research.</p>
                     </div>
                 </div>
 
@@ -820,7 +809,7 @@
                         </button>
                         <div class="hidden px-6 pb-6">
                             <p class="text-gray-600 leading-relaxed">With proper care and maintenance, dental implants
-                                can last a lifetime. The crown on top may need replacement after 10-20 years due to
+                                can last for many years. The crown on top may need replacement after 10-20 years due to
                                 normal wear, but the implant itself is designed to be a permanent solution. Regular
                                 dental check-ups and good oral hygiene are essential for longevity.</p>
                         </div>
@@ -841,8 +830,7 @@
                         </button>
                         <div class="hidden px-6 pb-6">
                             <p class="text-gray-600 leading-relaxed">The cost of dental implants varies based on the
-                                number of implants, type of restoration, and individual case complexity. At Gnathos
-                                Dental, we offer competitive pricing for the best dental implants in Nizampet. We
+                                number of implants, type of restoration, and individual case complexity. We
                                 provide detailed cost estimates during consultation and offer flexible payment options.
                             </p>
                         </div>
@@ -863,7 +851,7 @@
                         </button>
                         <div class="hidden px-6 pb-6">
                             <p class="text-gray-600 leading-relaxed">Our dental implant procedures are performed under
-                                local anesthesia, making them virtually painless. Most patients experience minimal
+                                local anesthesia, making them comfortable. Most patients experience minimal
                                 discomfort during and after the procedure. We use advanced techniques and provide
                                 comprehensive post-operative care instructions to ensure a comfortable recovery.</p>
                         </div>
@@ -896,7 +884,7 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Dental Implants at Gnathos Dental serving Nizampet, Hyderabad"
                 class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
@@ -908,7 +896,7 @@
             <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Ready for Your Dental Implant
                 <br><span class="text-gnathos">Consultation?</span>
             </h2>
-            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get the best dental implants in Nizampet at our
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get dental implants in Nizampet at our
                 advanced implant center. Expert surgeons, latest technology, and affordable prices.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
@@ -928,49 +916,15 @@
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Dental Implants Near Nizampet &#8211; <span class="text-gnathos">Why Patients Choose Gnathos Dental</span></h2>
                 <div class="text-gray-700 text-base sm:text-lg leading-relaxed">
-                    <p>Patients from Nizampet seeking expert dental implants choose Gnathos Dental in Hitech City for our combination of advanced technology, experienced MDS specialists, and painless treatment protocols. Our hospital-based clinic inside Care Hospital offers 3D-guided implant surgery, same-day implant options, and lifetime warranties on premium implants, ensuring the highest standards of care and safety. With 15+ years of experience, 10,000+ happy patients, and a 4.9/5 Google rating, we are the most trusted destination for dental implants near Nizampet, Hyderabad. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
+                    <p>Patients from Nizampet seeking expert dental implants choose Gnathos Dental in Hitech City for our combination of advanced technology, experienced MDS specialists, and comfortable treatment protocols. Our hospital-based clinic inside Care Hospital offers 3D-guided implant surgery and same-day implant options where suitable, with hospital-grade safety standards. With 15+ years of experience and a hospital-based clinic inside Care Hospital, Hitech City, we offer dental implants for patients from Nizampet, Hyderabad. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Location Links Section -->
-    <section class="py-12 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Dental Implants Across Hyderabad</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                <a href="dental-implant-in-abids.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Abids</a>
-                <a href="dental-implant-in-alwal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Alwal</a>
-                <a href="dental-implant-in-ameerpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Ameerpet</a>
-                <a href="dental-implant-in-attapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Attapur</a>
-                <a href="dental-implant-in-bachupally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Bachupally</a>
-                <a href="dental-implant-in-banjara-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Banjara Hills</a>
-                <a href="dental-implant-in-begumpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Begumpet</a>
-                <a href="dental-implant-in-chandanagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Chandanagar</a>
-                <a href="dental-implant-in-dilsukhnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Dilsukhnagar</a>
-                <a href="dental-implant-in-ecil.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in ECIL</a>
-                <a href="dental-implant-in-gachibowli.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Gachibowli</a>
-                <a href="dental-implant-in-himayatnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Himayatnagar</a>
-                <a href="dental-implant-in-hitech-city.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Hitech City</a>
-                <a href="dental-implant-in-jubilee-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Jubilee Hills</a>
-                <a href="dental-implant-in-kompally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Kompally</a>
-                <a href="dental-implant-in-kondapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Kondapur</a>
-                <a href="dental-implant-in-kukatpally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Kukatpally</a>
-                <a href="dental-implant-in-lb-nagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in LB Nagar</a>
-                <a href="dental-implant-in-madhapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Madhapur</a>
-                <a href="dental-implant-in-manikonda.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Manikonda</a>
-                <a href="dental-implant-in-mehdipatnam.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Mehdipatnam</a>
-                <a href="dental-implant-in-miyapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Miyapur</a>
-                <a href="dental-implant-in-nallakunta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Nallakunta</a>
-                <a href="dental-implant-in-nizampet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Nizampet</a>
-                <a href="dental-implant-in-punjagutta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Punjagutta</a>
-                <a href="dental-implant-in-secunderabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Secunderabad</a>
-                <a href="dental-implant-in-shamshabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Shamshabad</a>
-                <a href="dental-implant-in-tolichowki.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Tolichowki</a>
-                <a href="dental-implant-in-uppal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental implants in Uppal</a>
-            </div>
-        </div>
-    </section>
+    <?php $guides_page = 'dental-implant.php'; include __DIR__ . '/includes/related-guides.php'; ?>
+
 
     <?php include_once './includes/footer.php'; ?>
 

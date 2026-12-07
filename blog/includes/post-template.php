@@ -27,9 +27,8 @@ if (!$post) {
     <title>Article Not Found | Gnathos Dental Blog</title>
     <meta name="robots" content="noindex, follow">
     <link rel="icon" href="<?php echo $path; ?>assets/images/GNA Dental/Icons/fav.png" type="image/png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link rel="stylesheet" href="<?php echo $path; ?>assets/css/styles.css">
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 <body class="bg-gray-50">
     <?php include __DIR__ . '/../../includes/header.php'; ?>
@@ -50,7 +49,7 @@ $services     = gnathos_service_pages();
 $primary_page = $post['primary_page'];
 $primary_name = $services[$primary_page] ?? 'our dental treatments';
 $post_url     = gnathos_blog_abs_url($post['slug']);
-$image_url    = gnathos_asset_url($post['image'], $path);
+$image_url    = gnathos_img_url($post['image'], $path);
 $image_abs    = gnathos_asset_abs($post['image']);
 $image_alt    = $post['image_alt'] ?: $post['title'];
 $meta_title   = $post['meta_title'] ?: $post['title'] . ' | Gnathos Dental';
@@ -178,10 +177,6 @@ $related = gnathos_blog_related($post, 3);
     <script type="application/ld+json"><?php echo json_encode($block, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG); ?></script>
     <?php endforeach; ?>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', 'gnathos-dark': '#009a91', dark: '#001817' } } } }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<?php echo $path; ?>assets/css/styles.css">
     <style>
@@ -218,6 +213,7 @@ $related = gnathos_blog_related($post, 3);
         .blog-faq[open] .faq-icon { transform: rotate(45deg); }
         @media (max-width: 1023px) { body { padding-bottom: 4.5rem; } }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
@@ -242,7 +238,7 @@ $related = gnathos_blog_related($post, 3);
                         <div class="flex flex-wrap items-center gap-x-4 gap-y-3 text-sm text-gray-500">
                             <div class="flex items-center gap-3">
                                 <?php if ($author_photo): ?>
-                                <img src="<?php echo gnathos_asset_url($author_photo, $path); ?>" alt="<?php echo gnathos_e($post['author']); ?>" class="w-10 h-10 rounded-full object-cover border-2 border-gnathos" width="40" height="40">
+                                <img src="<?php echo gnathos_img_url($author_photo, $path); ?>" alt="<?php echo gnathos_e($post['author']); ?>" class="w-10 h-10 rounded-full object-cover border-2 border-gnathos" width="40" height="40">
                                 <?php else: ?>
                                 <span class="w-10 h-10 rounded-full bg-gnathos/10 text-gnathos-dark font-black flex items-center justify-center">GD</span>
                                 <?php endif; ?>
@@ -380,7 +376,7 @@ $related = gnathos_blog_related($post, 3);
                     <?php foreach ($related as $r): ?>
                     <article class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-lg transition overflow-hidden group flex flex-col">
                         <a href="<?php echo gnathos_blog_url($r['slug'], $path); ?>" class="block aspect-[16/10] overflow-hidden bg-gray-100">
-                            <img src="<?php echo gnathos_asset_url($r['image'], $path); ?>" alt="<?php echo gnathos_e($r['image_alt'] ?: $r['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <img src="<?php echo gnathos_img_url($r['image'], $path); ?>" alt="<?php echo gnathos_e($r['image_alt'] ?: $r['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </a>
                         <div class="p-5 flex-1 flex flex-col">
                             <span class="text-xs font-bold text-gnathos-dark uppercase tracking-wider mb-2"><?php echo gnathos_e($r['category']); ?></span>

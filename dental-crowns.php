@@ -4,23 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Dental Crowns & Bridges in Hyderabad | Gnathos Dental - Restore Your Smile</title>
-    <meta name="description"
-        content="Restore your smile with high-quality dental crowns and bridges in Hyderabad. Expert prosthodontists at Gnathos Dental offer ceramic and metal crowns with advanced technology.">
+    <title>Dental Crowns &amp; Bridges in Hyderabad | Gnathos Dental</title>
+    <meta name="description" content="Zirconia, ceramic and metal-ceramic crowns and bridges in Hyderabad at Gnathos Dental, Care Hospital, Hitech City. Get a detailed estimate.">
     <meta name="keywords"
         content="dental crowns Hyderabad, dental bridges, tooth restoration, ceramic crowns, metal crowns, prosthodontist">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <link rel="canonical" href="https://gnathosdental.in/dental-crowns.php">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -30,8 +19,8 @@
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
-    <meta property="og:title" content="Best Dental Crowns & Bridges in Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="High-quality dental crowns and bridges in Hyderabad. Ceramic, zirconia, metal options. Expert prosthodontists at Gnathos Dental. Book your consultation." />
+    <meta property="og:title" content="Dental Crowns &amp; Bridges in Hyderabad | Gnathos Dental" />
+    <meta property="og:description" content="Zirconia, ceramic and metal-ceramic crowns and bridges in Hyderabad at Gnathos Dental, Care Hospital, Hitech City. Get a detailed estimate." />
     <meta property="og:url" content="https://gnathosdental.in/dental-crowns.php" />
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns & Bridges","item":"https://gnathosdental.in/dental-crowns.php"}]}
@@ -92,6 +81,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -103,7 +93,7 @@
         <div class="container mx-auto px-4 lg:px-8">
             <!-- Breadcrumbs -->
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a>
+                <a href="/" class="hover:text-gnathos">Home</a>
                 <span>/</span>
                 <a href="#" class="hover:text-gnathos">Services</a>
                 <span>/</span>
@@ -114,7 +104,7 @@
                     <div class="space-y-4">
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">
-                            👑 Best Dental Crowns & Bridges in Hyderabad
+                            👑 Dental Crowns & Bridges in Hyderabad
                         </span>
                         <h1 class="text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">
                             Restore Your Smile With
@@ -130,7 +120,7 @@
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
                             class="bg-gradient-to-r from-gnathos to-teal-500 hover:from-gnathos/90 hover:to-teal-600 text-white px-8 py-4 rounded-full font-bold text-lg transition">
-                            Book Free Consultation
+                            Book a Consultation
                         </a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 hover:border-gnathos text-gray-700 hover:text-gnathos px-8 py-4 rounded-full font-bold text-lg transition">
@@ -141,7 +131,7 @@
                 <div class="relative">
                     <div
                         class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl flex items-center justify-center">
-                        <img src="assets/images/GNA Dental/Restore-Your-Smile-With-Dental-Crowns.png"
+                        <img src="assets/images/GNA Dental/Restore-Your-Smile-With-Dental-Crowns.webp"
                             alt="Advanced Dental Crown Treatment - Expert Care"
                             class="w-full h-full object-cover rounded-2xl">
                     </div>
@@ -554,7 +544,7 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Dental crown and bridge restoration at Gnathos Dental Hyderabad"
                 class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
@@ -581,42 +571,8 @@
 
     
     <!-- Location Links Section -->
-    <section class="py-12 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Dental Crowns And Bridges Across Hyderabad</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                <a href="dental-crowns-in-abids.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Abids</a>
-                <a href="dental-crowns-in-alwal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Alwal</a>
-                <a href="dental-crowns-in-ameerpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Ameerpet</a>
-                <a href="dental-crowns-in-attapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Attapur</a>
-                <a href="dental-crowns-in-bachupally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Bachupally</a>
-                <a href="dental-crowns-in-banjara-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Banjara Hills</a>
-                <a href="dental-crowns-in-begumpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Begumpet</a>
-                <a href="dental-crowns-in-chandanagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Chandanagar</a>
-                <a href="dental-crowns-in-dilsukhnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Dilsukhnagar</a>
-                <a href="dental-crowns-in-ecil.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in ECIL</a>
-                <a href="dental-crowns-in-gachibowli.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Gachibowli</a>
-                <a href="dental-crowns-in-himayatnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Himayatnagar</a>
-                <a href="dental-crowns-in-hitech-city.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Hitech City</a>
-                <a href="dental-crowns-in-jubilee-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Jubilee Hills</a>
-                <a href="dental-crowns-in-kompally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Kompally</a>
-                <a href="dental-crowns-in-kondapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Kondapur</a>
-                <a href="dental-crowns-in-kukatpally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Kukatpally</a>
-                <a href="dental-crowns-in-lb-nagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in LB Nagar</a>
-                <a href="dental-crowns-in-madhapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Madhapur</a>
-                <a href="dental-crowns-in-manikonda.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Manikonda</a>
-                <a href="dental-crowns-in-mehdipatnam.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Mehdipatnam</a>
-                <a href="dental-crowns-in-miyapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Miyapur</a>
-                <a href="dental-crowns-in-nallakunta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Nallakunta</a>
-                <a href="dental-crowns-in-nizampet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Nizampet</a>
-                <a href="dental-crowns-in-punjagutta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Punjagutta</a>
-                <a href="dental-crowns-in-secunderabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Secunderabad</a>
-                <a href="dental-crowns-in-shamshabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Shamshabad</a>
-                <a href="dental-crowns-in-tolichowki.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Tolichowki</a>
-                <a href="dental-crowns-in-uppal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best dental crowns and bridges in Uppal</a>
-            </div>
-        </div>
-    </section>
+    <?php $guides_page = 'dental-crowns.php'; include __DIR__ . '/includes/related-guides.php'; ?>
+
 
     <?php include_once './includes/footer.php'; ?>
 

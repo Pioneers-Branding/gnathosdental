@@ -4,11 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best General Dentistry in Nallakunta, Hyderabad | Gnathos Dental</title>
-    <meta name="description" content="Best General Dentistry in Nallakunta, Hyderabad at Gnathos Dental. Expert specialists, advanced technology, painless procedures. Book: +91 9955 708 885">
+    <title>General Dentistry in Nallakunta | Gnathos Dental</title>
+    <meta name="description" content="General Dentistry for patients from Nallakunta, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -17,7 +15,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://gnathosdental.in/general-dentistry-in-nallakunta.php">
+    <link rel="canonical" href="https://gnathosdental.in/general-dentistry.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
@@ -40,18 +38,19 @@
     <meta name="geo.placename" content="Nallakunta, Hyderabad" />
 
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="General Dentistry in Nallakunta, Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Expert general dentistry near Nallakunta, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
+    <meta property="og:title" content="General Dentistry in Nallakunta | Gnathos Dental" />
+    <meta property="og:description" content="General Dentistry for patients from Nallakunta, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885." />
     <meta property="og:url" content="https://gnathosdental.in/general-dentistry-in-nallakunta.php" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalProcedure","name":"General Dentistry in Nallakunta, Hyderabad","description":"General Dentistry at Gnathos Dental, serving patients from Nallakunta, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Nallakunta, Hyderabad"}}}
+{"@context":"https://schema.org","@type":"MedicalProcedure","name":"General Dentistry in Nallakunta, Hyderabad","description":"General Dentistry at Gnathos Dental, serving patients from Nallakunta, Hyderabad. Comfortable, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Nallakunta, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"General Dentistry","item":"https://gnathosdental.in/general-dentistry.php"},{"@type":"ListItem","position":3,"name":"General Dentistry in Nallakunta","item":"https://gnathosdental.in/general-dentistry-in-nallakunta.php"}]}
     </script>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -61,7 +60,7 @@
     <section class="pt-24 pb-16 bg-gradient-to-br from-emerald-50 via-white to-teal-50">
         <div class="container mx-auto px-4 lg:px-8">
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a><span>/</span><span
+                <a href="/" class="hover:text-gnathos">Home</a><span>/</span><span
                     class="text-gray-900 font-medium">General Dentistry</span>
             </nav>
             <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -69,7 +68,7 @@
                     <div class="space-y-4">
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">🦷
-                            Best General Dentistry in Nallakunta</span>
+                            General Dentistry in Nallakunta</span>
                         <h1 class="text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">Comprehensive General
                             Dental Care For Your<span
                                 class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Entire
@@ -80,8 +79,7 @@
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
-                            class="bg-gradient-to-r from-gnathos to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg transition">Book
-                            Free Consultation</a>
+                            class="bg-gradient-to-r from-gnathos to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg transition">Book a Consultation</a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-full font-bold text-lg transition">Emergency:
                             +91 9955 708 885</a>
@@ -89,7 +87,7 @@
                 </div>
                 <div class="relative">
                     <div class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl"><img
-                            src="assets/images/GNA Dental/Dental-Care.png" alt="General Dental Care"
+                            src="assets/images/GNA Dental/Dental-Care.webp" alt="General Dental Care"
                             class="w-full h-full object-cover rounded-2xl"></div>
                 </div>
             </div>
@@ -598,7 +596,7 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="General Dentistry at Gnathos Dental serving Nallakunta, Hyderabad"
                 class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
@@ -625,49 +623,15 @@
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">General Dentistry Near Nallakunta &#8211; <span class="text-gnathos">Why Patients Choose Gnathos Dental</span></h2>
                 <div class="text-gray-700 text-base sm:text-lg leading-relaxed">
-                    <p>Patients from Nallakunta seeking expert general dentistry choose Gnathos Dental in Hitech City for our combination of advanced technology, experienced MDS specialists, and painless treatment protocols. Our hospital-based clinic inside Care Hospital offers comprehensive family dental checkups, digital X-rays, professional cleanings, and preventive care programs, ensuring the highest standards of care and safety. With 15+ years of experience, 10,000+ happy patients, and a 4.9/5 Google rating, we are the most trusted destination for general dentistry near Nallakunta, Hyderabad. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
+                    <p>Patients from Nallakunta seeking expert general dentistry choose Gnathos Dental in Hitech City for our combination of advanced technology, experienced MDS specialists, and comfortable treatment protocols. Our hospital-based clinic inside Care Hospital offers comprehensive family dental checkups, digital X-rays, professional cleanings, and preventive care programs, ensuring the highest standards of care and safety. With 15+ years of experience and a hospital-based clinic inside Care Hospital, Hitech City, we offer general dentistry for patients from Nallakunta, Hyderabad. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Location Links Section -->
-    <section class="py-12 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">General Dentistry Across Hyderabad</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                <a href="general-dentistry-in-abids.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Abids</a>
-                <a href="general-dentistry-in-alwal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Alwal</a>
-                <a href="general-dentistry-in-ameerpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Ameerpet</a>
-                <a href="general-dentistry-in-attapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Attapur</a>
-                <a href="general-dentistry-in-bachupally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Bachupally</a>
-                <a href="general-dentistry-in-banjara-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Banjara Hills</a>
-                <a href="general-dentistry-in-begumpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Begumpet</a>
-                <a href="general-dentistry-in-chandanagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Chandanagar</a>
-                <a href="general-dentistry-in-dilsukhnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Dilsukhnagar</a>
-                <a href="general-dentistry-in-ecil.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in ECIL</a>
-                <a href="general-dentistry-in-gachibowli.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Gachibowli</a>
-                <a href="general-dentistry-in-himayatnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Himayatnagar</a>
-                <a href="general-dentistry-in-hitech-city.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Hitech City</a>
-                <a href="general-dentistry-in-jubilee-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Jubilee Hills</a>
-                <a href="general-dentistry-in-kompally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Kompally</a>
-                <a href="general-dentistry-in-kondapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Kondapur</a>
-                <a href="general-dentistry-in-kukatpally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Kukatpally</a>
-                <a href="general-dentistry-in-lb-nagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in LB Nagar</a>
-                <a href="general-dentistry-in-madhapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Madhapur</a>
-                <a href="general-dentistry-in-manikonda.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Manikonda</a>
-                <a href="general-dentistry-in-mehdipatnam.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Mehdipatnam</a>
-                <a href="general-dentistry-in-miyapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Miyapur</a>
-                <a href="general-dentistry-in-nallakunta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Nallakunta</a>
-                <a href="general-dentistry-in-nizampet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Nizampet</a>
-                <a href="general-dentistry-in-punjagutta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Punjagutta</a>
-                <a href="general-dentistry-in-secunderabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Secunderabad</a>
-                <a href="general-dentistry-in-shamshabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Shamshabad</a>
-                <a href="general-dentistry-in-tolichowki.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Tolichowki</a>
-                <a href="general-dentistry-in-uppal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best general dentistry in Uppal</a>
-            </div>
-        </div>
-    </section>
+    <?php $guides_page = 'general-dentistry.php'; include __DIR__ . '/includes/related-guides.php'; ?>
+
 
     <?php include_once './includes/footer.php'; ?>
     <script src="assets/js/main.js"></script>

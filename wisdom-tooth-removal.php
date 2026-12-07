@@ -4,12 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Wisdom Tooth Removal in Hyderabad | Gnathos Dental - Safe Extraction</title>
-    <meta name="description"
-        content="Expert wisdom tooth removal in Hyderabad at Gnathos Dental. Painless extractions, experienced surgeons, and comprehensive post-operative care.">
+    <title>Wisdom Tooth Removal in Hyderabad | Gnathos Dental</title>
+    <meta name="description" content="Simple and surgical wisdom tooth removal in Hyderabad by oral surgeons at Gnathos Dental, inside Care Hospital, Hitech City. Book an assessment.">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -20,8 +17,8 @@
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
-    <meta property="og:title" content="Best Wisdom Tooth Removal in Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Painless wisdom tooth removal in Hyderabad. Minimally invasive extraction by expert surgeons. Comprehensive aftercare. Book at Gnathos Dental today." />
+    <meta property="og:title" content="Wisdom Tooth Removal in Hyderabad | Gnathos Dental" />
+    <meta property="og:description" content="Simple and surgical wisdom tooth removal in Hyderabad by oral surgeons at Gnathos Dental, inside Care Hospital, Hitech City. Book an assessment." />
     <meta property="og:url" content="https://gnathosdental.in/wisdom-tooth-removal.php" />
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Wisdom Tooth Removal","item":"https://gnathosdental.in/wisdom-tooth-removal.php"}]}
@@ -31,7 +28,7 @@
         "@context": "https://schema.org",
         "@type": "MedicalProcedure",
         "name": "Wisdom Tooth Removal in Hyderabad",
-        "description": "Safe and painless wisdom tooth removal using minimally invasive techniques. Experienced oral surgeons at Gnathos Dental, Hitech City, Hyderabad.",
+        "description": "Safe and comfortable wisdom tooth removal using minimally invasive techniques. Experienced oral surgeons at Gnathos Dental, Hitech City, Hyderabad.",
         "procedureType": "https://schema.org/SurgicalProcedure",
         "relevantSpecialty": "Dentistry",
         "bodyLocation": "Jaw"
@@ -98,6 +95,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -107,7 +105,7 @@
     <section class="pt-24 pb-16 bg-gradient-to-br from-emerald-50 via-white to-teal-50">
         <div class="container mx-auto px-4 lg:px-8">
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a><span>/</span><a href="#"
+                <a href="/" class="hover:text-gnathos">Home</a><span>/</span><a href="#"
                     class="hover:text-gnathos">Services</a><span>/</span><span class="text-gray-900 font-medium">Wisdom
                     Tooth Removal</span>
             </nav>
@@ -116,8 +114,8 @@
                     <div class="space-y-4">
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">🦷
-                            Best Wisdom Tooth Removal in Hyderabad</span>
-                        <h1 class="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">Safe & Painless<span
+                            Wisdom Tooth Removal in Hyderabad</span>
+                        <h1 class="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">Safe & comfortable<span
                                 class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Wisdom
                                 Tooth </span>Removal in Hyderabad</h1>
                         <p class="text-lg text-gray-600 leading-relaxed">Get expert care for impacted or painful wisdom
@@ -127,8 +125,7 @@
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
-                            class="bg-gradient-to-r from-gnathos to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg transition">Book
-                            Free Consultation</a>
+                            class="bg-gradient-to-r from-gnathos to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg transition">Book a Consultation</a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-full font-bold text-lg transition">Emergency:
                             +91 9955 708 885</a>
@@ -136,7 +133,7 @@
                 </div>
                 <div class="relative">
                     <div class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl"><img
-                            src="assets/images/GNA Dental/Safe &amp; Painless-Wisdom-Tooth-Removal.png"
+                            src="assets/images/GNA Dental/Safe &amp; Painless-Wisdom-Tooth-Removal.webp"
                             alt="Expert Wisdom Tooth Removal" class="w-full h-full object-cover rounded-2xl"></div>
                 </div>
             </div>
@@ -332,7 +329,7 @@
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">What Happens If Wisdom Teeth Are <span class="text-gnathos">Left Untreated?</span></h2>
                 <div class="space-y-6 text-gray-700 text-base sm:text-lg leading-relaxed">
                     <p>Ignoring impacted or problematic wisdom teeth can lead to serious complications including recurring infections, cyst formation, damage to adjacent teeth, and chronic jaw pain. In some cases, untreated wisdom teeth can cause crowding that undoes years of orthodontic work. That is why timely <strong>wisdom tooth removal in Hyderabad</strong> is essential for maintaining your overall oral health and preventing costly, more invasive treatments down the line.</p>
-                    <p>At Gnathos Dental, our approach to <strong>wisdom tooth removal in Hyderabad</strong> prioritizes your comfort from start to finish. Using advanced 3D imaging, our oral surgeons assess the exact position and root structure of each wisdom tooth before surgery, allowing for precise, minimally invasive extraction. We use modern anesthesia techniques to ensure a completely painless experience, and most extractions are completed in under 30 minutes. Our team provides comprehensive aftercare guidance including dietary recommendations, pain management, and follow-up appointments to monitor healing. With 15+ years of expertise and over 1000 successful extractions, you can trust Gnathos Dental for safe, comfortable wisdom tooth removal. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
+                    <p>At Gnathos Dental, our approach to <strong>wisdom tooth removal in Hyderabad</strong> prioritizes your comfort from start to finish. Using advanced 3D imaging, our oral surgeons assess the exact position and root structure of each wisdom tooth before surgery, allowing for precise, minimally invasive extraction. We use modern anesthesia techniques to ensure a completely comfortable experience, and most extractions are completed in under 30 minutes. Our team provides comprehensive aftercare guidance including dietary recommendations, pain management, and follow-up appointments to monitor healing. With 15+ years of expertise and over 1000 successful extractions, you can trust Gnathos Dental for safe, comfortable wisdom tooth removal. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your consultation</a> or call <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
                 </div>
             </div>
         </div>
@@ -548,14 +545,14 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Wisdom tooth removal procedure at Gnathos Dental Hyderabad" class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10 text-center">
             <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Need Wisdom Tooth
                 Removal?<br><span class="text-gnathos">Expert Care Awaits</span></h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Trust our experienced oral surgeons for safe,
-                painless wisdom tooth extractions with comprehensive care and fast recovery.</p>
+                comfortable wisdom tooth extractions with comprehensive care and fast recovery.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg flex items-center justify-center hover:scale-105 transition px-10">Book
@@ -569,42 +566,8 @@
 
     
     <!-- Location Links Section -->
-    <section class="py-12 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Wisdom Tooth Removal Across Hyderabad</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                <a href="wisdom-tooth-removal-in-abids.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Abids</a>
-                <a href="wisdom-tooth-removal-in-alwal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Alwal</a>
-                <a href="wisdom-tooth-removal-in-ameerpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Ameerpet</a>
-                <a href="wisdom-tooth-removal-in-attapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Attapur</a>
-                <a href="wisdom-tooth-removal-in-bachupally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Bachupally</a>
-                <a href="wisdom-tooth-removal-in-banjara-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Banjara Hills</a>
-                <a href="wisdom-tooth-removal-in-begumpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Begumpet</a>
-                <a href="wisdom-tooth-removal-in-chandanagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Chandanagar</a>
-                <a href="wisdom-tooth-removal-in-dilsukhnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Dilsukhnagar</a>
-                <a href="wisdom-tooth-removal-in-ecil.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in ECIL</a>
-                <a href="wisdom-tooth-removal-in-gachibowli.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Gachibowli</a>
-                <a href="wisdom-tooth-removal-in-himayatnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Himayatnagar</a>
-                <a href="wisdom-tooth-removal-in-hitech-city.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Hitech City</a>
-                <a href="wisdom-tooth-removal-in-jubilee-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Jubilee Hills</a>
-                <a href="wisdom-tooth-removal-in-kompally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Kompally</a>
-                <a href="wisdom-tooth-removal-in-kondapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Kondapur</a>
-                <a href="wisdom-tooth-removal-in-kukatpally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Kukatpally</a>
-                <a href="wisdom-tooth-removal-in-lb-nagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in LB Nagar</a>
-                <a href="wisdom-tooth-removal-in-madhapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Madhapur</a>
-                <a href="wisdom-tooth-removal-in-manikonda.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Manikonda</a>
-                <a href="wisdom-tooth-removal-in-mehdipatnam.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Mehdipatnam</a>
-                <a href="wisdom-tooth-removal-in-miyapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Miyapur</a>
-                <a href="wisdom-tooth-removal-in-nallakunta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Nallakunta</a>
-                <a href="wisdom-tooth-removal-in-nizampet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Nizampet</a>
-                <a href="wisdom-tooth-removal-in-punjagutta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Punjagutta</a>
-                <a href="wisdom-tooth-removal-in-secunderabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Secunderabad</a>
-                <a href="wisdom-tooth-removal-in-shamshabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Shamshabad</a>
-                <a href="wisdom-tooth-removal-in-tolichowki.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Tolichowki</a>
-                <a href="wisdom-tooth-removal-in-uppal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best wisdom tooth removal in Uppal</a>
-            </div>
-        </div>
-    </section>
+    <?php $guides_page = 'wisdom-tooth-removal.php'; include __DIR__ . '/includes/related-guides.php'; ?>
+
 
     <?php include_once './includes/footer.php'; ?>
     <script src="assets/js/main.js"></script>

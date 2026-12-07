@@ -4,12 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Laser Dentistry in Hyderabad | Gnathos Dental – Painless Treatment</title>
-    <meta name="description"
-        content="Best laser dentistry in Hyderabad at Gnathos Dental. Painless gum reshaping, cavity removal &amp; more with advanced laser technology. Book your consultation today!">
+    <title>Laser Dentistry in Hyderabad | Gnathos Dental</title>
+    <meta name="description" content="Laser gum treatment and soft-tissue procedures in Hyderabad at Gnathos Dental, inside Care Hospital, Hitech City. Ask if laser care suits you.">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -20,8 +17,8 @@
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
-    <meta property="og:title" content="Best Laser Dentistry in Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Painless laser dentistry in Hyderabad for gum reshaping, cavity removal, and more. Advanced technology at Gnathos Dental Hitech City." />
+    <meta property="og:title" content="Laser Dentistry in Hyderabad | Gnathos Dental" />
+    <meta property="og:description" content="Laser gum treatment and soft-tissue procedures in Hyderabad at Gnathos Dental, inside Care Hospital, Hitech City. Ask if laser care suits you." />
     <meta property="og:url" content="https://gnathosdental.in/laser-dentistry.php" />
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Laser Dentistry","item":"https://gnathosdental.in/laser-dentistry.php"}]}
@@ -31,7 +28,7 @@
         "@context": "https://schema.org",
         "@type": "MedicalProcedure",
         "name": "Laser Dentistry in Hyderabad",
-        "description": "Advanced laser dentistry procedures in Hyderabad including gum contouring, cavity removal, teeth whitening, and frenectomy. Painless and precise treatments at Gnathos Dental.",
+        "description": "Advanced laser dentistry procedures in Hyderabad including gum contouring, cavity removal, teeth whitening, and frenectomy. Comfortable and precise treatments at Gnathos Dental.",
         "procedureType": "https://schema.org/TherapeuticProcedure",
         "relevantSpecialty": "Dentistry"
     }
@@ -46,7 +43,7 @@
                 "name": "What is laser dentistry and how does it work?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Laser dentistry uses focused light beams to perform various dental procedures. The laser energy precisely removes or reshapes tissue, sterilizes areas, and promotes healing. It's minimally invasive, often painless, and reduces the need for traditional dental tools like drills and scalpels."
+                    "text": "Laser dentistry uses focused light beams to perform various dental procedures. The laser energy precisely removes or reshapes tissue, sterilizes areas, and promotes healing. It's minimally invasive, usually comfortable, and reduces the need for traditional dental tools like drills and scalpels."
                 }
             },
             {
@@ -97,6 +94,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -106,7 +104,7 @@
     <section class="pt-24 pb-16 bg-gradient-to-br from-emerald-50 via-white to-teal-50">
         <div class="container mx-auto px-4 lg:px-8">
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a><span>/</span><span
+                <a href="/" class="hover:text-gnathos">Home</a><span>/</span><span
                     class="text-gray-900 font-medium">Laser Dentistry</span>
             </nav>
             <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -115,15 +113,14 @@
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">⚡
                             Advanced Laser Dentistry in Hyderabad</span>
-                        <h1 class="text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">Best Laser Dentistry in Hyderabad –<span class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Painless </span>&amp; Precise Treatment</h1>
-                        <p class="text-xl text-gray-600 leading-relaxed">Experience the Future of Painless Dental Treatment</p>
+                        <h1 class="text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">Laser Dentistry in Hyderabad –<span class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Comfortable </span>&amp; Precise Treatment</h1>
+                        <p class="text-xl text-gray-600 leading-relaxed">Experience the Future of comfortable Dental Treatment</p>
                         <p class="text-lg text-gray-600 leading-relaxed">Revolutionary laser technology for precise,
                             comfortable, and faster dental treatments with minimal pain and quick healing.</p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
-                            class="bg-gradient-to-r from-gnathos to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg transition">Book
-                            Free Consultation</a>
+                            class="bg-gradient-to-r from-gnathos to-teal-500 text-white px-8 py-4 rounded-full font-bold text-lg transition">Book a Consultation</a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-full font-bold text-lg transition">Emergency:
                             +91 9955 708 885</a>
@@ -131,7 +128,7 @@
                 </div>
                 <div class="relative">
                     <div class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl"><img
-                            src="assets/images/GNA Dental/laser-technology.png" alt="Laser Dentistry"
+                            src="assets/images/GNA Dental/laser-technology.webp" alt="Laser Dentistry"
                             class="w-full h-full object-cover rounded-2xl"></div>
                 </div>
             </div>
@@ -285,7 +282,7 @@
                         </div>
                         <div>
                             <h3 class="font-semibold text-gray-800 mb-2">Frenectomy</h3>
-                            <p class="text-gray-600">Painless removal of restrictive tissue (tongue-tie or lip-tie) for
+                            <p class="text-gray-600">Comfortable removal of restrictive tissue (tongue-tie or lip-tie) for
                                 improved function.</p>
                         </div>
                     </div>
@@ -315,8 +312,7 @@
                         </div>
                         <div>
                             <h3 class="font-semibold text-gray-800 mb-2">Root Canal Therapy</h3>
-                            <p class="text-gray-600">Enhanced root canal cleaning and disinfection with improved success
-                                rates.</p>
+                            <p class="text-gray-600">Laser-assisted cleaning and disinfection of the root canals.</p>
                         </div>
                     </div>
                     <div class="flex items-start space-x-4">
@@ -509,8 +505,7 @@
             <div class="text-center mb-12">
                 <h2 class="text-3xl lg:text-4xl font-bold text-gray-800 mb-4">Why Choose Gnathos For Laser Dentistry?
                 </h2>
-                <p class="text-gray-600 max-w-3xl mx-auto">Leading laser dental specialists in Hyderabad with advanced
-                    technology and expert care.</p>
+                <p class="text-gray-600 max-w-3xl mx-auto">Laser dentistry by experienced dentists for patients from Hyderabad, with modern equipment and careful planning.</p>
             </div>
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div
@@ -549,7 +544,7 @@
                         </svg>
                     </div>
                     <h3 class="font-semibold text-gray-800 mb-2">Patient Comfort</h3>
-                    <p class="text-gray-600 text-sm">Focus on minimizing discomfort and anxiety with gentle, painless
+                    <p class="text-gray-600 text-sm">Focus on minimizing discomfort and anxiety with gentle, comfortable
                         procedures.</p>
                 </div>
                 <div
@@ -623,7 +618,7 @@
                         <div class="hidden px-6 pb-6">
                             <p class="text-gray-600 leading-relaxed">Laser dentistry uses focused light beams to perform
                                 various dental procedures. The laser energy precisely removes or reshapes tissue,
-                                sterilizes areas, and promotes healing. It's minimally invasive, often painless, and
+                                sterilizes areas, and promotes healing. It's minimally invasive, usually comfortable, and
                                 reduces the need for traditional dental tools like drills and scalpels.</p>
                         </div>
                     </div>
@@ -738,11 +733,11 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
                 alt="Laser dentistry treatment at Gnathos Dental Hyderabad" class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10 text-center">
-            <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Ready to Experience Painless Laser
+            <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Ready to Experience comfortable Laser
                 Dentistry?<br><span class="text-gnathos">Advanced Technology Awaits</span></h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Discover the future of dental care with advanced
                 laser treatments in Hyderabad.</p>
@@ -759,42 +754,8 @@
 
     
     <!-- Location Links Section -->
-    <section class="py-12 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Laser Dentistry Across Hyderabad</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                <a href="laser-dentistry-in-abids.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Abids</a>
-                <a href="laser-dentistry-in-alwal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Alwal</a>
-                <a href="laser-dentistry-in-ameerpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Ameerpet</a>
-                <a href="laser-dentistry-in-attapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Attapur</a>
-                <a href="laser-dentistry-in-bachupally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Bachupally</a>
-                <a href="laser-dentistry-in-banjara-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Banjara Hills</a>
-                <a href="laser-dentistry-in-begumpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Begumpet</a>
-                <a href="laser-dentistry-in-chandanagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Chandanagar</a>
-                <a href="laser-dentistry-in-dilsukhnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Dilsukhnagar</a>
-                <a href="laser-dentistry-in-ecil.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in ECIL</a>
-                <a href="laser-dentistry-in-gachibowli.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Gachibowli</a>
-                <a href="laser-dentistry-in-himayatnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Himayatnagar</a>
-                <a href="laser-dentistry-in-hitech-city.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Hitech City</a>
-                <a href="laser-dentistry-in-jubilee-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Jubilee Hills</a>
-                <a href="laser-dentistry-in-kompally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Kompally</a>
-                <a href="laser-dentistry-in-kondapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Kondapur</a>
-                <a href="laser-dentistry-in-kukatpally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Kukatpally</a>
-                <a href="laser-dentistry-in-lb-nagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in LB Nagar</a>
-                <a href="laser-dentistry-in-madhapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Madhapur</a>
-                <a href="laser-dentistry-in-manikonda.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Manikonda</a>
-                <a href="laser-dentistry-in-mehdipatnam.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Mehdipatnam</a>
-                <a href="laser-dentistry-in-miyapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Miyapur</a>
-                <a href="laser-dentistry-in-nallakunta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Nallakunta</a>
-                <a href="laser-dentistry-in-nizampet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Nizampet</a>
-                <a href="laser-dentistry-in-punjagutta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Punjagutta</a>
-                <a href="laser-dentistry-in-secunderabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Secunderabad</a>
-                <a href="laser-dentistry-in-shamshabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Shamshabad</a>
-                <a href="laser-dentistry-in-tolichowki.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Tolichowki</a>
-                <a href="laser-dentistry-in-uppal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best laser dentistry in Uppal</a>
-            </div>
-        </div>
-    </section>
+    <?php $guides_page = 'laser-dentistry.php'; include __DIR__ . '/includes/related-guides.php'; ?>
+
 
     <?php include_once './includes/footer.php'; ?>
     <script src="assets/js/main.js"></script>

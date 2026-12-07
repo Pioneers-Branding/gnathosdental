@@ -12,7 +12,7 @@ return [
     'image'            => 'assets/images/GNA Dental/homepage2/Dental Implant.jpg',
     'image_alt'        => 'Dental implant replacing a missing tooth',
     'primary_page'     => 'dental-implant.php',
-    'excerpt'          => 'Dental implants are the gold standard for replacing missing teeth. Learn how 3D-guided implantology offers a lifetime of natural biting strength and aesthetics.',
+    'excerpt'          => 'Dental implants are a widely used way to replace missing teeth. Learn how they work, how 3D-guided planning is used, and what recovery usually involves.',
     'cta_heading'      => 'Missing a tooth? Find out if implants suit you',
     'cta_text'         => 'Book an implant consultation at our Hitech City clinic for an examination, X-rays and a written treatment plan.',
     'content'          => <<<'HTML'
@@ -22,12 +22,12 @@ return [
             <h3 class="text-xl font-bold text-gray-900 mt-6 mb-3">Key Benefits of Dental Implants</h3>
             <ul class="list-disc pl-6 space-y-2 mb-4">
                 <li><strong>Prevents Bone Loss:</strong> Implants stimulate the jawbone during chewing, preventing the bone resorption that occurs with dentures.</li>
-                <li><strong>Lifetime Durability:</strong> With proper oral hygiene, quality implants last 25+ years or a lifetime.</li>
+                <li><strong>Long-Term Durability:</strong> With good oral hygiene and regular check-ups, implants can last for many years. Smoking, gum disease and uncontrolled diabetes raise the risk of problems.</li>
                 <li><strong>No Harm to Adjacent Teeth:</strong> Unlike bridges, dental implants do not require grinding down neighboring healthy teeth.</li>
-                <li><strong>Natural Biting Force:</strong> Regain over 95% of your original chewing capability.</li>
+                <li><strong>Stable Chewing:</strong> Because the implant is anchored in the bone, it does not move when you chew, unlike a removable denture.</li>
             </ul>
             <h3 class="text-xl font-bold text-gray-900 mt-6 mb-3">Recovery and Aftercare</h3>
-            <p class="mb-4">With computer-guided keyhole surgery used at Gnathos Dental, post-procedure recovery is remarkably quick. Most patients return to their routine work within 24 to 48 hours with minimal discomfort managed easily with standard mild pain relievers.</p>
+            <p class="mb-4">When the implant can be placed through a small opening using a 3D-planned surgical guide, healing is often quicker. Many patients go back to work within a day or two, and discomfort can usually be managed with mild pain relievers. Your dentist will tell you what to expect in your case.</p>
             <p class="mb-4">Want to know more? Read about <a href="/dental-implant.php">dental implant treatment in Hyderabad</a> at Gnathos Dental, or <a href="/contact.php">book an implant consultation</a>.</p>
 HTML
 ];

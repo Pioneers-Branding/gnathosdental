@@ -4,23 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Root Canal Treatment in Hyderabad | Gnathos Dental - Save Your Tooth</title>
-    <meta name="description"
-        content="Expert root canal treatment in Hyderabad at Gnathos Dental. Painless procedures, experienced endodontists, and advanced technology to save your natural teeth.">
+    <title>Root Canal Treatment in Hyderabad | Gnathos Dental</title>
+    <meta name="description" content="Root canal treatment in Hyderabad with rotary instruments and digital X-rays at Gnathos Dental, Care Hospital, Hitech City. Save your natural tooth.">
     <meta name="keywords"
-        content="root canal treatment Hyderabad, endodontist, painless root canal, tooth pain relief, dental infection treatment">
+        content="root canal treatment Hyderabad, endodontist, comfortable root canal, tooth pain relief, dental infection treatment">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <link rel="canonical" href="https://gnathosdental.in/root-canal.php">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
@@ -30,8 +19,8 @@
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
-    <meta property="og:title" content="Best Root Canal Treatment in Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Painless root canal treatment in Hyderabad. Microscope-assisted, experienced endodontists. Save your natural tooth. Book today at Gnathos Dental." />
+    <meta property="og:title" content="Root Canal Treatment in Hyderabad | Gnathos Dental" />
+    <meta property="og:description" content="Root canal treatment in Hyderabad with rotary instruments and digital X-rays at Gnathos Dental, Care Hospital, Hitech City. Save your natural tooth." />
     <meta property="og:url" content="https://gnathosdental.in/root-canal.php" />
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Root Canal Treatment","item":"https://gnathosdental.in/root-canal.php"}]}
@@ -41,7 +30,7 @@
         "@context": "https://schema.org",
         "@type": "MedicalProcedure",
         "name": "Root Canal Treatment in Hyderabad",
-        "description": "Painless root canal treatment to remove infected pulp and save natural teeth. Performed with microscope-assisted precision at Gnathos Dental, Hyderabad.",
+        "description": "Comfortable root canal treatment to remove infected pulp and save natural teeth. Performed with microscope-assisted precision at Gnathos Dental, Hyderabad.",
         "procedureType": "https://schema.org/TherapeuticProcedure",
         "preparation": "X-rays, diagnosis of infection severity",
         "howPerformed": "Removal of infected pulp under local anesthesia, canal cleaning, shaping and sealing with gutta-percha",
@@ -55,13 +44,13 @@
         "@type": "FAQPage",
         "mainEntity": [
             { "@type": "Question", "name": "Is root canal treatment painful?",
-              "acceptedAnswer": { "@type": "Answer", "text": "No. Modern root canal treatment at Gnathos Dental is virtually painless. We use advanced anesthesia and microscope-assisted techniques for a comfortable experience." }},
+              "acceptedAnswer": { "@type": "Answer", "text": "No. Modern root canal treatment at Gnathos Dental is comfortable. We use advanced anesthesia and microscope-assisted techniques for a comfortable experience." }},
             { "@type": "Question", "name": "How many sittings are required for root canal treatment in Hyderabad?",
               "acceptedAnswer": { "@type": "Answer", "text": "Most root canal treatments at Gnathos Dental are completed in 1-2 sittings depending on infection severity and tooth condition." }},
             { "@type": "Question", "name": "How much does root canal treatment cost in Hyderabad?",
               "acceptedAnswer": { "@type": "Answer", "text": "Root canal costs vary by tooth location and complexity. Contact Gnathos Dental at +91 9955 708 885 for a detailed estimate during consultation." }},
-            { "@type": "Question", "name": "Can a root canal treated tooth last a lifetime?",
-              "acceptedAnswer": { "@type": "Answer", "text": "Yes, with proper restoration (crown) and good oral hygiene, a root canal treated tooth can last a lifetime." }}
+            { "@type": "Question", "name": "Can a root canal treated tooth last for many years?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Yes, with proper restoration (crown) and good oral hygiene, a root canal treated tooth can last for many years." }}
         ]
     }
     </script>
@@ -70,6 +59,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -81,7 +71,7 @@
         <div class="container mx-auto px-4 lg:px-8">
             <!-- Breadcrumbs -->
             <nav class="flex items-center space-x-2 text-sm text-gray-500 mb-8">
-                <a href="index.php" class="hover:text-gnathos">Home</a>
+                <a href="/" class="hover:text-gnathos">Home</a>
                 <span>/</span>
                 <a href="#" class="hover:text-gnathos">Services</a>
                 <span>/</span>
@@ -92,10 +82,10 @@
                     <div class="space-y-4">
                         <span
                             class="inline-block bg-gnathos/10 text-gnathos px-4 py-1.5 rounded-full text-sm font-semibold">
-                            🛠️ Best Root Canal Treatment in Hyderabad
+                            🛠️ Root Canal Treatment in Hyderabad
                         </span>
                         <h1 class="text-4xl lg:text-4xl font-bold text-gray-800 leading-tight">
-                            Pain-Free
+                            Comfortable
                             <span class="bg-gradient-to-r from-gnathos to-teal-500 bg-clip-text text-transparent"> Root
                                 Canal </span>
                             Treatment in Hyderabad
@@ -105,14 +95,14 @@
                             save your natural tooth while eliminating pain and infection. Our expert endodontists use
                             cutting-edge rotary technology, digital imaging, and precise techniques to ensure a
                             comfortable, quick, and highly successful treatment experience. If you're suffering from
-                            severe toothache or sensitivity, trust us for reliable and pain-free root canal treatment in
+                            severe toothache or sensitivity, trust us for reliable and comfortable root canal treatment in
                             Hyderabad, designed to restore your oral health with care and precision.
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="contact.php"
                             class="bg-gradient-to-r from-gnathos to-teal-500 hover:from-gnathos/90 hover:to-teal-600 text-white px-8 py-4 rounded-full font-bold text-lg transition">
-                            Book Free Consultation
+                            Book a Consultation
                         </a>
                         <a href="tel:+919955708885"
                             class="border-2 border-gray-300 hover:border-gnathos text-gray-700 hover:text-gnathos px-8 py-4 rounded-full font-bold text-lg transition">
@@ -123,7 +113,7 @@
                 <div class="relative">
                     <div
                         class="aspect-square bg-gradient-to-br from-gnathos/10 to-teal-100 rounded-2xl flex items-center justify-center">
-                        <img src="assets/images/GNA Dental/Save-Your-Natural-Tooth.png"
+                        <img src="assets/images/GNA Dental/Save-Your-Natural-Tooth.webp"
                             alt="Advanced Root Canal Treatment - Expert Care"
                             class="w-full h-full object-cover rounded-2xl">
                     </div>
@@ -422,7 +412,7 @@
                     </svg>
                     <div>
                         <h3 class="font-semibold text-gray-800 mb-2">Long-lasting Results</h3>
-                        <p class="text-gray-600 text-sm">Root canal treated teeth can last a lifetime with proper care.
+                        <p class="text-gray-600 text-sm">Root canal treated teeth can last for many years with proper care.
                         </p>
                     </div>
                 </div>
@@ -464,7 +454,7 @@
                         </div>
                         <h3 class="font-semibold text-gray-800">Local Anesthesia</h3>
                     </div>
-                    <p class="text-gray-600 text-sm">Complete numbing of the area to ensure a painless procedure.</p>
+                    <p class="text-gray-600 text-sm">Complete numbing of the area to ensure a comfortable procedure.</p>
                 </div>
 
                 <div
@@ -536,7 +526,7 @@
                         <span class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Modern root canal procedures are virtually painless. We use
+                        <p class="pb-6 text-gray-600">Modern root canal procedures are comfortable. We use
                             advanced local anesthesia techniques to ensure your comfort throughout the treatment. Most
                             patients experience relief from pain after the procedure.</p>
                     </div>
@@ -555,12 +545,11 @@
                 <div class="faq-item border-b">
                     <button class="faq-question w-full py-6 flex justify-between items-center text-left"
                         onclick="this.parentElement.classList.toggle('active')">
-                        <h3 class="font-semibold text-lg">What is the success rate of root canal treatment?</h3>
+                        <h3 class="font-semibold text-lg">How long does a root canal treated tooth last?</h3>
                         <span class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Root canal treatment has a very high success rate of over 95%.
-                            With proper care, a root canal treated tooth can last a lifetime.</p>
+                        <p class="pb-6 text-gray-600">Root canal treatment usually works well when the canals are cleaned and sealed properly and the tooth is protected afterwards. With good care, a root-treated tooth can last for many years.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b">
@@ -604,8 +593,8 @@
 
     <!-- Call to Action -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png"
-                alt="Painless root canal treatment at Gnathos Dental Hyderabad" class="w-full h-full object-cover opacity-40"></div>
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp"
+                alt="Comfortable root canal treatment at Gnathos Dental Hyderabad" class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
         <div class="absolute top-0 right-0 w-96 h-96 bg-gnathos/10 rounded-full blur-[120px] animate-pulse"></div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10 text-center">
@@ -616,7 +605,7 @@
                 <br><span class="text-gnathos">Save Your Natural Tooth</span>
             </h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get expert endodontic treatment from our
-                experienced specialists. Save your natural tooth with modern, painless procedures.</p>
+                experienced specialists. Save your natural tooth with modern, comfortable procedures.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book
@@ -631,42 +620,8 @@
     
     
     <!-- Location Links Section -->
-    <section class="py-12 bg-gray-50 border-t border-gray-200">
-        <div class="container mx-auto px-4 lg:px-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Root Canal Treatment Across Hyderabad</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                <a href="root-canal-treatment-in-abids.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Abids</a>
-                <a href="root-canal-treatment-in-alwal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Alwal</a>
-                <a href="root-canal-treatment-in-ameerpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Ameerpet</a>
-                <a href="root-canal-treatment-in-attapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Attapur</a>
-                <a href="root-canal-treatment-in-bachupally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Bachupally</a>
-                <a href="root-canal-treatment-in-banjara-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Banjara Hills</a>
-                <a href="root-canal-treatment-in-begumpet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Begumpet</a>
-                <a href="root-canal-treatment-in-chandanagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Chandanagar</a>
-                <a href="root-canal-treatment-in-dilsukhnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Dilsukhnagar</a>
-                <a href="root-canal-treatment-in-ecil.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in ECIL</a>
-                <a href="root-canal-treatment-in-gachibowli.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Gachibowli</a>
-                <a href="root-canal-treatment-in-himayatnagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Himayatnagar</a>
-                <a href="root-canal-treatment-in-hitech-city.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Hitech City</a>
-                <a href="root-canal-treatment-in-jubilee-hills.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Jubilee Hills</a>
-                <a href="root-canal-treatment-in-kompally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Kompally</a>
-                <a href="root-canal-treatment-in-kondapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Kondapur</a>
-                <a href="root-canal-treatment-in-kukatpally.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Kukatpally</a>
-                <a href="root-canal-treatment-in-lb-nagar.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in LB Nagar</a>
-                <a href="root-canal-treatment-in-madhapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Madhapur</a>
-                <a href="root-canal-treatment-in-manikonda.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Manikonda</a>
-                <a href="root-canal-treatment-in-mehdipatnam.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Mehdipatnam</a>
-                <a href="root-canal-treatment-in-miyapur.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Miyapur</a>
-                <a href="root-canal-treatment-in-nallakunta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Nallakunta</a>
-                <a href="root-canal-treatment-in-nizampet.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Nizampet</a>
-                <a href="root-canal-treatment-in-punjagutta.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Punjagutta</a>
-                <a href="root-canal-treatment-in-secunderabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Secunderabad</a>
-                <a href="root-canal-treatment-in-shamshabad.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Shamshabad</a>
-                <a href="root-canal-treatment-in-tolichowki.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Tolichowki</a>
-                <a href="root-canal-treatment-in-uppal.php" class="text-gray-600 hover:text-gnathos text-sm font-medium flex items-center transition-colors"><svg class="w-4 h-4 mr-2 text-gnathos" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"></path></svg>Best root canal treatment in Uppal</a>
-            </div>
-        </div>
-    </section>
+    <?php $guides_page = 'root-canal.php'; include __DIR__ . '/includes/related-guides.php'; ?>
+
 
     <?php include_once './includes/footer.php'; ?>
 

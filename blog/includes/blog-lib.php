@@ -155,6 +155,41 @@ function gnathos_blog_related($post, $limit = 3)
     return array_slice(array_merge($same, $other), 0, $limit);
 }
 
+/**
+ * Articles written for one treatment page (their 'primary_page'), newest first.
+ * With an empty $page, the newest articles overall.
+ */
+function gnathos_blog_posts_for_page($page, $limit = 6)
+{
+    $posts = gnathos_blog_posts();
+    if ($page !== '') {
+        $posts = array_values(array_filter($posts, function ($p) use ($page) {
+            return $p['primary_page'] === $page;
+        }));
+    }
+    return array_slice($posts, 0, $limit);
+}
+
+/** First $words words of a text, with an ellipsis when it was cut. */
+function gnathos_trim_words($text, $words = 24)
+{
+    $parts = preg_split('/\s+/', trim((string) $text));
+    return count($parts) > $words ? implode(' ', array_slice($parts, 0, $words)) . '…' : implode(' ', $parts);
+}
+
+/**
+ * URL for an image shown on the page: the resized .webp copy when one exists, otherwise the
+ * original. Open Graph and structured data keep using gnathos_asset_abs() with the original.
+ */
+function gnathos_img_url($rel, $path)
+{
+    $webp = preg_replace('/\.(png|jpe?g)$/i', '.webp', $rel);
+    if ($webp !== $rel && is_file(__DIR__ . '/../../' . $webp)) {
+        $rel = $webp;
+    }
+    return gnathos_asset_url($rel, $path);
+}
+
 /** Relative link to a post from a page whose root path is $path. */
 function gnathos_blog_url($slug, $path)
 {

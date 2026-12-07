@@ -29,10 +29,10 @@ function isActive($page_name, $current_page, $is_blog = false)
 <!-- Header -->
 <header class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b z-50">
     <div class="container mx-auto flex justify-between items-center py-4 px-4 lg:px-8">
-        <a href="<?php echo $path; ?>index.php"><img src="<?php echo $path; ?>assets/images/GNA Dental/Icons/logo.png"
+        <a href="/"><img src="<?php echo $path; ?>assets/images/GNA Dental/Icons/logo.webp"
                 alt="Gnathos Dental" class="h-12"></a>
         <nav class="hidden lg:flex space-x-8 items-center">
-            <a href="<?php echo $path; ?>index.php" class="<?php echo isActive('index.php', $current_page, $is_blog); ?>">Home</a>
+            <a href="/" class="<?php echo isActive('index.php', $current_page, $is_blog); ?>">Home</a>
             <a href="<?php echo $path; ?>about.php" class="<?php echo isActive('about.php', $current_page, $is_blog); ?>">About
                 Us</a>
             <div class="relative group">
@@ -130,7 +130,7 @@ function isActive($page_name, $current_page, $is_blog = false)
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="lg:hidden hidden bg-white border-t">
         <div class="container mx-auto px-4 py-4 space-y-4">
-            <a href="<?php echo $path; ?>index.php" class="block text-gray-600 hover:text-gnathos font-medium">Home</a>
+            <a href="/" class="block text-gray-600 hover:text-gnathos font-medium">Home</a>
             <a href="<?php echo $path; ?>about.php" class="block text-gray-600 hover:text-gnathos font-medium">About
                 Us</a>
             <div class="space-y-2">

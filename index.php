@@ -5,40 +5,30 @@
     <meta charset="UTF-8">
     <meta name="google-site-verification" content="X_Ik37TeRJlzYA-PCAKDDn57fgDJ-p6PZorhb3Hh8Qw" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Best Dental Clinic in Hyderabad | Gnathos Dental – Painless & Advanced Care</title>
-    <meta name="description" content="Gnathos Dental is the best dental clinic in Hyderabad. Painless implants, root canals, aligners & cosmetic dentistry. 15+ years, 500+ reviews. Book: +91 9955 708 885">
+    <title>Dental Clinic in Hyderabad | Gnathos Dental, Hitech City</title>
+    <meta name="description" content="Hospital-based dental clinic inside Care Hospital, Hitech City, Hyderabad. Implants, root canals, aligners and oral surgery by MDS specialists.">
     <meta name="robots" content="index, follow" />
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png" type="image/png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { gnathos: '#00bbb0', dark: '#001817' }
-                }
-            }
-        }
-    </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="canonical" href="https://gnathosdental.in/" />
-    <meta property="og:title" content="Best Dental Clinic in Hyderabad | Gnathos Dental" />
-    <meta property="og:description" content="Painless implants, root canals, aligners & cosmetic dentistry. Rated 4.9/5 with 500+ reviews. 15+ years experience." />
+    <meta property="og:title" content="Dental Clinic in Hyderabad | Gnathos Dental, Hitech City" />
+    <meta property="og:description" content="Hospital-based dental clinic inside Care Hospital, Hitech City, Hyderabad. Implants, root canals, aligners and oral surgery by MDS specialists." />
     <meta property="og:url" content="https://gnathosdental.in/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
     <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
-    <meta name="twitter:title" content="Best Dental Clinic in Hyderabad | Gnathos Dental" />
-    <meta name="twitter:description" content="Painless, precise & premium dental care in Hyderabad. 4.9/5 rating, 500+ reviews, 15+ years experience." />
+    <meta name="twitter:title" content="Dental Clinic in Hyderabad | Gnathos Dental, Hitech City" />
+    <meta name="twitter:description" content="Hospital-based dental clinic inside Care Hospital, Hitech City, Hyderabad. Implants, root canals, aligners and oral surgery by MDS specialists." />
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Dentist",
       "name": "Gnathos Dental",
-      "description": "The best dental clinic in Hyderabad offering painless dental implants, root canals, aligners, cosmetic dentistry, and laser dentistry with 15+ years of expertise.",
+      "description": "A hospital-based dental clinic in Hyderabad offering dental implants, root canals, aligners, cosmetic dentistry, and laser dentistry with 15+ years of expertise.",
       "url": "https://gnathosdental.in/",
       "telephone": "+919955708885",
       "email": "gnathosdentalcare@gmail.com",
@@ -58,10 +48,6 @@
         "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
         "opens": "10:00", "closes": "20:00"
       }],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9", "reviewCount": "500", "bestRating": "5", "worstRating": "1"
-      },
       "sameAs": [
         "https://www.facebook.com/p/Gnathos-Dental-Clinic-100083936883629/",
         "https://www.instagram.com/gnathosdental_/",
@@ -74,12 +60,12 @@
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Why is Gnathos Dental considered the best dental clinic in Hyderabad?",
-          "acceptedAnswer": { "@type": "Answer", "text": "We combine 15+ years of expertise with world-class technology like 3D scanning, guided implant surgery, and laser dentistry to deliver painless, precise dental care in Hyderabad." }},
-        { "@type": "Question", "name": "Does Gnathos Dental offer a Lifetime Warranty on treatments?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, we offer lifetime warranties on premium dental implants and ceramic crowns at our Hyderabad clinic." }},
+        { "@type": "Question", "name": "What makes Gnathos Dental different?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We are a hospital-based clinic inside Care Hospital, Hitech City, with 15+ years of experience and technology such as 3D scanning, guided implant surgery and laser dentistry." }},
+        { "@type": "Question", "name": "Do you give an estimate before treatment?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. After the examination and any X-rays, we explain your options and give you a detailed estimate before treatment starts." }},
         { "@type": "Question", "name": "Is dental treatment at Gnathos Dental painful?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. We specialize in Painless Dentistry using advanced anesthesia and laser techniques for maximum comfort." }},
+          "acceptedAnswer": { "@type": "Answer", "text": "Most treatment is done under local anaesthesia, so you feel pressure rather than pain. We explain each step and check that you are comfortable throughout." }},
         { "@type": "Question", "name": "How can I book a consultation at Gnathos Dental?",
           "acceptedAnswer": { "@type": "Answer", "text": "Book online at gnathosdental.in or call +91 9955 708 885. Open Mon–Sat, 10 AM–8 PM in Hitech City, Hyderabad." }},
         { "@type": "Question", "name": "Where is Gnathos Dental located in Hyderabad?",
@@ -105,6 +91,7 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
+    <link rel="stylesheet" href="/assets/css/tailwind.css?v=20261207">
 </head>
 
 <body class="bg-white overflow-x-hidden">
@@ -126,18 +113,18 @@
                                 <path
                                     d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
                             </svg>
-                            Ranked #1 Dental Clinic
+                            Inside Care Hospital, Hitech City
                         </span>
                         <h1
                             class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-black leading-[1.1] tracking-tight mb-2 sm:mb-3">
-                            Best Dental Clinic <br>
+                            Dental Clinic <br>
                             <span class="text-gnathos">in Hyderabad</span>
                         </h1>
                         <p class="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 mb-4 sm:mb-6">
                             Re-Imagine Your <span class="text-gnathos">Perfect Smile</span>
                         </p>
                         <p class="text-base sm:text-lg lg:text-xl text-gray-700 leading-relaxed font-medium">
-                            Experience the future of dentistry. Painless, precise, and premium care tailored exclusively
+                            Experience the future of dentistry. Comfortable, precise, and premium care tailored exclusively
                             for you in Hyderabad.
                         </p>
                     </div>
@@ -158,57 +145,10 @@
                         </a>
                     </div>
 
-                    <!-- Review Badge -->
-                    <div class="flex items-center gap-3 sm:gap-4 pt-2 sm:pt-4">
-                        <div class="flex -space-x-3 sm:-space-x-4">
-                            <div
-                                class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=11" alt="Happy patient at Gnathos Dental Hyderabad"
-                                    class="w-full h-full object-cover">
-                            </div>
-                            <div
-                                class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=12" alt="Satisfied patient at Gnathos Dental clinic"
-                                    class="w-full h-full object-cover">
-                            </div>
-                            <div
-                                class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=13" alt="Patient review at Gnathos Dental Hyderabad"
-                                    class="w-full h-full object-cover">
-                            </div>
-                            <div
-                                class="w-8 sm:w-10 h-8 sm:h-10 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-md">
-                                <img src="https://i.pravatar.cc/100?img=14" alt="Happy dental patient at Gnathos Dental"
-                                    class="w-full h-full object-cover">
-                            </div>
-                        </div>
-                        <div>
-                            <div class="flex text-gnathos">
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24">
-                                    <path
-                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                </svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24">
-                                    <path
-                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                </svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24">
-                                    <path
-                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                </svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24">
-                                    <path
-                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                </svg>
-                                <svg class="w-3 sm:w-4 h-3 sm:h-4 fill-current" viewBox="0 0 24 24">
-                                    <path
-                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                </svg>
-                            </div>
-                            <p class="text-xs sm:text-sm text-gray-700 font-medium">
-                                <span class="font-bold text-gray-900">500+</span> 5-Star Reviews
-                            </p>
-                        </div>
+                    <!-- Visit info -->
+                    <div class="flex items-center gap-3 pt-2 sm:pt-4 text-sm sm:text-base text-gray-700 font-medium">
+                        <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-gnathos/10 text-gnathos">🏥</span>
+                        <span>Inside Care Hospital, Hitech City · Mon–Sat, 10 AM–8 PM</span>
                     </div>
                 </div>
 
@@ -221,17 +161,17 @@
                             <div></div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Dental treatment at best dental clinic in Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Patient smile transformation at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/4.jpg" alt="Modern dental care at Gnathos Dental Hitech City"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/4.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div></div>
@@ -239,81 +179,81 @@
                             <!-- Row 2: X X X X X -->
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/5.jpg" alt="Advanced dental technology at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/5.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/sm1.jpg" alt="Beautiful smile makeover at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/sm1.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/5.jpg" alt="Painless dental procedure at Gnathos Dental clinic"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/5.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/4.jpg" alt="Premium dental care at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/4.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Cosmetic dentistry results at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
 
                             <!-- Row 3: X X X X X -->
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Dental clinic interior at Gnathos Dental Hitech City"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after2.png" alt="Dental implant before and after results at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after2.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after3.png" alt="Smile design after treatment at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after3.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after4.png" alt="Aligners treatment results at best dental clinic in Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after4.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/sm1.jpg" alt="Happy patient smile at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/sm1.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
 
                             <!-- Row 4: X X X X X -->
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/2.jpg" alt="Expert dental care at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/3.jpg" alt="Dental treatment room at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/3.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/4.jpg" alt="World-class dental equipment at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/4.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/5.jpg" alt="Laser dentistry treatment at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/5.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/sm1.jpg" alt="Smile restoration at best dental clinic in Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/sm1.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
 
@@ -321,17 +261,17 @@
                             <div></div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after2.png" alt="Dental implant after results at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after2.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after3.png" alt="Cosmetic dentistry after treatment at Gnathos Dental Hyderabad"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after3.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div
                                 class="relative rounded-xl overflow-hidden shadow-md border-2 border-white cursor-pointer hover:scale-110 hover:z-10 transition-transform">
-                                <img src="assets/images/GNA Dental/homepage2/after4.png" alt="Perfect smile after aligners treatment at Gnathos Dental"
+                                <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/after4.webp" alt="Close-up of a healthy smile"
                                     class="w-full h-full object-cover">
                             </div>
                             <div></div>
@@ -351,20 +291,16 @@
     <div class="bg-gnathos py-2 overflow-hidden">
         <div class="flex whitespace-nowrap animate-marquee">
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
             <div class="flex gap-8 text-white font-bold uppercase tracking-wider px-8">
-                <span>1000+ Happy Patients</span><span>•</span><span>15+ Years Experience</span><span>•</span><span>99%
-                    Success Rate</span><span>•</span>
+                <span>15+ Years Experience</span><span>•</span><span>Inside Care Hospital</span><span>•</span><span>MDS Specialists</span><span>•</span>
             </div>
         </div>
     </div>
@@ -411,7 +347,7 @@
                             <div>
                                 <h4
                                     class="text-lg font-bold text-gray-900 group-hover:text-gnathos transition-colors leading-tight mb-1">
-                                    Painless Laser Dentistry</h4>
+                                    Comfortable Laser Dentistry</h4>
                                 <p class="text-gray-500 text-xs leading-relaxed">Advanced laser technology for
                                     comfortable treatments</p>
                             </div>
@@ -458,7 +394,7 @@
                         Technology →</a>
                 </div>
                 <div class="relative rounded-3xl overflow-hidden shadow-2xl min-h-[500px] fade-in">
-                    <img src="assets/images/GNA Dental/homepage2/oral_surgery.jpg" alt="Advanced dental technology at Gnathos Dental Hitech City"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/oral_surgery.webp" alt="Advanced dental technology at Gnathos Dental Hitech City"
                         class="absolute inset-0 w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                     <div
@@ -478,47 +414,28 @@
     <!-- Awards -->
     <section class="py-16 bg-white">
         <div class="container mx-auto px-4 lg:px-8 text-center">
-            <h3 class="text-xl font-bold text-gray-900">Awarded as the</h3>
+            <h3 class="text-xl font-bold text-gray-900">Recognition</h3>
             <h2
-                class="text-3xl md:text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-gnathos to-teal-600 bg-clip-text text-transparent mb-4">
-                Best Dental Clinic in Hyderabad</h2>
+                class="text-3xl md:text-4xl lg:text-5xl font-extrabold bg-gradient-to-r from-gnathos to-teal-600 bg-clip-text text-transparent mb-4">Awards &amp; Recognition</h2>
             <p class="font-bold text-gray-900 flex items-center justify-center gap-2 mb-8">🏆 We won! The Prestigious
                 Patient Service Award</p>
-            <div class="flex flex-wrap justify-center gap-4 mb-10">
-                <div
-                    class="flex items-center gap-3 bg-gradient-to-r from-gnathos/10 to-white px-6 py-3 rounded-full border border-gnathos/20 hover:scale-105 transition">
-                    <div class="w-12 h-12 bg-gnathos rounded-full flex items-center justify-center text-white">🏆</div>
-                    <div class="text-left">
-                        <p class="font-bold">Lifetime Warranty</p>
-                        <p class="text-xs text-gray-600">On All Treatments</p>
-                    </div>
-                </div>
-                <div
-                    class="flex items-center gap-3 bg-gradient-to-r from-gnathos/10 to-white px-6 py-3 rounded-full border border-gnathos/20 hover:scale-105 transition">
-                    <div class="w-12 h-12 bg-gnathos rounded-full flex items-center justify-center text-white">💰</div>
-                    <div class="text-left">
-                        <p class="font-bold">Lowest Price</p>
-                        <p class="text-xs text-gray-600">Guaranteed</p>
-                    </div>
-                </div>
-            </div>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2021.png" alt="Forbes India Excellence Summit Award 2021 – Gnathos Dental"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2021.webp" alt="Forbes India Excellence Summit Award 2021 – Gnathos Dental"
                         class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">Excellence Summit</h4>
                     <p class="text-xs text-gray-600">Forbes India</p>
                 </div>
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2022.png" alt="Asia Healthcare Award 2022 – Gnathos Dental Hyderabad"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2022.webp" alt="Asia Healthcare Award 2022 – Gnathos Dental Hyderabad"
                         class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">Asia Healthcare</h4>
                     <p class="text-xs text-gray-600">Award</p>
                 </div>
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2023.png" alt="International Business Award 2023 – Gnathos Dental"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2023.webp" alt="International Business Award 2023 – Gnathos Dental"
                         class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">International</h4>
                     <p class="text-xs text-gray-600">Business Award</p>
                 </div>
-                <div class="text-center"><img src="assets/images/GNA Dental/homepage2/2024.png" alt="International Excellence Award 2024 – Gnathos Dental Hyderabad"
+                <div class="text-center"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/2024.webp" alt="International Excellence Award 2024 – Gnathos Dental Hyderabad"
                         class="h-24 mx-auto mb-2 object-contain">
                     <h4 class="font-bold text-xs">International</h4>
                     <p class="text-xs text-gray-600">Excellence Award</p>
@@ -545,7 +462,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/homepage2/Dental Implant.jpg" alt="Dental implants treatment at best dental clinic in Hyderabad"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Dental Implant.webp" alt="Dental implants treatment at dental clinic in Hyderabad"
                                 class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -570,18 +487,18 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Save-Your-Natural-Tooth.png" alt="Painless root canal treatment at Gnathos Dental Hyderabad"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Save-Your-Natural-Tooth.webp" alt="Comfortable root canal treatment at Gnathos Dental Hyderabad"
                                 class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
-                                <h3 class="text-xl sm:text-2xl font-bold mb-2">Painless Root Canal</h3>
+                                <h3 class="text-xl sm:text-2xl font-bold mb-2">Comfortable Root Canal</h3>
                                 <div class="w-12 h-1 bg-gnathos mx-auto rounded-full mb-3"></div>
                             </div>
                         </div>
                         <div
                             class="flip-card-back absolute inset-0 bg-gnathos rounded-2xl shadow-xl p-6 sm:p-8 flex flex-col items-center justify-center text-center text-white">
-                            <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Painless Root Canal</h3>
+                            <h3 class="text-lg sm:text-xl font-bold mb-3 sm:mb-4">Comfortable Root Canal</h3>
                             <p class="text-xs sm:text-sm leading-relaxed mb-4 sm:mb-6 text-white/90">Save Your Natural
                                 Tooth. Relieves pain and eliminates infection using advanced rotary instruments.</p>
                             <a href="root-canal.php"
@@ -595,7 +512,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Restore-Your-Smile-With-Dental-Crowns.png" alt="Dental crowns and bridges at Gnathos Dental Hyderabad"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Restore-Your-Smile-With-Dental-Crowns.webp" alt="Dental crowns and bridges at Gnathos Dental Hyderabad"
                                 class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -620,7 +537,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Oral- Surgery.png" alt="Oral surgery at Gnathos Dental clinic Hyderabad" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Oral- Surgery.webp" alt="Oral surgery at Gnathos Dental clinic Hyderabad" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
@@ -644,7 +561,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/Safe & Painless-Wisdom-Tooth-Removal.png" alt="Painless wisdom tooth removal at Gnathos Dental Hyderabad"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Safe &amp; Painless-Wisdom-Tooth-Removal.webp" alt="Comfortable wisdom tooth removal at Gnathos Dental Hyderabad"
                                 class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -669,7 +586,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/homepage2/general.jpg" alt="General dentistry services at Gnathos Dental Hyderabad"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/general.webp" alt="General dentistry services at Gnathos Dental Hyderabad"
                                 class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -694,7 +611,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/laser-technology.png" alt="Laser dentistry treatment at best dental clinic in Hyderabad" class="w-full h-full object-cover">
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/laser-technology.webp" alt="Laser dentistry treatment at dental clinic in Hyderabad" class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
                             <div class="absolute bottom-0 left-0 right-0 p-4 sm:p-6 text-center text-white">
@@ -719,7 +636,7 @@
                 <div class="flip-card h-[280px] sm:h-[320px] cursor-pointer">
                     <div class="flip-card-inner relative w-full h-full">
                         <div class="flip-card-front absolute inset-0 rounded-2xl overflow-hidden shadow-xl">
-                            <img src="assets/images/GNA Dental/homepage2/Aligners.jpg" alt="Clear aligners and invisible braces at Gnathos Dental Hyderabad"
+                            <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Aligners.webp" alt="Clear aligners and invisible braces at Gnathos Dental Hyderabad"
                                 class="w-full h-full object-cover">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent">
                             </div>
@@ -894,7 +811,7 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div
                     class="relative h-[450px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition hover:-translate-y-2 border-2 border-gnathos/20 group">
-                    <img src="assets/images/GNA Dental/Icons/Dr-Naveetha.jpg" alt="Dr. Navatha Mortha – MDS Oral Surgeon at Gnathos Dental Hyderabad"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Icons/Dr-Naveetha.webp" alt="Dr. Navatha Mortha – MDS Oral Surgeon at Gnathos Dental Hyderabad"
                         class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -907,7 +824,7 @@
                 </div>
                 <div
                     class="relative h-[450px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition hover:-translate-y-2 border-2 border-gnathos/20 group">
-                    <img src="assets/images/GNA Dental/homepage2/Dr-Pratyusha_.jpg" alt="Dr. Pratyusha – BDS Consultant at Gnathos Dental Hyderabad"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/Dr-Pratyusha_.webp" alt="Dr. Pratyusha – BDS Consultant at Gnathos Dental Hyderabad"
                         class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -920,7 +837,7 @@
                 </div>
                 <div
                     class="relative h-[450px] rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition hover:-translate-y-2 border-2 border-gnathos/20 group">
-                    <img src="assets/images/GNA Dental/Icons/Dr-Suresh.jpg" alt="Dr. Suresh PL – MDS, MOMS RCPS UK at Gnathos Dental Hyderabad"
+                    <img loading="lazy" decoding="async" src="assets/images/GNA Dental/Icons/Dr-Suresh.webp" alt="Dr. Suresh PL – MDS, MOMS RCPS UK at Gnathos Dental Hyderabad"
                         class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                     <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
@@ -932,62 +849,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Transformations -->
-    <section class="py-16 bg-white">
-        <div class="container mx-auto px-4 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span
-                    class="inline-block bg-gnathos/10 text-gnathos px-4 py-1 rounded-full text-sm font-semibold mb-4">Our
-                    Work</span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900">Smile <span
-                        class="text-gnathos">Transformations</span></h2>
-            </div>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-white/80 rounded-3xl p-4 shadow-lg border hover:-translate-y-2 transition">
-                    <div class="relative rounded-2xl overflow-hidden h-48 mb-3"><img
-                            src="assets/images/GNA Dental/homepage2/before1.png" alt="Dental implant before treatment at Gnathos Dental Hyderabad"
-                            class="w-full h-full object-cover"><span
-                            class="absolute top-3 right-3 bg-white/95 text-gnathos px-3 py-1 rounded-full text-xs font-bold uppercase">Dental
-                            Implant</span><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">Before</span>
-                    </div>
-                    <div class="relative rounded-2xl overflow-hidden h-48"><img
-                            src="assets/images/GNA Dental/homepage2/after1.png" alt="Dental implant after results at Gnathos Dental Hyderabad" class="w-full h-full object-cover"><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">After</span>
-                    </div>
-                </div>
-                <div class="bg-white/80 rounded-3xl p-4 shadow-lg border hover:-translate-y-2 transition">
-                    <div class="relative rounded-2xl overflow-hidden h-48 mb-3"><img
-                            src="assets/images/GNA Dental/homepage2/before2.png" alt="Smile design before treatment at Gnathos Dental"
-                            class="w-full h-full object-cover"><span
-                            class="absolute top-3 right-3 bg-white/95 text-gnathos px-3 py-1 rounded-full text-xs font-bold uppercase">Smile
-                            Design</span><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">Before</span>
-                    </div>
-                    <div class="relative rounded-2xl overflow-hidden h-48"><img
-                            src="assets/images/GNA Dental/homepage2/after2.png" alt="Smile design after results at Gnathos Dental Hyderabad" class="w-full h-full object-cover"><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">After</span>
-                    </div>
-                </div>
-                <div class="bg-white/80 rounded-3xl p-4 shadow-lg border hover:-translate-y-2 transition">
-                    <div class="relative rounded-2xl overflow-hidden h-48 mb-3"><img
-                            src="assets/images/GNA Dental/homepage2/before3_.png" alt="Aligners before treatment at best dental clinic in Hyderabad"
-                            class="w-full h-full object-cover"><span
-                            class="absolute top-3 right-3 bg-white/95 text-gnathos px-3 py-1 rounded-full text-xs font-bold uppercase">Aligners</span><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">Before</span>
-                    </div>
-                    <div class="relative rounded-2xl overflow-hidden h-48"><img
-                            src="assets/images/GNA Dental/homepage2/after3.png" alt="Aligners after results at Gnathos Dental Hyderabad" class="w-full h-full object-cover"><span
-                            class="absolute bottom-3 right-3 bg-gnathos text-white px-3 py-1.5 rounded-xl text-xs font-bold uppercase">After</span>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center mt-12"><a href="contact.php"
-                    class="inline-flex items-center gap-3 bg-gradient-to-r from-gnathos to-emerald-500 text-white px-10 py-5 rounded-full font-bold text-lg shadow-2xl hover:scale-105 transition">📞
-                    Book An Appointment</a></div>
         </div>
     </section>
 
@@ -1028,7 +889,7 @@
                         </div>
                         <div>
                             <h3 class="text-xl font-bold mb-2">Longer Lasting</h3>
-                            <p class="text-gray-600 text-sm">Premium materials with lifetime warranties.</p>
+                            <p class="text-gray-600 text-sm">Premium materials from established manufacturers.</p>
                         </div>
                     </div>
                     <div
@@ -1039,12 +900,12 @@
                         </div>
                         <div>
                             <h3 class="text-xl font-bold mb-2">More Comfortable</h3>
-                            <p class="text-gray-600 text-sm">Painless dentistry with advanced techniques.</p>
+                            <p class="text-gray-600 text-sm">Comfortable dentistry with advanced techniques.</p>
                         </div>
                     </div>
                 </div>
-                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-gnathos/20"><img
-                        src="assets/images/GNA Dental/homepage2/why.png" alt="Why choose Gnathos Dental – best dental clinic in Hyderabad"
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-8 border-gnathos/20"><img loading="lazy" decoding="async"
+                        src="assets/images/GNA Dental/homepage2/why.webp" alt="Why choose Gnathos Dental – dental clinic in Hyderabad"
                         class="w-full h-[500px] object-cover hover:scale-105 transition duration-700">
                     <div
                         class="absolute -bottom-6 -left-6 bg-dark/90 backdrop-blur-xl rounded-2xl p-6 border border-gnathos/20 hidden sm:flex items-center gap-3">
@@ -1052,8 +913,8 @@
                             class="w-12 h-12 bg-gnathos rounded-full flex items-center justify-center text-white text-xl">
                             ✓</div>
                         <div>
-                            <p class="text-2xl font-bold text-white">1000+</p>
-                            <p class="text-sm text-gray-300">Happy Patients</p>
+                            <p class="text-2xl font-bold text-white">15+</p>
+                            <p class="text-sm text-gray-300">Years of Care</p>
                         </div>
                     </div>
                 </div>
@@ -1061,20 +922,20 @@
         </div>
     </section>
 
-    <!-- Why Gnathos Dental is the Best -->
+    <!-- About the clinic -->
     <section class="py-16 bg-white">
         <div class="container mx-auto px-4 lg:px-8">
             <div class="max-w-4xl mx-auto">
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 text-center mb-12">Why Gnathos Dental is the <span class="text-gnathos">Best Dental Clinic in Hyderabad</span></h2>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-gray-900 text-center mb-12">A Hospital-Based <span class="text-gnathos">Dental Clinic in Hyderabad</span></h2>
 
                 <div class="space-y-6 text-gray-700 text-base sm:text-lg leading-relaxed">
-                    <p>Located within Care Hospital in Hitech City, Gnathos Dental has earned its reputation as the <strong>best dental clinic in Hyderabad</strong> through over 15 years of dedicated service. Our hospital-based setting provides patients with a secure, sterile environment backed by emergency medical support — a standard that standalone clinics simply cannot match. Whether you need a routine check-up or a complex oral surgery, our <strong>dental clinic in Hyderabad</strong> delivers world-class outcomes with a patient-first approach that has earned us 500+ five-star Google reviews and a 4.9/5 rating.</p>
+                    <p>Gnathos Dental is a <strong>dental clinic in Hyderabad</strong> located inside Care Hospital, Hitech City, and has been caring for patients for over 15 years. Being inside a hospital means treatment happens in a sterile setting with emergency medical support on site, which matters most for surgical procedures and for patients with medical conditions such as diabetes or heart disease.</p>
 
-                    <p>What truly sets Gnathos Dental apart is our investment in German-imported, cutting-edge dental technology. Our clinic features 3D Digital Smile Design for treatment visualization, Guided Implant Surgery for computer-assisted precision, Microscope-enhanced Root Canals for unmatched accuracy, Class B Autoclave sterilization for complete safety, and Same Day Implant protocols. As a leader in <strong>painless dentistry Hyderabad</strong> patients trust, we use advanced laser systems that minimize bleeding, reduce recovery time, and eliminate discomfort — making every visit comfortable and stress-free.</p>
+                    <p>The clinic is equipped for planning and precision: 3D Digital Smile Design to preview cosmetic changes, guided implant surgery planned on 3D scans, microscope-assisted root canal treatment, Class B autoclave sterilisation and same-day implant protocols for patients whose bone and gums are suitable. Laser systems are used for gum and soft-tissue procedures, where they can reduce bleeding and help healing.</p>
 
-                    <p>Our expert team is led by Dr. Navatha Mortha (MDS Oral Surgeon), a specialist in oral and maxillofacial surgery with extensive experience in complex implant cases. Dr. Pratyusha (BDS Consultant) serves as Clinical Superintendent and Head of Operations, ensuring every patient receives seamless, personalized care. Dr. Suresh PL (MDS, MOMS RCPS UK) brings international expertise from the Royal College of Physicians and Surgeons, UK, elevating our clinical standards to global benchmarks. Together, they make Gnathos Dental the most trusted <strong>dental clinic in Hyderabad</strong> for advanced procedures.</p>
+                    <p>The clinical team includes Dr. Navatha Mortha (MDS, Oral and Maxillofacial Surgeon), who handles implant and surgical cases; Dr. Pratyusha (BDS), Clinical Superintendent and Head of Operations; and Dr. Suresh PL (MDS, MOMS RCPS UK), who trained in oral and maxillofacial surgery with the Royal College of Physicians and Surgeons, UK.</p>
 
-                    <p>From <strong>dental implants Hyderabad</strong> patients rely on for permanent tooth replacement, to painless root canals, clear aligners, cosmetic dentistry, and laser treatments — Gnathos Dental offers a full spectrum of services under one roof. With a 99% treatment success rate, lifetime warranty on premium implants and ceramic crowns, and a commitment to <strong>painless dentistry Hyderabad</strong> families deserve, we continue to be the preferred choice for thousands of patients across the city. As the <strong>best dental clinic in Hyderabad</strong>, we also specialize in <strong>dental implants Hyderabad</strong> patients need for long-lasting, natural-looking results. Ready to experience the difference? <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your appointment online</a> or call us at <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a> today.</p>
+                    <p>Under one roof we offer <a href="dental-implant.php" class="text-gnathos font-semibold hover:underline">dental implants</a>, <a href="root-canal.php" class="text-gnathos font-semibold hover:underline">root canal treatment</a>, <a href="aligners.php" class="text-gnathos font-semibold hover:underline">clear aligners</a>, <a href="cosmetic-dentistry.php" class="text-gnathos font-semibold hover:underline">cosmetic dentistry</a>, <a href="wisdom-tooth-removal.php" class="text-gnathos font-semibold hover:underline">wisdom tooth removal</a> and <a href="general-dentistry.php" class="text-gnathos font-semibold hover:underline">general dental care</a>. Every treatment starts with an examination, a clear explanation of your options and an estimate before anything begins. <a href="contact.php" class="text-gnathos font-semibold hover:underline">Book your appointment online</a> or call us at <a href="tel:+919955708885" class="text-gnathos font-semibold hover:underline">+91 9955 708 885</a>.</p>
                 </div>
             </div>
         </div>
@@ -1082,7 +943,7 @@
 
     <!-- CTA -->
     <section class="py-20 bg-dark relative overflow-hidden">
-        <div class="absolute inset-0"><img src="assets/images/GNA Dental/homepage2/hm.png" alt="Gnathos Dental clinic reception in Hitech City Hyderabad"
+        <div class="absolute inset-0"><img loading="lazy" decoding="async" src="assets/images/GNA Dental/homepage2/hm.webp" alt="Gnathos Dental clinic reception in Hitech City Hyderabad"
                 class="w-full h-full object-cover opacity-40"></div>
         <div class="absolute inset-0 bg-gradient-to-br from-dark via-dark/90 to-dark/80"></div>
         <div class="absolute top-0 right-0 w-96 h-96 bg-gnathos/10 rounded-full blur-[120px] animate-pulse"></div>
@@ -1096,8 +957,7 @@
                         <h2 class="text-4xl md:text-5xl font-black text-white mb-6 leading-tight">Ready for the
                             <br><span class="text-gnathos">Perfect Smile?</span>
                         </h2>
-                        <p class="text-xl text-gray-300 mb-10">Join <strong class="text-white">10,000+</strong> happy
-                            patients who trust our specialists.</p>
+                        <p class="text-xl text-gray-300 mb-10">Talk to our specialists about the treatment that suits you.</p>
                         <div class="flex flex-col sm:flex-row gap-5 mb-12">
                             <a href="contact.php"
                                 class="flex-1 bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition">Book
@@ -1106,15 +966,9 @@
                                 class="flex-1 border-2 border-white/20 bg-white/5 hover:bg-white/10 text-white rounded-2xl h-16 text-lg font-bold flex items-center justify-center gap-3 transition">📞
                                 Call Today</a>
                         </div>
-                        <div class="flex items-center gap-8 pt-8 border-t border-white/10">
-                            <div class="flex -space-x-3"><img src="https://i.pravatar.cc/100?img=21"
-                                    class="w-10 h-10 rounded-full border-2 border-dark"><img
-                                    src="https://i.pravatar.cc/100?img=22"
-                                    class="w-10 h-10 rounded-full border-2 border-dark"><img
-                                    src="https://i.pravatar.cc/100?img=23"
-                                    class="w-10 h-10 rounded-full border-2 border-dark"></div>
-                            <p class="text-sm text-gray-400"><strong class="block text-white">4.9/5 Rating</strong>by
-                                Google Reviews</p>
+                        <div class="flex items-center gap-4 pt-8 border-t border-white/10">
+                            <span class="text-2xl">🏥</span>
+                            <p class="text-sm text-gray-400"><strong class="block text-white">Inside Care Hospital</strong>Hitech City, Hyderabad</p>
                         </div>
                     </div>
                     <div class="p-12 lg:p-16 bg-white/[0.02]">
@@ -1168,23 +1022,21 @@
                 <div class="faq-item border-b"><button
                         class="faq-question w-full py-6 flex justify-between items-center text-left"
                         onclick="this.parentElement.classList.toggle('active')">
-                        <h3 class="font-semibold text-lg">Why is Gnathos Dental considered the best?</h3><span
+                        <h3 class="font-semibold text-lg">What makes Gnathos Dental different?</h3><span
                             class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">We combine 15+ years of expertise with world-class technology like
-                            3D scanning and Laser dentistry.</p>
+                        <p class="pb-6 text-gray-600">We are a hospital-based clinic inside Care Hospital, Hitech City, with 15+ years of experience and technology such as 3D scanning and laser dentistry.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b"><button
                         class="faq-question w-full py-6 flex justify-between items-center text-left"
                         onclick="this.parentElement.classList.toggle('active')">
-                        <h3 class="font-semibold text-lg">Do you offer Lifetime Warranty?</h3><span
+                        <h3 class="font-semibold text-lg">Do you give an estimate before treatment?</h3><span
                             class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Yes, we offer warranties on premium dental implants and ceramic
-                            crowns.</p>
+                        <p class="pb-6 text-gray-600">Yes. After the examination and any X-rays, we explain your options and give you a detailed estimate before treatment starts.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b"><button
@@ -1194,8 +1046,7 @@
                             class="faq-icon text-gnathos transition-transform">▼</span>
                     </button>
                     <div class="faq-answer">
-                        <p class="pb-6 text-gray-600">Absolutely not. We specialize in 'Painless Dentistry' using
-                            advanced anesthesia.</p>
+                        <p class="pb-6 text-gray-600">Most treatment is done under local anaesthesia, so you feel pressure rather than pain. We explain each step and check that you are comfortable throughout.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b"><button
@@ -1211,257 +1062,8 @@
             </div>
         </div>
     </section>
+    <?php $guides_page = ''; include __DIR__ . '/includes/related-guides.php'; ?>
 
-    <!-- Our Locations -->
-    <section class="py-2.5 bg-dark">
-        <div class="container mx-auto px-4 lg:px-8">
-            <div class="mb-8">
-                <!-- Dropdown Toggle Button - Left Aligned with White Background -->
-                <button onclick="toggleLocations()"
-                    class="inline-flex items-center gap-2 bg-white hover:bg-gray-100 text-dark px-6 py-3 rounded-full font-semibold transition-all shadow-lg hover:shadow-xl">
-                    <svg class="w-5 h-5 text-gnathos" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                    </svg>
-                    <span id="locationBtnText">View All Our Locations</span>
-                    <svg id="locationArrow" class="w-5 h-5 transition-transform" fill="none" stroke="currentColor"
-                        viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                    </svg>
-                </button>
-            </div>
-
-            <!-- Collapsible Location Grid -->
-            <div id="locationGrid" class="hidden max-w-6xl mx-auto overflow-hidden transition-all duration-500">
-                <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-4 pt-8">
-                    <a href="dental-clinic-in-banjara-hills.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Banjara Hills</span>
-                    </a>
-                    <a href="dental-clinic-in-jubilee-hills.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Jubilee Hills</span>
-                    </a>
-                    <a href="dental-clinic-in-gachibowli.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Gachibowli</span>
-                    </a>
-                    <a href="dental-clinic-in-hitech-city.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in HITEC City</span>
-                    </a>
-                    <a href="dental-clinic-in-madhapur.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Madhapur</span>
-                    </a>
-                    <a href="dental-clinic-in-kondapur.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Kondapur</span>
-                    </a>
-                    <a href="dental-clinic-in-manikonda.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Manikonda</span>
-                    </a>
-                    <a href="dental-clinic-in-begumpet.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Begumpet</span>
-                    </a>
-                    <a href="dental-clinic-in-ameerpet.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Ameerpet</span>
-                    </a>
-                    <a href="dental-clinic-in-punjagutta.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Punjagutta</span>
-                    </a>
-                    <a href="dental-clinic-in-himayatnagar.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Himayatnagar</span>
-                    </a>
-                    <a href="dental-clinic-in-abids.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Abids</span>
-                    </a>
-                    <a href="dental-clinic-in-nallakunta.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Nallakunta</span>
-                    </a>
-                    <a href="dental-clinic-in-miyapur.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Miyapur</span>
-                    </a>
-                    <a href="dental-clinic-in-kukatpally.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Kukatpally</span>
-                    </a>
-                    <a href="dental-clinic-in-nizampet.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Nizampet</span>
-                    </a>
-                    <a href="dental-clinic-in-bachupally.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Bachupally</span>
-                    </a>
-                    <a href="dental-clinic-in-chandanagar.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Chandanagar</span>
-                    </a>
-                    <a href="dental-clinic-in-kompally.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Kompally</span>
-                    </a>
-                    <a href="dental-clinic-in-tolichowki.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Tolichowki</span>
-                    </a>
-                    <a href="dental-clinic-in-mehdipatnam.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Mehdipatnam</span>
-                    </a>
-                    <a href="dental-clinic-in-attapur.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Attapur</span>
-                    </a>
-                    <a href="dental-clinic-in-shamshabad.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Shamshabad</span>
-                    </a>
-                    <a href="dental-clinic-in-uppal.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Uppal</span>
-                    </a>
-                    <a href="dental-clinic-in-lb-nagar.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in LB Nagar</span>
-                    </a>
-                    <a href="dental-clinic-in-dilsukhnagar.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Dilsukhnagar</span>
-                    </a>
-                    <a href="dental-clinic-in-ecil.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in ECIL</span>
-                    </a>
-                    <a href="dental-clinic-in-alwal.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Alwal</span>
-                    </a>
-                    <a href="dental-clinic-in-secunderabad.php"
-                        class="flex items-center space-x-2 text-gray-300 hover:text-gnathos transition-colors group">
-                        <svg class="w-4 h-4 text-gnathos flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span class="text-sm">Best Dental Clinic in Secunderabad</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- JavaScript for Toggle -->
-        <script>
-            function toggleLocations() {
-                const grid = document.getElementById('locationGrid');
-                const arrow = document.getElementById('locationArrow');
-                const btnText = document.getElementById('locationBtnText');
-
-                if (grid.classList.contains('hidden')) {
-                    grid.classList.remove('hidden');
-                    arrow.style.transform = 'rotate(180deg)';
-                    btnText.textContent = 'Hide Locations';
-                } else {
-                    grid.classList.add('hidden');
-                    arrow.style.transform = 'rotate(0deg)';
-                    btnText.textContent = 'View All Our Locations';
-                }
-            }
-        </script>
-    </section>
 
 
     <?php include_once './includes/footer.php'; ?>
