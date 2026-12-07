@@ -42,7 +42,7 @@
                     <div><a href="<?php echo $path; ?>index.php" class="text-gray-400 hover:text-white transition-colors">Home</a></div>
                     <div><a href="<?php echo $path; ?>about.php" class="text-gray-400 hover:text-white transition-colors">About Us</a></div>
                     <div><a href="<?php echo $path; ?>dental-implant.php" class="text-gray-400 hover:text-white transition-colors">Our Services</a></div>
-                    <div><a href="https://gnathosdental.in/blogs/" target="_blank" class="text-gray-400 hover:text-white transition-colors">Blog</a></div>
+                    <div><a href="<?php echo $path; ?>blog/" class="text-gray-400 hover:text-white transition-colors">Blog</a></div>
                     <div><a href="<?php echo $path; ?>contact.php" class="text-gray-400 hover:text-white transition-colors">Contact Us</a></div>
                 </div>
             </div>

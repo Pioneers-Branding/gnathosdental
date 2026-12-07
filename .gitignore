@@ -2,5 +2,7 @@
 /react
 /tooth-pain-relief
 /dental-implants
-/blogs
+/blogs/*
+!/blogs/index.php
+!/blogs/.htaccess
 .DS_Store

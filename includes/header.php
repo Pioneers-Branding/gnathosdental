@@ -1,7 +1,12 @@
 <?php
-$current_page = basename($_SERVER['PHP_SELF']);
-function isActive($page_name, $current_page)
+$current_script = $_SERVER['PHP_SELF'] ?? '';
+$is_blog = (strpos($current_script, '/blog/') !== false || strpos($current_script, 'blog.php') !== false);
+$current_page = basename($current_script);
+function isActive($page_name, $current_page, $is_blog = false)
 {
+    if ($page_name === 'index.php' && $is_blog) {
+        return 'text-gray-600 hover:text-gnathos';
+    }
     return ($current_page == $page_name) ? 'text-gnathos font-medium' : 'text-gray-600 hover:text-gnathos';
 }
 ?>
@@ -27,8 +32,8 @@ function isActive($page_name, $current_page)
         <a href="<?php echo $path; ?>index.php"><img src="<?php echo $path; ?>assets/images/GNA Dental/Icons/logo.png"
                 alt="Gnathos Dental" class="h-12"></a>
         <nav class="hidden lg:flex space-x-8 items-center">
-            <a href="<?php echo $path; ?>index.php" class="<?php echo isActive('index.php', $current_page); ?>">Home</a>
-            <a href="<?php echo $path; ?>about.php" class="<?php echo isActive('about.php', $current_page); ?>">About
+            <a href="<?php echo $path; ?>index.php" class="<?php echo isActive('index.php', $current_page, $is_blog); ?>">Home</a>
+            <a href="<?php echo $path; ?>about.php" class="<?php echo isActive('about.php', $current_page, $is_blog); ?>">About
                 Us</a>
             <div class="relative group">
                 <a href="#" class="text-gray-600 hover:text-gnathos font-medium flex items-center gap-1">Our Services
@@ -106,9 +111,9 @@ function isActive($page_name, $current_page)
                     </div>
                 </div>
             </div>
-            <a href="https://gnathosdental.in/blogs/" target="_blank" class="text-gray-600 hover:text-gnathos">Blog</a>
+            <a href="<?php echo $path; ?>blog/" class="<?php echo $is_blog ? 'text-gnathos font-medium' : 'text-gray-600 hover:text-gnathos'; ?>">Blog</a>
             <a href="<?php echo $path; ?>contact.php"
-                class="<?php echo isActive('contact.php', $current_page); ?>">Contact Us</a>
+                class="<?php echo isActive('contact.php', $current_page, $is_blog); ?>">Contact Us</a>
         </nav>
         <div class="flex items-center gap-4">
             <a href="<?php echo $path; ?>contact.php"
@@ -152,8 +157,8 @@ function isActive($page_name, $current_page)
                 <a href="<?php echo $path; ?>aligners.php"
                     class="block text-gray-600 hover:text-gnathos text-sm pl-4">Aligners</a>
             </div>
-            <a href="https://gnathosdental.in/blogs/" target="_blank"
-                class="block text-gray-600 hover:text-gnathos font-medium">Blog</a>
+            <a href="<?php echo $path; ?>blog/"
+                class="block <?php echo $is_blog ? 'text-gnathos' : 'text-gray-600 hover:text-gnathos'; ?> font-medium">Blog</a>
             <a href="<?php echo $path; ?>contact.php" class="block text-gray-600 hover:text-gnathos font-medium">Contact
                 Us</a>
             <div class="border-t border-gray-100 pt-4 mt-6">
