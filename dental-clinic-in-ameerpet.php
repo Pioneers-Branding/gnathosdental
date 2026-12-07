@@ -20,19 +20,19 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-clinic-in-ameerpet" />
+    <link rel="canonical" href="https://gnathosdental.in/dental-clinic-in-ameerpet.php" />
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Best Dental Clinic in Ameerpet | Gnathos Dental Hyderabad" />
     <meta property="og:description" content="Expert dental care near Ameerpet: implants, root canals, aligners, cosmetic dentistry. Rated 4.9/5. Book at Gnathos Dental today." />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-clinic-in-ameerpet" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-clinic-in-ameerpet.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Dentist","name":"Gnathos Dental – Ameerpet","description":"Gnathos Dental is the best dental clinic serving Ameerpet, Hyderabad. Expert dentists, advanced technology, painless procedures.","url":"https://www.gnathosdental.in/dental-clinic-in-ameerpet","telephone":"+919955708885","email":"gnathosdentalcare@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Ameerpet, Hyderabad"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"500","bestRating":"5"}}
+{"@context":"https://schema.org","@type":"Dentist","name":"Gnathos Dental – Ameerpet","description":"Gnathos Dental is the best dental clinic serving Ameerpet, Hyderabad. Expert dentists, advanced technology, painless procedures.","url":"https://gnathosdental.in/dental-clinic-in-ameerpet.php","telephone":"+919955708885","email":"gnathosdentalcare@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Ameerpet, Hyderabad"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"10:00","closes":"20:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"500","bestRating":"5"}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Best Dental Clinic in Ameerpet","item":"https://www.gnathosdental.in/dental-clinic-in-ameerpet"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Best Dental Clinic in Ameerpet","item":"https://gnathosdental.in/dental-clinic-in-ameerpet.php"}]}
     </script>
     <style>
         body {

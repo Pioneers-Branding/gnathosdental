@@ -98,9 +98,7 @@ if (count($h2_positions) >= 3) {
 $author_photos = ['Dr. Pratyusha' => 'assets/images/GNA Dental/homepage2/Dr-Pratyusha_.jpg'];
 $author_photo  = $author_photos[$post['author']] ?? null;
 
-/* ---------- Structured data ---------- */
-$published_iso = $post['date'] . 'T09:00:00+05:30';
-$modified_iso  = ($post['updated'] ?: $post['date']) . 'T09:00:00+05:30';
+/* ---------- Structured data (no publish dates: the clinic does not want them shown) ---------- */
 $author_schema = strpos($post['author'], 'Dr.') === 0
     ? ['@type' => 'Person', 'name' => $post['author'], 'jobTitle' => $post['author_role']]
     : ['@type' => 'Organization', 'name' => $post['author'], 'url' => GNATHOS_SITE_URL . '/'];
@@ -113,8 +111,6 @@ $schema = [
         'headline'         => mb_substr($post['title'], 0, 110),
         'description'      => $meta_desc,
         'image'            => [$image_abs],
-        'datePublished'    => $published_iso,
-        'dateModified'     => $modified_iso,
         'author'           => $author_schema,
         'publisher'        => [
             '@type' => 'Organization',
@@ -172,8 +168,6 @@ $related = gnathos_blog_related($post, 3);
     <meta property="og:description" content="<?php echo gnathos_e($meta_desc); ?>">
     <meta property="og:url" content="<?php echo gnathos_e($post_url); ?>">
     <meta property="og:image" content="<?php echo gnathos_e($image_abs); ?>">
-    <meta property="article:published_time" content="<?php echo $published_iso; ?>">
-    <meta property="article:modified_time" content="<?php echo $modified_iso; ?>">
     <meta property="article:section" content="<?php echo gnathos_e($post['category']); ?>">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="<?php echo gnathos_e($post['title']); ?>">
@@ -258,8 +252,6 @@ $related = gnathos_blog_related($post, 3);
                                 </div>
                             </div>
                             <span class="hidden sm:inline text-gray-300">|</span>
-                            <span>Published <time datetime="<?php echo $post['date']; ?>"><?php echo date('M j, Y', strtotime($post['date'])); ?></time></span>
-                            <?php if ($post['updated']): ?><span>Updated <time datetime="<?php echo $post['updated']; ?>"><?php echo date('M j, Y', strtotime($post['updated'])); ?></time></span><?php endif; ?>
                             <span><?php echo gnathos_e($post['read_time']); ?></span>
                         </div>
                         <?php if (!empty($post['reviewed_by'])): ?>

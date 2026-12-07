@@ -17,14 +17,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/laser-dentistry-in-dilsukhnagar">
+    <link rel="canonical" href="https://gnathosdental.in/laser-dentistry-in-dilsukhnagar.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Laser Dentistry in Dilsukhnagar, Hyderabad",
-      "url": "https://www.gnathosdental.in/laser-dentistry-in-dilsukhnagar.php",
+      "url": "https://gnathosdental.in/laser-dentistry-in-dilsukhnagar.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -42,15 +42,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Laser Dentistry in Dilsukhnagar, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert laser dentistry near Dilsukhnagar, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/laser-dentistry-in-dilsukhnagar" />
+    <meta property="og:url" content="https://gnathosdental.in/laser-dentistry-in-dilsukhnagar.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Laser Dentistry in Dilsukhnagar, Hyderabad","description":"Laser Dentistry at Gnathos Dental, serving patients from Dilsukhnagar, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Dilsukhnagar, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Laser Dentistry","item":"https://www.gnathosdental.in/laser-dentistry"},{"@type":"ListItem","position":3,"name":"Laser Dentistry in Dilsukhnagar","item":"https://www.gnathosdental.in/laser-dentistry-in-dilsukhnagar"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Laser Dentistry","item":"https://gnathosdental.in/laser-dentistry.php"},{"@type":"ListItem","position":3,"name":"Laser Dentistry in Dilsukhnagar","item":"https://gnathosdental.in/laser-dentistry-in-dilsukhnagar.php"}]}
     </script>
 </head>
 

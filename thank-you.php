@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thank You - Gnathos Multispeciality Dental Clinic</title>
     <meta name="description" content="Thank you for submitting your details. We will contact you soon.">
+    <meta name="robots" content="noindex, follow">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>

@@ -8,23 +8,23 @@
     <meta name="description"
         content="Expert oral surgery in Hyderabad at Gnathos Dental. Wisdom tooth extraction, bone grafting, jaw surgery – safe, comfortable &amp; affordable. Book: +91 9955 708 885">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/oral-surgeries" />
+    <link rel="canonical" href="https://gnathosdental.in/oral-surgeries.php" />
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Oral Surgery in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Safe oral surgery in Hyderabad: extractions, bone grafting, jaw surgery. Expert oral surgeons. Book at Gnathos Dental." />
-    <meta property="og:url" content="https://www.gnathosdental.in/oral-surgeries" />
+    <meta property="og:url" content="https://gnathosdental.in/oral-surgeries.php" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>tailwind.config = { theme: { extend: { colors: { gnathos: '#00bbb0', dark: '#001817' } } } }</script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Oral Surgeries","item":"https://www.gnathosdental.in/oral-surgeries"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Oral Surgeries","item":"https://gnathosdental.in/oral-surgeries.php"}]}
     </script>
     <script type="application/ld+json">
     {

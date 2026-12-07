@@ -25,14 +25,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-crowns-in-secunderabad">
+    <link rel="canonical" href="https://gnathosdental.in/dental-crowns-in-secunderabad.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Dental Crowns And Bridges in Secunderabad, Hyderabad",
-      "url": "https://www.gnathosdental.in/dental-crowns-in-secunderabad.php",
+      "url": "https://gnathosdental.in/dental-crowns-in-secunderabad.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -50,15 +50,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Dental Crowns in Secunderabad, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert dental crowns near Secunderabad, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-crowns-in-secunderabad" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-crowns-in-secunderabad.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Dental Crowns in Secunderabad, Hyderabad","description":"Dental Crowns at Gnathos Dental, serving patients from Secunderabad, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Secunderabad, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns","item":"https://www.gnathosdental.in/dental-crowns"},{"@type":"ListItem","position":3,"name":"Dental Crowns in Secunderabad","item":"https://www.gnathosdental.in/dental-crowns-in-secunderabad"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns","item":"https://gnathosdental.in/dental-crowns.php"},{"@type":"ListItem","position":3,"name":"Dental Crowns in Secunderabad","item":"https://gnathosdental.in/dental-crowns-in-secunderabad.php"}]}
     </script>
 </head>
 

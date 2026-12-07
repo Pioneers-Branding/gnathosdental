@@ -1,4 +1,9 @@
-# Article data files are included by PHP, never served directly.
+# Blog helper files are included by PHP, never served directly.
+# LiteSpeed reads only the rewrite rule; Apache uses either block.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^ - [F]
+</IfModule>
 <IfModule mod_authz_core.c>
     Require all denied
 </IfModule>

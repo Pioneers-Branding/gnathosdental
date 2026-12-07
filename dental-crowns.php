@@ -10,7 +10,7 @@
     <meta name="keywords"
         content="dental crowns Hyderabad, dental bridges, tooth restoration, ceramic crowns, metal crowns, prosthodontist">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-crowns">
+    <link rel="canonical" href="https://gnathosdental.in/dental-crowns.php">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -27,14 +27,14 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Dental Crowns & Bridges in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="High-quality dental crowns and bridges in Hyderabad. Ceramic, zirconia, metal options. Expert prosthodontists at Gnathos Dental. Book your consultation." />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-crowns" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-crowns.php" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns & Bridges","item":"https://www.gnathosdental.in/dental-crowns"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns & Bridges","item":"https://gnathosdental.in/dental-crowns.php"}]}
     </script>
     <script type="application/ld+json">
     {

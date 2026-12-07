@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /blog/posts/
+Disallow: /blog/includes/
+Disallow: /includes/
+Disallow: /tools/
+
+Sitemap: https://gnathosdental.in/sitemap.xml

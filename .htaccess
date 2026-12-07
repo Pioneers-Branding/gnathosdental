@@ -1,0 +1,37 @@
+# Gnathos Dental: one address for every page, and a home for old addresses.
+#
+# The server runs LiteSpeed under CyberPanel. After this file changes, restart LiteSpeed so the
+# rules load:   systemctl restart lsws
+#
+# Every page has exactly one address: https://gnathosdental.in/<page>.php (the homepage is "/").
+# That is the address used in each page's canonical tag and in sitemap.xml.
+
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1. https and no "www", in a single redirect.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://gnathosdental.in/$1 [R=301,L]
+
+# 2. The homepage has one address: /index.php -> /
+RewriteCond %{THE_REQUEST} \s/+index\.php[?\s] [NC]
+RewriteRule ^index\.php$ / [R=301,L]
+
+# 3. Extensionless addresses from the early-2026 site (/root-canal or /root-canal/) -> /root-canal.php
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{DOCUMENT_ROOT}/$1.php -f
+RewriteRule ^([a-z0-9-]+)/?$ /$1.php [R=301,L]
+
+# 4. Anything else that does not exist goes to 404.php. It 301-redirects known old addresses
+#    (see includes/legacy-redirects.php), answers "410 Gone" for the spam pages that were once
+#    on this domain, and shows a helpful 404 page for the rest.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ /404.php [L]
+</IfModule>
+
+# Used only if the rewrite rules above are not available.
+ErrorDocument 404 /404.php

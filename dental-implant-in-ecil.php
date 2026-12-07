@@ -5,8 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best Dental Implants in ECIL, Hyderabad | Gnathos Dental - Advanced Implant Center</title>
-    <meta name="description"
-     Get the best dental implants in ECIL, Hyderabad at Gnathos Dental. Advanced implant technology, expert surgeons, same-day implants available. Book consultation today! Affordable & painless procedures. procedures.">
     <meta name="description" content="Best dental implants in ECIL, Hyderabad at Gnathos Dental. Same-day implants, 3D guided surgery, expert surgeons. Affordable & painless. Book: +91 9955 708 885">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -27,14 +25,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-implant-in-ecil">
+    <link rel="canonical" href="https://gnathosdental.in/dental-implant-in-ecil.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Dental Implants in ECIL, Hyderabad",
-      "url": "https://www.gnathosdental.in/dental-implant-in-ecil.php",
+      "url": "https://gnathosdental.in/dental-implant-in-ecil.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -52,15 +50,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Dental Implants in ECIL, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert dental implants near ECIL, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-implant-in-ecil" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-implant-in-ecil.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Dental Implants in ECIL, Hyderabad","description":"Dental Implants at Gnathos Dental, serving patients from ECIL, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"ECIL, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Implants","item":"https://www.gnathosdental.in/dental-implant"},{"@type":"ListItem","position":3,"name":"Dental Implants in ECIL","item":"https://www.gnathosdental.in/dental-implant-in-ecil"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Implants","item":"https://gnathosdental.in/dental-implant.php"},{"@type":"ListItem","position":3,"name":"Dental Implants in ECIL","item":"https://gnathosdental.in/dental-implant-in-ecil.php"}]}
     </script>
 </head>
 

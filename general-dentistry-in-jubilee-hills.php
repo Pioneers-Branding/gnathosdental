@@ -17,14 +17,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/general-dentistry-in-jubilee-hills">
+    <link rel="canonical" href="https://gnathosdental.in/general-dentistry-in-jubilee-hills.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - General Dentistry in Jubilee Hills, Hyderabad",
-      "url": "https://www.gnathosdental.in/general-dentistry-in-jubilee-hills.php",
+      "url": "https://gnathosdental.in/general-dentistry-in-jubilee-hills.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -42,15 +42,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="General Dentistry in Jubilee Hills, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert general dentistry near Jubilee Hills, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/general-dentistry-in-jubilee-hills" />
+    <meta property="og:url" content="https://gnathosdental.in/general-dentistry-in-jubilee-hills.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"General Dentistry in Jubilee Hills, Hyderabad","description":"General Dentistry at Gnathos Dental, serving patients from Jubilee Hills, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Jubilee Hills, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"General Dentistry","item":"https://www.gnathosdental.in/general-dentistry"},{"@type":"ListItem","position":3,"name":"General Dentistry in Jubilee Hills","item":"https://www.gnathosdental.in/general-dentistry-in-jubilee-hills"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"General Dentistry","item":"https://gnathosdental.in/general-dentistry.php"},{"@type":"ListItem","position":3,"name":"General Dentistry in Jubilee Hills","item":"https://gnathosdental.in/general-dentistry-in-jubilee-hills.php"}]}
     </script>
 </head>
 

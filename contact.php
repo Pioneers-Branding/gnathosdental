@@ -10,7 +10,7 @@
     <meta name="keywords"
         content="contact dental clinic Hyderabad, book dental appointment, dental clinic phone number, Gnathos Dental contact, dental emergency Hyderabad">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/contact" />
+    <link rel="canonical" href="https://gnathosdental.in/contact.php" />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -27,28 +27,28 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Contact Gnathos Dental | Best Dental Clinic in Hyderabad" />
     <meta property="og:description" content="Book your dental appointment at Gnathos Dental, Hyderabad's best dental clinic. Call +91 9955 708 885 or fill the form. Open Mon–Sat 10 AM–8 PM." />
-    <meta property="og:url" content="https://www.gnathosdental.in/contact" />
+    <meta property="og:url" content="https://gnathosdental.in/contact.php" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Contact Us","item":"https://www.gnathosdental.in/contact"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Contact Us","item":"https://gnathosdental.in/contact.php"}]}
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ContactPage",
       "name": "Contact Gnathos Dental",
-      "url": "https://www.gnathosdental.in/contact",
+      "url": "https://gnathosdental.in/contact.php",
       "description": "Contact page for Gnathos Dental, the best dental clinic in Hyderabad. Book appointments, get directions, and reach us via phone, WhatsApp, or email.",
       "mainEntity": {
         "@type": "Dentist",
         "name": "Gnathos Dental",
         "telephone": "+919955708885",
         "email": "gnathosdentalcare@gmail.com",
-        "url": "https://www.gnathosdental.in/",
+        "url": "https://gnathosdental.in/",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City",

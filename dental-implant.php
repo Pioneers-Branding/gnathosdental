@@ -10,7 +10,7 @@
     <meta name="keywords"
         content="best dental implants Hyderabad, dental implant center, single tooth implant, all on 4 implants, same day implants, dental implant cost Hyderabad, implant dentist">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-implant">
+    <link rel="canonical" href="https://gnathosdental.in/dental-implant.php">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -27,19 +27,19 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Dental Implants in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Same-day dental implants in Hyderabad. Expert surgeons, 3D guided surgery, affordable pricing. Rated 4.9/5." />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-implant" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-implant.php" />
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.gnathosdental.in/" },
-            { "@type": "ListItem", "position": 2, "name": "Dental Implants", "item": "https://www.gnathosdental.in/dental-implant" }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gnathosdental.in/" },
+            { "@type": "ListItem", "position": 2, "name": "Dental Implants", "item": "https://gnathosdental.in/dental-implant.php" }
         ]
     }
     </script>

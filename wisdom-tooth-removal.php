@@ -13,18 +13,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="canonical" href="https://www.gnathosdental.in/wisdom-tooth-removal" />
+    <link rel="canonical" href="https://gnathosdental.in/wisdom-tooth-removal.php" />
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Wisdom Tooth Removal in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Painless wisdom tooth removal in Hyderabad. Minimally invasive extraction by expert surgeons. Comprehensive aftercare. Book at Gnathos Dental today." />
-    <meta property="og:url" content="https://www.gnathosdental.in/wisdom-tooth-removal" />
+    <meta property="og:url" content="https://gnathosdental.in/wisdom-tooth-removal.php" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Wisdom Tooth Removal","item":"https://www.gnathosdental.in/wisdom-tooth-removal"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Wisdom Tooth Removal","item":"https://gnathosdental.in/wisdom-tooth-removal.php"}]}
     </script>
     <script type="application/ld+json">
     {

@@ -21,25 +21,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="canonical" href="https://www.gnathosdental.in/about" />
+    <link rel="canonical" href="https://gnathosdental.in/about.php" />
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta property="og:title" content="About Gnathos Dental | Best Dental Clinic in Hyderabad" />
     <meta property="og:description" content="15+ years of expert dental care in Hyderabad. Meet our MDS specialist team and learn why 10,000+ patients choose Gnathos Dental." />
-    <meta property="og:url" content="https://www.gnathosdental.in/about" />
+    <meta property="og:url" content="https://gnathosdental.in/about.php" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"About Us","item":"https://www.gnathosdental.in/about"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"About Us","item":"https://gnathosdental.in/about.php"}]}
     </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Dentist",
       "name": "Gnathos Dental",
-      "url": "https://www.gnathosdental.in/",
+      "url": "https://gnathosdental.in/",
       "description": "Gnathos Dental is the best dental clinic in Hyderabad, providing advanced, painless dental care for 15+ years with a team of MDS specialists.",
       "telephone": "+919955708885",
       "email": "gnathosdentalcare@gmail.com",

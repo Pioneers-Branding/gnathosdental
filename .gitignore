@@ -4,5 +4,4 @@
 /dental-implants
 /blogs/*
 !/blogs/index.php
-!/blogs/.htaccess
 .DS_Store

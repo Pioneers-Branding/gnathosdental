@@ -10,7 +10,7 @@
     <meta name="keywords"
         content="root canal treatment Hyderabad, endodontist, painless root canal, tooth pain relief, dental infection treatment">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/root-canal">
+    <link rel="canonical" href="https://gnathosdental.in/root-canal.php">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -27,14 +27,14 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Root Canal Treatment in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Painless root canal treatment in Hyderabad. Microscope-assisted, experienced endodontists. Save your natural tooth. Book today at Gnathos Dental." />
-    <meta property="og:url" content="https://www.gnathosdental.in/root-canal" />
+    <meta property="og:url" content="https://gnathosdental.in/root-canal.php" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Root Canal Treatment","item":"https://www.gnathosdental.in/root-canal"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Root Canal Treatment","item":"https://gnathosdental.in/root-canal.php"}]}
     </script>
     <script type="application/ld+json">
     {

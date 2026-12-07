@@ -17,14 +17,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/oral-surgeries-in-ameerpet">
+    <link rel="canonical" href="https://gnathosdental.in/oral-surgeries-in-ameerpet.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Oral Surgeries in Ameerpet, Hyderabad",
-      "url": "https://www.gnathosdental.in/oral-surgeries-in-ameerpet.php",
+      "url": "https://gnathosdental.in/oral-surgeries-in-ameerpet.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -42,15 +42,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Oral Surgery in Ameerpet, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert oral surgery near Ameerpet, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/oral-surgeries-in-ameerpet" />
+    <meta property="og:url" content="https://gnathosdental.in/oral-surgeries-in-ameerpet.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Oral Surgery in Ameerpet, Hyderabad","description":"Oral Surgery at Gnathos Dental, serving patients from Ameerpet, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Ameerpet, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Oral Surgery","item":"https://www.gnathosdental.in/oral-surgeries"},{"@type":"ListItem","position":3,"name":"Oral Surgery in Ameerpet","item":"https://www.gnathosdental.in/oral-surgeries-in-ameerpet"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Oral Surgery","item":"https://gnathosdental.in/oral-surgeries.php"},{"@type":"ListItem","position":3,"name":"Oral Surgery in Ameerpet","item":"https://gnathosdental.in/oral-surgeries-in-ameerpet.php"}]}
     </script>
 </head>
 

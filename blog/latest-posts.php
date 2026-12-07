@@ -49,7 +49,7 @@ function render_latest_posts_html($limit = 3, $path = './')
             </a>
             <div class="p-6 flex-1 flex flex-col justify-between">
                 <div>
-                    <div class="text-xs text-gray-400 mb-2"><?php echo date('M j, Y', strtotime($post['date'])); ?> &middot; <?php echo gnathos_e($post['read_time']); ?></div>
+                    <div class="text-xs text-gray-400 mb-2"><?php echo gnathos_e($post['read_time']); ?></div>
                     <h4 class="text-lg font-bold text-gray-900 mb-2 group-hover:text-gnathos transition-colors leading-snug">
                         <a href="<?php echo $url; ?>"><?php echo gnathos_e($post['title']); ?></a>
                     </h4>

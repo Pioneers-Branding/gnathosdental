@@ -13,18 +13,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="canonical" href="https://www.gnathosdental.in/laser-dentistry" />
+    <link rel="canonical" href="https://gnathosdental.in/laser-dentistry.php" />
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Laser Dentistry in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Painless laser dentistry in Hyderabad for gum reshaping, cavity removal, and more. Advanced technology at Gnathos Dental Hitech City." />
-    <meta property="og:url" content="https://www.gnathosdental.in/laser-dentistry" />
+    <meta property="og:url" content="https://gnathosdental.in/laser-dentistry.php" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Laser Dentistry","item":"https://www.gnathosdental.in/laser-dentistry"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Laser Dentistry","item":"https://gnathosdental.in/laser-dentistry.php"}]}
     </script>
     <script type="application/ld+json">
     {

@@ -22,13 +22,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
-    <link rel="canonical" href="https://www.gnathosdental.in/" />
+    <link rel="canonical" href="https://gnathosdental.in/" />
     <meta property="og:title" content="Best Dental Clinic in Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Painless implants, root canals, aligners & cosmetic dentistry. Rated 4.9/5 with 500+ reviews. 15+ years experience." />
-    <meta property="og:url" content="https://www.gnathosdental.in/" />
+    <meta property="og:url" content="https://gnathosdental.in/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta name="twitter:title" content="Best Dental Clinic in Hyderabad | Gnathos Dental" />
@@ -39,10 +39,10 @@
       "@type": "Dentist",
       "name": "Gnathos Dental",
       "description": "The best dental clinic in Hyderabad offering painless dental implants, root canals, aligners, cosmetic dentistry, and laser dentistry with 15+ years of expertise.",
-      "url": "https://www.gnathosdental.in/",
+      "url": "https://gnathosdental.in/",
       "telephone": "+919955708885",
       "email": "gnathosdentalcare@gmail.com",
-      "image": "https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png",
+      "image": "https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png",
       "priceRange": "₹₹",
       "address": {
         "@type": "PostalAddress",
@@ -92,10 +92,10 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Gnathos Dental",
-      "url": "https://www.gnathosdental.in/",
+      "url": "https://gnathosdental.in/",
       "potentialAction": {
         "@type": "SearchAction",
-        "target": "https://www.gnathosdental.in/?s={search_term_string}",
+        "target": "https://gnathosdental.in/?s={search_term_string}",
         "query-input": "required name=search_term_string"
       }
     }

@@ -5,8 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best Dental Crowns & Bridges in ECIL, Hyderabad | Gnathos Dental - Restore Your Smile</title>
-    <meta name="description"
-     Restore your smile with high-quality dental crowns and bridges in ECIL, Hyderabad. Expert prosthodontists at Gnathos Dental offer ceramic and metal crowns with advanced technology. technology.">
     <meta name="description" content="Best Dental Crowns in ECIL, Hyderabad at Gnathos Dental. Expert specialists, advanced technology, painless procedures. Book: +91 9955 708 885">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -27,14 +25,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-crowns-in-ecil">
+    <link rel="canonical" href="https://gnathosdental.in/dental-crowns-in-ecil.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Dental Crowns And Bridges in ECIL, Hyderabad",
-      "url": "https://www.gnathosdental.in/dental-crowns-in-ecil.php",
+      "url": "https://gnathosdental.in/dental-crowns-in-ecil.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -52,15 +50,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Dental Crowns in ECIL, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert dental crowns near ECIL, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-crowns-in-ecil" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-crowns-in-ecil.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Dental Crowns in ECIL, Hyderabad","description":"Dental Crowns at Gnathos Dental, serving patients from ECIL, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"ECIL, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns","item":"https://www.gnathosdental.in/dental-crowns"},{"@type":"ListItem","position":3,"name":"Dental Crowns in ECIL","item":"https://www.gnathosdental.in/dental-crowns-in-ecil"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Crowns","item":"https://gnathosdental.in/dental-crowns.php"},{"@type":"ListItem","position":3,"name":"Dental Crowns in ECIL","item":"https://gnathosdental.in/dental-crowns-in-ecil.php"}]}
     </script>
 </head>
 

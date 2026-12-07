@@ -26,14 +26,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/aligners-in-lb-nagar">
+    <link rel="canonical" href="https://gnathosdental.in/aligners-in-lb-nagar.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Clear Aligners in LB Nagar, Hyderabad",
-      "url": "https://www.gnathosdental.in/aligners-in-lb-nagar.php",
+      "url": "https://gnathosdental.in/aligners-in-lb-nagar.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -51,15 +51,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Clear Aligners in LB Nagar, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert clear aligners near LB Nagar, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/aligners-in-lb-nagar" />
+    <meta property="og:url" content="https://gnathosdental.in/aligners-in-lb-nagar.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Clear Aligners in LB Nagar, Hyderabad","description":"Clear Aligners at Gnathos Dental, serving patients from LB Nagar, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"LB Nagar, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Clear Aligners","item":"https://www.gnathosdental.in/aligners"},{"@type":"ListItem","position":3,"name":"Clear Aligners in LB Nagar","item":"https://www.gnathosdental.in/aligners-in-lb-nagar"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Clear Aligners","item":"https://gnathosdental.in/aligners.php"},{"@type":"ListItem","position":3,"name":"Clear Aligners in LB Nagar","item":"https://gnathosdental.in/aligners-in-lb-nagar.php"}]}
     </script>
 </head>
 

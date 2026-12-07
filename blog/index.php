@@ -52,7 +52,6 @@ $schema = [
             '@type'         => 'BlogPosting',
             'headline'      => mb_substr($p['title'], 0, 110),
             'url'           => gnathos_blog_abs_url($p['slug']),
-            'datePublished' => $p['date'],
         ];
     }, array_slice($all_posts, 0, 30)),
 ];
@@ -140,7 +139,7 @@ $schema = [
                     </h2>
                     <p class="text-gray-600 leading-relaxed mb-6"><?php echo gnathos_e($spotlight['excerpt']); ?></p>
                     <div class="flex items-center justify-between text-sm text-gray-500">
-                        <span><?php echo date('M j, Y', strtotime($spotlight['date'])); ?> &middot; <?php echo gnathos_e($spotlight['read_time']); ?></span>
+                        <span><?php echo gnathos_e($spotlight['read_time']); ?></span>
                         <a href="<?php echo gnathos_blog_url($spotlight['slug'], $path); ?>" class="bg-gnathos hover:bg-gnathos-dark text-white font-bold px-5 py-2.5 rounded-full">Read Article</a>
                     </div>
                 </div>
@@ -188,7 +187,7 @@ $schema = [
                         <span class="absolute top-3 left-3 bg-white/95 text-gnathos-dark text-xs font-bold px-3 py-1 rounded-full shadow-sm"><?php echo gnathos_e($post['category']); ?></span>
                     </a>
                     <div class="p-6 flex-1 flex flex-col">
-                        <div class="text-xs text-gray-400 mb-3"><?php echo date('M j, Y', strtotime($post['date'])); ?> &middot; <?php echo gnathos_e($post['read_time']); ?></div>
+                        <div class="text-xs text-gray-400 mb-3"><?php echo gnathos_e($post['read_time']); ?></div>
                         <h3 class="text-lg font-bold text-gray-900 mb-3 group-hover:text-gnathos transition-colors leading-snug line-clamp-2">
                             <a href="<?php echo $url; ?>"><?php echo gnathos_e($post['title']); ?></a>
                         </h3>

@@ -25,14 +25,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/dental-implant-in-shamshabad">
+    <link rel="canonical" href="https://gnathosdental.in/dental-implant-in-shamshabad.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Dental Implants in Shamshabad, Hyderabad",
-      "url": "https://www.gnathosdental.in/dental-implant-in-shamshabad.php",
+      "url": "https://gnathosdental.in/dental-implant-in-shamshabad.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -50,15 +50,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Dental Implants in Shamshabad, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert dental implants near Shamshabad, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/dental-implant-in-shamshabad" />
+    <meta property="og:url" content="https://gnathosdental.in/dental-implant-in-shamshabad.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Dental Implants in Shamshabad, Hyderabad","description":"Dental Implants at Gnathos Dental, serving patients from Shamshabad, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"Shamshabad, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Implants","item":"https://www.gnathosdental.in/dental-implant"},{"@type":"ListItem","position":3,"name":"Dental Implants in Shamshabad","item":"https://www.gnathosdental.in/dental-implant-in-shamshabad"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Dental Implants","item":"https://gnathosdental.in/dental-implant.php"},{"@type":"ListItem","position":3,"name":"Dental Implants in Shamshabad","item":"https://gnathosdental.in/dental-implant-in-shamshabad.php"}]}
     </script>
 </head>
 

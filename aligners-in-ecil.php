@@ -5,8 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best Clear Aligners in ECIL, Hyderabad | Gnathos Dental - Invisible Braces</title>
-    <meta name="description"
-     Get the best clear aligners in ECIL, Hyderabad at Gnathos Dental. Invisible braces for perfect teeth alignment. Expert orthodontists, latest technology. Book consultation today!ation today!">
     <meta name="description" content="Best Clear Aligners in ECIL, Hyderabad at Gnathos Dental. Expert specialists, advanced technology, painless procedures. Book: +91 9955 708 885">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -27,14 +25,14 @@
             font-family: 'Inter', sans-serif;
         }
     </style>
-    <link rel="canonical" href="https://www.gnathosdental.in/aligners-in-ecil">
+    <link rel="canonical" href="https://gnathosdental.in/aligners-in-ecil.php">
     <!-- Schema & Geo Tags -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Clear Aligners in ECIL, Hyderabad",
-      "url": "https://www.gnathosdental.in/aligners-in-ecil.php",
+      "url": "https://gnathosdental.in/aligners-in-ecil.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -52,15 +50,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Clear Aligners in ECIL, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert clear aligners near ECIL, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/aligners-in-ecil" />
+    <meta property="og:url" content="https://gnathosdental.in/aligners-in-ecil.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Clear Aligners in ECIL, Hyderabad","description":"Clear Aligners at Gnathos Dental, serving patients from ECIL, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"ECIL, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Clear Aligners","item":"https://www.gnathosdental.in/aligners"},{"@type":"ListItem","position":3,"name":"Clear Aligners in ECIL","item":"https://www.gnathosdental.in/aligners-in-ecil"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Clear Aligners","item":"https://gnathosdental.in/aligners.php"},{"@type":"ListItem","position":3,"name":"Clear Aligners in ECIL","item":"https://gnathosdental.in/aligners-in-ecil.php"}]}
     </script>
 </head>
 

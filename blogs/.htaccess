@@ -1,5 +1,0 @@
-# Old blog URLs (/blogs/anything) permanently redirect to the new blog at /blog/.
-<IfModule mod_rewrite.c>
-    RewriteEngine On
-    RewriteRule ^ /blog/ [R=301,L]
-</IfModule>

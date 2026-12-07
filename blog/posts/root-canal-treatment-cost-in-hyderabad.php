@@ -3,13 +3,13 @@ return [
     'slug'             => 'root-canal-treatment-cost-in-hyderabad',
     'title'            => 'Root Canal Treatment Cost in Hyderabad: What Decides the Price?',
     'meta_title'       => 'Root Canal Cost in Hyderabad (2026 Guide) | Gnathos Dental',
-    'meta_description' => 'What does a root canal cost in Hyderabad in 2026? See indicative ranges for front teeth, molars and crowns, what changes the price and how to get an estimate.',
+    'meta_description' => 'What decides the cost of a root canal in Hyderabad? How the tooth, the canals, the infection and the crown change the price, and how to get a clear estimate.',
     'category'         => 'Root Canal',
     'date'             => '2026-12-07',
     'image'            => 'assets/images/GNA Dental/Save-Your-Natural-Tooth.png',
     'image_alt'        => 'Dentist explaining root canal treatment on a tooth model during a cost consultation',
     'primary_page'     => 'root-canal.php',
-    'excerpt'          => 'A root canal on a molar usually costs more than one on a front tooth, and the crown is often a separate charge. Here are indicative 2026 ranges for Hyderabad, what moves the price, and why the cheapest quote is not always the cheapest outcome.',
+    'excerpt'          => 'A root canal on a molar usually costs more than one on a front tooth, and the crown is often a separate charge. Here is what moves the price, what a fair quote should include, and why the cheapest quote is not always the cheapest outcome.',
     'cta_heading'      => 'Want a clear root canal estimate?',
     'cta_text'         => 'Visit our Hitech City clinic for an examination and digital X-ray. We will explain your options and give you a detailed estimate, with EMI options if you need them.',
     'takeaways'        => [
@@ -27,18 +27,18 @@ return [
         ['q' => 'Can I pay for my root canal in instalments?', 'a' => 'Gnathos Dental offers EMI options for treatment, so the cost of a root canal and crown can be spread over monthly payments. The terms depend on the finance provider and the treatment amount. Ask our team during your consultation, and they will explain the options alongside your detailed estimate.'],
     ],
     'content'          => <<<'HTML'
-<p>Root canal treatment in Hyderabad typically costs between ₹3,000 and ₹10,000 per tooth in 2026, depending mainly on which tooth needs it: front teeth sit at the lower end and molars at the higher end. Re-treating a tooth that has had a root canal before usually costs more, and the crown that protects a back tooth afterwards is usually a separate charge.</p>
-<p>These are indicative ranges commonly seen across Hyderabad clinics, not a price list. The real cost for your tooth depends on what the examination and X-ray show. This guide explains what moves the price, what a fair quote should include and how to compare options sensibly. For details of the procedure itself, see our page on <a href="/root-canal.php">root canal treatment in Hyderabad</a>.</p>
+<p>The cost of root canal treatment in Hyderabad depends mainly on which tooth needs it. A front tooth usually costs the least and a molar the most, because molars have more canals that are harder to reach. Re-treating a tooth that has had a root canal before usually costs more again, and the crown that protects a back tooth afterwards is usually a separate charge.</p>
+<p>No article can tell you the cost for your tooth: that depends on what the examination and X-ray show. This guide explains what moves the price, what a fair quote should include and how to compare options sensibly. For details of the procedure itself, see our page on <a href="/root-canal.php">root canal treatment in Hyderabad</a>.</p>
 
-<h2>Indicative root canal cost in Hyderabad in 2026</h2>
-<p>The table shows ranges commonly seen across Hyderabad clinics in 2026. The exact cost depends on your examination, and we give you a detailed estimate after the consultation.</p>
+<h2>How root canal cost varies by tooth</h2>
+<p>The table shows how the main types of root canal treatment compare with each other. The cost for your tooth depends on your examination, and we give you a detailed estimate after the consultation.</p>
 <table>
-<thead><tr><th>Treatment</th><th>Indicative range (INR)</th><th>Why it sits there</th></tr></thead>
+<thead><tr><th>Treatment</th><th>How the cost compares</th><th>Why it sits there</th></tr></thead>
 <tbody>
-<tr><td>Root canal, front tooth</td><td>₹3,000 to ₹6,000</td><td>Usually one fairly straight canal</td></tr>
-<tr><td>Root canal, premolar</td><td>₹4,000 to ₹7,000</td><td>One or two canals</td></tr>
-<tr><td>Root canal, molar</td><td>₹5,000 to ₹10,000</td><td>Three or four canals, often curved and harder to reach</td></tr>
-<tr><td>Root canal re-treatment</td><td>₹7,000 to ₹15,000</td><td>Old filling material must be removed before cleaning again</td></tr>
+<tr><td>Root canal, front tooth</td><td>Usually the lowest</td><td>Usually one fairly straight canal</td></tr>
+<tr><td>Root canal, premolar</td><td>Moderate</td><td>One or two canals</td></tr>
+<tr><td>Root canal, molar</td><td>Higher</td><td>Three or four canals, often curved and harder to reach</td></tr>
+<tr><td>Root canal re-treatment</td><td>Usually the highest</td><td>Old filling material must be removed before cleaning again</td></tr>
 </tbody>
 </table>
 <p>Whether X-rays, the core build-up filling and the crown are included varies between clinics, so always ask what a quote covers.</p>
@@ -49,7 +49,7 @@ return [
 <p>Front teeth usually have a single canal and premolars one or two. Molars, the big chewing teeth at the back, usually have three or four, and upper first molars often hide a small extra canal that takes time and magnification to find. More canals means more time and skill, which is why molars cost more.</p>
 
 <h3>Curved, narrow or calcified canals</h3>
-<p>Some canals are sharply curved or have narrowed with age, an old injury or deep fillings, a process called calcification. Finding and cleaning them safely takes longer and may need a dental microscope, so these teeth sit at the higher end of the range.</p>
+<p>Some canals are sharply curved or have narrowed with age, an old injury or deep fillings, a process called calcification. Finding and cleaning them safely takes longer and may need a dental microscope, so these teeth usually cost more to treat.</p>
 
 <h3>How severe the infection is</h3>
 <p>A tooth with an inflamed but uninfected nerve can often be finished in one visit. A tooth with an abscess or pus may need a medicated dressing left inside for a week or so before the final seal. Extra visits and materials add to the cost. If your face is already swelling, read our guide to <a href="/blog/swollen-cheek-from-tooth-infection/">a swollen cheek from a tooth infection</a>, because that needs prompt care before cost comparisons.</p>
@@ -66,12 +66,12 @@ return [
 <h2>Crown cost after a root canal</h2>
 <p>After a root canal, a back tooth is more brittle and takes heavy chewing forces. A crown, or cap, covers and protects it, and greatly lowers the risk of it splitting. The crown is usually priced separately, and the material makes the biggest difference.</p>
 <table>
-<thead><tr><th>Crown type</th><th>Indicative range (INR)</th><th>Good to know</th></tr></thead>
+<thead><tr><th>Crown type</th><th>How the cost compares</th><th>Good to know</th></tr></thead>
 <tbody>
-<tr><td>Metal</td><td>₹2,500 to ₹5,000</td><td>Strong but visible; used mainly on back teeth</td></tr>
-<tr><td>Metal-ceramic (PFM)</td><td>₹5,000 to ₹9,000</td><td>Tooth-coloured surface over metal; a dark line can show at the gum over time</td></tr>
-<tr><td>Zirconia</td><td>₹10,000 to ₹20,000</td><td>Metal-free and very strong; suits molars and people who grind</td></tr>
-<tr><td>All-ceramic (e.g. lithium disilicate)</td><td>₹12,000 to ₹22,000</td><td>Most natural translucency; often chosen for front teeth</td></tr>
+<tr><td>Metal</td><td>Usually the lowest</td><td>Strong but visible; used mainly on back teeth</td></tr>
+<tr><td>Metal-ceramic (PFM)</td><td>Moderate</td><td>Tooth-coloured surface over metal; a dark line can show at the gum over time</td></tr>
+<tr><td>Zirconia</td><td>Higher</td><td>Metal-free and very strong; suits molars and people who grind</td></tr>
+<tr><td>All-ceramic (e.g. lithium disilicate)</td><td>Usually the highest</td><td>Most natural translucency; often chosen for front teeth</td></tr>
 </tbody>
 </table>
 <p>Our page on <a href="/dental-crowns.php">zirconia and ceramic dental crowns</a> compares these materials in more detail. A front tooth with plenty of healthy structure left can sometimes be restored with a filling alone, which avoids the crown cost.</p>
@@ -90,16 +90,13 @@ return [
 <h2>The real cost of waiting</h2>
 <p>A tooth that needs a root canal does not get cheaper with time. Untreated, the infection can spread into the bone and weaken the tooth until it cannot be saved. Replacing it then usually costs far more than saving it would have.</p>
 <table>
-<thead><tr><th>Path</th><th>Step</th><th>Indicative range (INR)</th></tr></thead>
+<thead><tr><th>Path</th><th>What it involves</th></tr></thead>
 <tbody>
-<tr><td>Save the molar</td><td>Root canal, molar</td><td>₹5,000 to ₹10,000</td></tr>
-<tr><td>Save the molar</td><td>Zirconia crown</td><td>₹10,000 to ₹20,000</td></tr>
-<tr><td>Lose the molar</td><td>Simple tooth extraction</td><td>₹1,000 to ₹3,000</td></tr>
-<tr><td>Lose the molar</td><td>Single implant with abutment and crown</td><td>₹25,000 to ₹60,000</td></tr>
-<tr><td>Lose the molar</td><td>Bone graft, if the bone has shrunk</td><td>₹8,000 to ₹25,000 extra</td></tr>
+<tr><td>Save the molar</td><td>A root canal, then a crown to protect the tooth</td></tr>
+<tr><td>Lose the molar</td><td>An extraction, then usually an implant with an abutment and crown, and sometimes a bone graft first if the bone has shrunk</td></tr>
 </tbody>
 </table>
-<p>Extraction costs less on the day, but a missing back tooth lets neighbouring teeth drift and makes chewing harder, so most people end up replacing it. Our article on <a href="/blog/root-canal-vs-tooth-extraction/">root canal versus tooth extraction</a> covers the trade-offs in detail.</p>
+<p>Saving the tooth is usually the smaller total cost. Extraction costs less on the day, but a missing back tooth lets neighbouring teeth drift and makes chewing harder, so most people end up replacing it. Our article on <a href="/blog/root-canal-vs-tooth-extraction/">root canal versus tooth extraction</a> covers the trade-offs in detail.</p>
 
 <h2>Paying for treatment: EMI and insurance</h2>
 <p>Gnathos Dental offers EMI options for treatment, so a root canal and crown can be spread over monthly payments. Ask our team about the current terms when you receive your estimate.</p>

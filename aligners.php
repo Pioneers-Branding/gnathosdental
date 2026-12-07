@@ -10,7 +10,7 @@
     <meta name="keywords"
         content="clear aligners Hyderabad, invisible braces, teeth alignment, orthodontist Hyderabad, clear aligner cost, invisible orthodontics, teeth straightening">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/aligners">
+    <link rel="canonical" href="https://gnathosdental.in/aligners.php">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -27,14 +27,14 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Gnathos Dental" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@GnathosDentall" />
     <meta property="og:title" content="Best Clear Aligners in Hyderabad | Gnathos Dental – Invisible Braces" />
     <meta property="og:description" content="Get the best clear aligners in Hyderabad at Gnathos Dental. Comfortable, discreet invisible braces. Expert orthodontists. Book your consultation today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/aligners" />
+    <meta property="og:url" content="https://gnathosdental.in/aligners.php" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Aligners","item":"https://www.gnathosdental.in/aligners"}]}
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Aligners","item":"https://gnathosdental.in/aligners.php"}]}
     </script>
     <script type="application/ld+json">
     {

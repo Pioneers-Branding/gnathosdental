@@ -10,7 +10,7 @@
     <meta name="keywords"
         content="root canal treatment LB Nagar, root canal treatment LB Nagar, Hyderabad, endodontist, painless root canal, tooth pain relief, dental infection treatment">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
-    <link rel="canonical" href="https://www.gnathosdental.in/root-canal-treatment-in-lb-nagar">
+    <link rel="canonical" href="https://gnathosdental.in/root-canal-treatment-in-lb-nagar.php">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -35,7 +35,7 @@
       "@context": "https://schema.org",
       "@type": "MedicalClinic",
       "name": "Gnathos Dental Clinic - Root Canal Treatment in LB Nagar, Hyderabad",
-      "url": "https://www.gnathosdental.in/root-canal-treatment-in-lb-nagar.php",
+      "url": "https://gnathosdental.in/root-canal-treatment-in-lb-nagar.php",
       "telephone": "+919955708885",
       "address": {
         "@type": "PostalAddress",
@@ -53,15 +53,15 @@
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Root Canal Treatment in LB Nagar, Hyderabad | Gnathos Dental" />
     <meta property="og:description" content="Expert root canal treatment near LB Nagar, Hyderabad. Painless, advanced technology, experienced specialists at Gnathos Dental. Book today!" />
-    <meta property="og:url" content="https://www.gnathosdental.in/root-canal-treatment-in-lb-nagar" />
+    <meta property="og:url" content="https://gnathosdental.in/root-canal-treatment-in-lb-nagar.php" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://www.gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
+    <meta property="og:image" content="https://gnathosdental.in/assets/images/GNA Dental/Icons/logo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalProcedure","name":"Root Canal Treatment in LB Nagar, Hyderabad","description":"Root Canal Treatment at Gnathos Dental, serving patients from LB Nagar, Hyderabad. Painless, precise, and premium care.","procedureType":"https://schema.org/TherapeuticProcedure","relevantSpecialty":"Dentistry","provider":{"@type":"Dentist","name":"Gnathos Dental","telephone":"+919955708885","address":{"@type":"PostalAddress","streetAddress":"Care Hospital, Near Cyberabad Police Commissionerate, Jayabheri Pine Valley, Hitech City","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500032","addressCountry":"IN"},"areaServed":{"@type":"Place","name":"LB Nagar, Hyderabad"}}}
     </script>
     <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Root Canal Treatment","item":"https://www.gnathosdental.in/root-canal"},{"@type":"ListItem","position":3,"name":"Root Canal Treatment in LB Nagar","item":"https://www.gnathosdental.in/root-canal-treatment-in-lb-nagar"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gnathosdental.in/"},{"@type":"ListItem","position":2,"name":"Root Canal Treatment","item":"https://gnathosdental.in/root-canal.php"},{"@type":"ListItem","position":3,"name":"Root Canal Treatment in LB Nagar","item":"https://gnathosdental.in/root-canal-treatment-in-lb-nagar.php"}]}
     </script>
 </head>
 
