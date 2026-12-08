@@ -157,12 +157,7 @@ $schema = [
                         <svg class="w-5 h-5 text-gray-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
                     </div>
                     <div class="flex items-center gap-2 text-xs text-gray-500 font-medium">
-                        <label for="sortOrderSelect">Sort by:</label>
-                        <select id="sortOrderSelect" class="border border-gray-200 rounded-lg px-2.5 py-1.5 bg-white text-gray-700 font-semibold focus:outline-none focus:border-gnathos">
-                            <option value="latest">Latest first</option>
-                            <option value="oldest">Oldest first</option>
-                        </select>
-                        <span id="resultCount" class="ml-2 text-gray-400"></span>
+                        <span id="resultCount" class="text-gray-400"></span>
                     </div>
                 </div>
                 <div class="flex items-center gap-2 flex-wrap">
@@ -177,8 +172,7 @@ $schema = [
                 <?php foreach ($all_posts as $post): $url = gnathos_blog_url($post['slug'], $path); ?>
                 <article class="post-card bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 overflow-hidden flex flex-col group"
                     data-search="<?php echo gnathos_e(strtolower($post['title'] . ' ' . $post['excerpt'] . ' ' . $post['category'])); ?>"
-                    data-category="<?php echo gnathos_e($post['category']); ?>"
-                    data-date="<?php echo gnathos_e($post['date']); ?>">
+                    data-category="<?php echo gnathos_e($post['category']); ?>">
                     <a href="<?php echo $url; ?>" class="block aspect-[16/10] bg-gray-100 relative overflow-hidden">
                         <img src="<?php echo gnathos_img_url($post['image'], $path); ?>" alt="<?php echo gnathos_e($post['image_alt'] ?: $post['title']); ?>" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <span class="absolute top-3 left-3 bg-white/95 text-gnathos-dark text-xs font-bold px-3 py-1 rounded-full shadow-sm"><?php echo gnathos_e($post['category']); ?></span>
@@ -244,7 +238,6 @@ $schema = [
             var grid = document.getElementById('postsGrid');
             var cards = Array.prototype.slice.call(grid.querySelectorAll('.post-card'));
             var searchInput = document.getElementById('postSearchInput');
-            var sortSelect = document.getElementById('sortOrderSelect');
             var buttons = document.querySelectorAll('.category-filter-btn');
             var loadMoreBtn = document.getElementById('loadMoreBtn');
             var noResults = document.getElementById('noResultsState');
@@ -252,10 +245,6 @@ $schema = [
             var state = { category: <?php echo json_encode($active_category); ?>, search: '', shown: PAGE_SIZE };
 
             function render() {
-                var dir = sortSelect.value === 'oldest' ? 1 : -1;
-                cards.sort(function (a, b) {
-                    return a.dataset.date === b.dataset.date ? 0 : (a.dataset.date > b.dataset.date ? dir : -dir);
-                });
                 var matches = cards.filter(function (card) {
                     var catOk = state.category === 'All' || card.dataset.category === state.category;
                     var searchOk = !state.search || state.search.split(/\s+/).every(function (w) { return card.dataset.search.indexOf(w) !== -1; });
@@ -286,7 +275,6 @@ $schema = [
                 state.shown = PAGE_SIZE;
                 render();
             });
-            sortSelect.addEventListener('change', render);
             loadMoreBtn.addEventListener('click', function () { state.shown += PAGE_SIZE; render(); });
             document.getElementById('resetSearchBtn').addEventListener('click', function () {
                 searchInput.value = '';
