@@ -374,8 +374,8 @@
                             d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                     <div>
-                        <h3 class="font-semibold text-gray-800 mb-2">Cost-Effective</h3>
-                        <p class="text-gray-600 text-sm">More affordable than tooth extraction and replacement options.
+                        <h3 class="font-semibold text-gray-800 mb-2">Avoids Extraction</h3>
+                        <p class="text-gray-600 text-sm">Saves your own tooth, so you avoid an extraction and a replacement tooth.
                         </p>
                     </div>
                 </div>

@@ -642,8 +642,7 @@
                     </button>
                     <div class="faq-answer">
                         <p class="pb-6 text-gray-600">The cost of clear aligners varies based on treatment complexity
-                            and duration. We provide detailed cost estimates during consultation and offer flexible payment plans to
-                            make treatment affordable.</p>
+                            and duration. We provide detailed cost estimates during consultation, before treatment begins.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b">
@@ -691,7 +690,7 @@
                 <br><span class="text-gnathos">Consultation?</span>
             </h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get clear aligners in Himayatnagar for a
-                perfect smile. Expert orthodontists, advanced technology, and affordable treatment plans.</p>
+                perfect smile. Treatment planned and monitored by experienced dentists.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book a Consultation</a>

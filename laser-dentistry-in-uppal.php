@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laser Dentistry in Uppal | Gnathos Dental</title>
     <meta name="description" content="Laser Dentistry for patients from Uppal, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"
-   Experience advanced laser dentistry in Uppal, Hyderabad at Gnathos Dental. Painless, precise laser treatments for gums, cavities & more.vities & more.">
     <meta name="keywords" content="laser dentistry Uppal, laser dentistry Uppal Hyderabad, laser dentistry near me">
 
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">

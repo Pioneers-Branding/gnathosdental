@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>General Dentistry in ECIL | Gnathos Dental</title>
     <meta name="description" content="General Dentistry for patients from ECIL, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"
-     Comprehensive general dentistry services in ECIL, Hyderabad. Family dental care, preventive treatments, cleanings, fillings & more.ings & more.">
     <meta name="keywords" content="general dentistry ECIL, general dentistry ECIL Hyderabad, general dentistry near me">
 
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">

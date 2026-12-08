@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clear Aligners in Miyapur | Gnathos Dental</title>
     <meta name="description" content="Clear Aligners for patients from Miyapur, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"Get the best clear aligners in Miyapur, Hyderabad at Gnathos Dental. Invisible braces for perfect teeth alignment. Expert orthodontists, latest technology. Book consultation today!onsultation today!">
-    <meclear aligners Miyapur, invisible braces, teeth alignment, orthodontist Miyapur, clear aligner cost, invisible orthodontics, teeth straightening, clear aligners Miyapur, clear aligners Miyapur Hyderabadle orthodontics, teeth straightening">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
@@ -644,8 +642,7 @@
                     </button>
                     <div class="faq-answer">
                         <p class="pb-6 text-gray-600">The cost of clear aligners varies based on treatment complexity
-                            and duration. We provide detailed cost estimates during consultation and offer flexible payment plans to
-                            make treatment affordable.</p>
+                            and duration. We provide detailed cost estimates during consultation, before treatment begins.</p>
                     </div>
                 </div>
                 <div class="faq-item border-b">
@@ -693,7 +690,7 @@
                 <br><span class="text-gnathos">Consultation?</span>
             </h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get clear aligners in Miyapur for a
-                perfect smile. Expert orthodontists, advanced technology, and affordable treatment plans.</p>
+                perfect smile. Treatment planned and monitored by experienced dentists.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book a Consultation</a>

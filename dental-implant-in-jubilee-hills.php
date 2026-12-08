@@ -896,7 +896,7 @@
                 <br><span class="text-gnathos">Consultation?</span>
             </h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get dental implants in Jubilee Hills at our
-                advanced implant center. Expert surgeons, latest technology, and affordable prices.</p>
+                advanced implant center. 3D-planned implant surgery by experienced surgeons.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book

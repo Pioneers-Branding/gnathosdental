@@ -6,9 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dental Crowns &amp; Bridges in Alwal | Gnathos Dental</title>
     <meta name="description" content="Dental Crowns &amp; Bridges for patients from Alwal, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"
-   Restore your smile with high-quality dental crowns and bridges in Alwal, Hyderabad. Expert prosthodontists at Gnathos Dental offer ceramic and metal crowns with advanced technology.ed technology.">
-    <meta name=dental crowns Alwal, dental bridges, tooth restoration, ceramic crowns, metal crowns, prosthodontist, dental crowns and bridges Alwal, dental crowns and bridges Alwal Hyderabadmetal crowns, prosthodontist">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">

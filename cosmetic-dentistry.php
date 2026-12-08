@@ -235,7 +235,7 @@
                         </div>
                         <div>
                             <h3 class="font-semibold text-gray-800 mb-2">Teeth Whitening</h3>
-                            <p class="text-gray-600">Professional-grade whitening to brighten your smile by up to 8 shades in a single visit.</p>
+                            <p class="text-gray-600">Whitening carried out and monitored by a dentist, after checking that your teeth and gums are healthy.</p>
                         </div>
                     </div>
                     <div class="flex items-start space-x-4">

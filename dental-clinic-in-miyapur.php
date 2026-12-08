@@ -226,7 +226,7 @@
             <div class="max-w-4xl mx-auto">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 text-center mb-8">Gnathos Dental – Serving Patients from <span class="text-gnathos">Miyapur, Hyderabad</span></h2>
                 <div class="text-gray-700 text-base sm:text-lg leading-relaxed">
-                    <p>Miyapur patients travel to Gnathos Dental for its unique combination of advanced technology, expert surgeons, and affordable pricing. Our Hitech City clinic offers same-day dental implants, microscope root canals, laser treatments, and cosmetic smile makeovers. Gnathos Dental welcomes patients from Miyapur at its hospital-based clinic inside Care Hospital, Hitech City. Book your consultation: +91 9955 708 885.</p>
+                    <p>Miyapur patients travel to Gnathos Dental for planned, specialist dental care. Our Hitech City clinic offers same-day dental implants, microscope root canals, laser treatments, and cosmetic smile makeovers. Gnathos Dental welcomes patients from Miyapur at its hospital-based clinic inside Care Hospital, Hitech City. Book your consultation: +91 9955 708 885.</p>
                 </div>
             </div>
         </div>

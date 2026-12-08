@@ -6,9 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dental Implants in Abids | Gnathos Dental</title>
     <meta name="description" content="Dental Implants for patients from Abids, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"
-   Get the best dental implants in Abids, Hyderabad at Gnathos Dental. Advanced implant technology, expert surgeons, same-day implants available. Book consultation today! Affordable & painless procedures.ss procedures.">
-    <meta name=best dental implants Abids, dental implant center, single tooth implant, all on 4 implants, same day implants, dental implant cost Abids, implant dentist, dental implants Abids, dental implants Abids Hyderabadt Hyderabad, implant dentist">
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
@@ -899,7 +896,7 @@
                 <br><span class="text-gnathos">Consultation?</span>
             </h2>
             <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Get dental implants in Abids at our
-                advanced implant center. Expert surgeons, latest technology, and affordable prices.</p>
+                advanced implant center. 3D-planned implant surgery by experienced surgeons.</p>
             <div class="flex flex-col sm:flex-row gap-5 justify-center">
                 <a href="contact.php"
                     class="bg-gnathos hover:bg-emerald-500 text-dark font-black rounded-2xl h-16 text-lg uppercase tracking-wider shadow-2xl flex items-center justify-center hover:scale-105 transition px-10">Book

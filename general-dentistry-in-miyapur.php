@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>General Dentistry in Miyapur | Gnathos Dental</title>
     <meta name="description" content="General Dentistry for patients from Miyapur, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"Comprehensive general dentistry services in Miyapur, Hyderabad. Family dental care, preventive treatments, cleanings, fillings & more., fillings & more.">
     <meta name="keywords" content="general dentistry Miyapur, general dentistry Miyapur Hyderabad, general dentistry near me">
 
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">

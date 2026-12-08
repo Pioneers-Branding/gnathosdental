@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oral Surgery in Abids | Gnathos Dental</title>
     <meta name="description" content="Oral Surgery for patients from Abids, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"
-   Professional oral surgery services including wisdom tooth extraction, bone grafting, and corrective jaw surgery.e jaw surgery.">
     <meta name="keywords" content="oral surgeries Abids, oral surgeries Abids Hyderabad, oral surgeries near me">
 
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">

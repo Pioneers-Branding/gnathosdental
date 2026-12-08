@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laser Dentistry in Attapur | Gnathos Dental</title>
     <meta name="description" content="Laser Dentistry for patients from Attapur, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"Experience advanced laser dentistry in Attapur, Hyderabad at Gnathos Dental. Painless, precise laser treatments for gums, cavities & more., cavities & more.">
     <meta name="keywords" content="laser dentistry Attapur, laser dentistry Attapur Hyderabad, laser dentistry near me">
 
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">

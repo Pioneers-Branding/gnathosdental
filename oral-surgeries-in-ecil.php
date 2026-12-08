@@ -6,8 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Oral Surgery in ECIL | Gnathos Dental</title>
     <meta name="description" content="Oral Surgery for patients from ECIL, Hyderabad, at Gnathos Dental inside Care Hospital, Hitech City. Book a consultation: +91 9955 708 885.">
-    <meta name="description"
-     Professional oral surgery services including wisdom tooth extraction, bone grafting, and corrective jaw surgery.jaw surgery.">
     <meta name="keywords" content="oral surgeries ECIL, oral surgeries ECIL Hyderabad, oral surgeries near me">
 
     <link rel="icon" href="assets/images/GNA Dental/Icons/fav.png">
